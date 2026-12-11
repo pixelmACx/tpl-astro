@@ -1,0 +1,57 @@
+---
+/**
+ * Ersatz für Webflow-Collection-Lists (w-dyn-list).
+ *
+ * Die Item-Vorlage ist das Original-Markup aus Webflow (Klassen, data-w-id für
+ * Interactions). Felder werden über Tokens gebunden:
+ *   {{feld}}        Text (HTML-escaped)
+ *   {{img:feld}}    Bild-URL eines Bildfelds
+ *   {{alt:feld}}    Alt-Text des Bildfelds (Fallback: Titel)
+ *   {{href:feld}}   Link aus einem Textfeld
+ * Ausgabe wie Webflow: mit Einträgen nur .w-dyn-items, ohne Einträge nur .w-dyn-empty.
+ */
+import { getEmDashCollection } from "emdash";
+import { mediaSrc } from "../utils/media";
+
+interface Props {
+	collection: string;
+	query?: { orderBy?: Record<string, "asc" | "desc">; where?: Record<string, string | string[]>; limit?: number };
+	outerOpen: string;
+	outerClose: string;
+	itemsOpen: string;
+	itemsClose: string;
+	item: string;
+	empty: string;
+}
+
+const { collection, query = {}, outerOpen, outerClose, itemsOpen, itemsClose, item, empty } = Astro.props;
+
+const { entries, cacheHint } = await getEmDashCollection(collection, {
+	status: "published",
+	...query,
+} as any);
+if (Astro.cache?.enabled && cacheHint) Astro.cache.set(cacheHint);
+
+// Weiter-Navigation: nur Einträge mit Reihenfolge (wie in Webflow: leer = nicht in der Kette)
+const list = collection === "next_nav" ? entries.filter((e: any) => typeof e.data.reihenfolge === "number") : entries;
+
+const esc = (v: unknown) =>
+	String(v ?? "")
+		.replace(/&/g, "&amp;")
+		.replace(/</g, "&lt;")
+		.replace(/>/g, "&gt;")
+		.replace(/"/g, "&quot;");
+
+const render = (data: Record<string, any>) =>
+	item.replace(/\{\{(?:(img|alt|href):)?([a-z0-9_]+)\}\}/g, (_m, kind: string | undefined, field: string) => {
+		const value = data[field];
+		if (kind === "img") return esc(mediaSrc(value, Astro.locals));
+		if (kind === "alt") return esc(value?.alt || data.title || "");
+		return esc(value);
+	});
+
+const html = list.length
+	? outerOpen + itemsOpen + list.map((e: any) => render(e.data)).join("") + itemsClose + outerClose
+	: outerOpen + empty + outerClose;
+---
+<Fragment set:html={html} />

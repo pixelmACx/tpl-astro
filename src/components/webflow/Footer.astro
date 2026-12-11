@@ -1,0 +1,91 @@
+---
+// Aus Webflow übernommen (convert-webflow.py). Links zur aktuellen Seite erhalten w--current wie in Webflow.
+const here = Astro.url.pathname.replace(/\/+$/, "") || "/";
+const isCur = (p: string) => (p.replace(/\/+$/, "") || "/") === here;
+const cls = (base: string, p: string) => (isCur(p) ? `${base} w--current` : base);
+const cur = (p: string) => (isCur(p) ? "page" : undefined);
+---
+<section class="section-footer" data-w-id="10229ad1-12bc-99cb-4de7-90b03cbedce0">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom _15rem-top">
+<div class="content-wrapper">
+<div class="content-margin-btm _15rem-btm inner5rem">
+<div class="flex space-between">
+<div class="wrapper">
+<div class="text-wrapper margin-btm-4">
+<h3 class="heading-h3 weiss">Ihr sucht Unterstützung <br/>für euer Projekt?</h3>
+</div>
+<a data-w-id="10229ad1-12bc-99cb-4de7-90b03cbedced" href="/kontakt" class={cls("btn-medium-white w-inline-block", "/kontakt")} aria-current={cur("/kontakt")}>
+<div class="btn-wrapper">
+<div class="btn-content-wrapper">
+<div class="btn-text-wrapper">
+<div class="btn-medium-text white">Erzählt uns mehr</div>
+</div>
+<div class="btn-arrow white"><img alt="" loading="lazy" src="/images/btn-arrow_white.svg"/></div>
+</div>
+<div class="btn-line-wrapper_alt">
+<div class="btn-next-line-white"></div>
+</div>
+</div>
+</a>
+</div>
+<div class="address-wrapper margin-right-9">
+<div class="image-wrapper logo-footer"><img alt="" loading="lazy" src="/images/tpl-logo_white.svg"/></div>
+<div class="text-wrapper margin-btm-1">
+<a class="p1-small-light white" href="mailto:hello@thepeaklab.com">hello@thepeaklab.com</a>
+</div>
+<div class="text-wrapper margin-btm-1">
+<a class="p1-small-light white" href="tel:+4944168309138">+49 441 68 30 91 38</a>
+</div>
+<div class="text-wrapper">
+<div class="p1-small-light grey">
+<a class="footer-link" href="https://www.core-oldenburg.de/">CORE</a><br/>Heiligengeiststraße 6-8<br/>26121 Oldenburg<br/>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="wrapper height-8rem footer">
+<div class="footer-links">
+<div class="link-wrapper">
+<a href="/impressum" class={cls("p1-small-light grey", "/impressum")} aria-current={cur("/impressum")}>Impressum</a>
+<a href="/datenschutz" class={cls("p1-small-light grey", "/datenschutz")} aria-current={cur("/datenschutz")}>Datenschutz</a>
+</div>
+<div class="link-wrapper">
+<a class="p1-small-light grey" href="https://www.linkedin.com/company/the-peak-lab-" target="_blank">Linkedin</a>
+<a class="p1-small-light grey" href="https://www.instagram.com/thepeaklab" target="_blank">Instagram</a>
+<a class="p1-small-light grey" href="https://medium.com/thepeaklab" target="_blank">Medium</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="hi-stage">
+<div class="hi-bubble-wrapper" data-w-id="83faf285-279a-5513-0e3f-0fe348b7966e">
+<div class="hi-bubble-bg">
+<div class="text-block-25">Hi!</div>
+</div>
+</div>
+<div class="hi-card">
+<div class="hi-card-wrapper">
+<div class="hi-text-wrapper">
+<h2 class="hi-heading">Hi!</h2>
+<p class="hi-para">Ihr habt Fragen oder würdet gern mit uns arbeiten?</p>
+</div>
+<div class="hi-x-btn" data-w-id="83faf285-279a-5513-0e3f-0fe348b79679"><img alt="" class="image-25" loading="lazy" src="/images/x-icon.svg"/></div>
+<a data-w-id="ead82154-14d5-e122-0f83-176b6224c5f4" href="/kontakt" class={cls("btn-medium w-inline-block", "/kontakt")} aria-current={cur("/kontakt")}>
+<div class="btn-wrapper-main">
+<div class="btn-content-wrapper">
+<div class="btn-medium-text">Erzählt uns mehr</div>
+<div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
+</div>
+<div class="btn-line-pink"></div>
+</div>
+</a>
+</div>
+</div>
+</div>
+</section>

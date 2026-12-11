@@ -1,0 +1,521 @@
+---
+// Generiert aus Webflow (leistungen.html) – convert-webflow.py
+import WebflowLayout from "../layouts/WebflowLayout.astro";
+import Nav from "../components/webflow/Nav.astro";
+import Footer from "../components/webflow/Footer.astro";
+import CmsList from "../components/CmsList.astro";
+
+const seo = {
+  "title": "Digitale Leistungen: Von Strategie bis Software & KI | the peak lab",
+  "description": "Von der Idee zum Produkt. Wir begleiten euch mit Beratung, UX, Software & KI in allen Phasen.",
+  "ogTitle": "Digitale Leistungen: Von Strategie bis Software & KI | the peak lab",
+  "ogDescription": "Von der Idee zum Produkt. Wir begleiten euch mit Beratung, UX, Software & KI in allen Phasen.",
+  "ogImage": "https://www.thepeaklab.com/images/tpl-opengraph.png",
+  "ogType": "website",
+  "twitterTitle": "Digitale Leistungen: Von Strategie bis Software & KI | the peak lab",
+  "twitterDescription": "Von der Idee zum Produkt. Wir begleiten euch mit Beratung, UX, Software & KI in allen Phasen.",
+  "twitterCard": "summary_large_image",
+  "canonical": "https://www.thepeaklab.com/leistungen"
+};
+const cms = [
+  {
+    "collection": "kunden_logos",
+    "query": {
+      "orderBy": {
+        "sortierung": "asc"
+      }
+    },
+    "outerOpen": "<div class=\"w-dyn-list\">",
+    "outerClose": "</div>",
+    "itemsOpen": "<div class=\"cleintwall-grid w-dyn-items\" role=\"list\">",
+    "itemsClose": "</div>",
+    "item": "<div class=\"w-dyn-item\" data-w-id=\"c7b79d97-f399-5e9c-f4bc-2c9049d11b98\" role=\"listitem\">\n<div class=\"clientlogo-wrapper\"><img alt=\"{{alt:logo}}\" class=\"image-2\" loading=\"lazy\" src=\"{{img:logo}}\"/></div>\n</div>",
+    "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
+  },
+  {
+    "collection": "next_nav",
+    "query": {
+      "orderBy": {
+        "reihenfolge": "asc"
+      }
+    },
+    "outerOpen": "<div class=\"w-dyn-list\" data-next-nav=\"true\">",
+    "outerClose": "</div>",
+    "itemsOpen": "<div class=\"w-dyn-items\" role=\"list\">",
+    "itemsClose": "</div>",
+    "item": "<div class=\"next-nav-item w-dyn-item\" role=\"listitem\">\n<a class=\"btn-underline w-inline-block\" href=\"{{href:url}}\">\n<div class=\"btn-underline-big\">\n<div class=\"btn-text-big\">{{button_text}}</div>\n<div class=\"btn-text-big-arrow\">↗</div>\n</div>\n<div class=\"w-embed\">\n<style>\n.btn-underline {\nbackground-size: 100% 0.1875rem;\nbackground-repeat: no-repeat;\nbackground-position: bottom left;\ntransition: background-size 300ms ease;\n}\n.btn-underline:hover {\nbackground-size: 100% 50%;\n}\n</style>\n</div>\n</a>\n</div>",
+    "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
+  }
+];
+---
+<WebflowLayout seo={seo} wfPage="64b6f43b7d860df2917ff7d2">
+<div class="page-wrapper">
+<Nav />
+<main class="main-wrapper">
+<section class="section-stage margin-btm-10rem">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom _21-15rem">
+<div class="content-wrapper flex-vertical-center">
+<div class="content-margin-btm _6rem">
+<div class="flex">
+<div class="wrapper maxw80">
+<h3 class="p2-base-light coral">Leistungen</h3>
+<h1 class="heading-h1">Technologien ändern sich. Intelligenz bleibt.</h1>
+</div>
+</div>
+</div>
+<div class="flex karriere">
+<div class="div-block-32">
+<div class="wrapper maxw80">
+<p class="p3-large-light">Wir entwickeln, was Menschen brauchen – eure Mitarbeitenden, eure Zielgruppen, eure User. Von der ersten Idee bis zum fertigen Produkt begleiten wir euch konzeptionell und technologisch in allen Phasen. Dabei folgen wir keinem Hype, sondern trauen bei Entscheidungen unserer Erfahrung und unserem Wissen. Bauen nicht nur Code, sondern denken in funktionierenden Geschäftsmodellen. <br/><br/>Ob Web, native Apps oder komplexe Cloud-Services: Wir nutzen das Potenzial von Data Intelligence, um aus euren Herausforderungen echte Wettbewerbsvorteile zu machen – und intelligente Ergebnisse, die bleiben.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section margin-21rem">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom">
+<div class="content-wrapper">
+<div class="flex space-between">
+<div class="leistung-column-text">
+<div class="content-margin-btm _2-5rem">
+<div class="subhead-wrapper">
+<h3 class="p2-base-light coral">01  Beratung &amp; Strategie</h3>
+</div>
+<div class="head-wrapper margin-btm-2-5rem">
+<h2 class="heading-h3">Wir verwandeln Anforderungen in Konzepte mit Substanz.</h2>
+</div>
+<div class="paragraph-wrapper">
+<p class="p1-small-light">Bevor wir mit Entwicklung und Design starten, schaffen wir das technologische Fundament für euer Wachstum. Wir analysieren eure Geschäftsprozesse und Nutzungskontexte im Detail. Das Ergebnis? Eine Strategie, die nicht nur auf dem Papier überzeugt, sondern auch als belastbare Basis für ein skalierbares und zukunftssicheres Produkt.</p>
+</div>
+</div>
+<div class="content-margin-btm _5rem">
+<div class="label-wrapper">
+<div class="label">
+<div class="label-txt">Anforderungsmanagement</div>
+</div>
+<div class="label">
+<div class="label-txt">Produktstrategie &amp; -entwicklung</div>
+</div>
+<div class="label">
+<div class="label-txt">Digitalstrategie</div>
+</div>
+<div class="label">
+<div class="label-txt">KI Strategie</div>
+</div>
+</div>
+</div>
+<a class="btn-medium w-inline-block" data-w-id="b3ec7cfd-7e85-4ebe-1a4c-c77e7158c04d" href="/leistungen/beratung-strategie">
+<div class="btn-content-wrapper">
+<div class="btn-medium-text">Mehr erfahren</div>
+<div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
+</div>
+<div class="btn-line-wrapper">
+<div class="btn-next-line green"></div>
+</div>
+</a>
+</div>
+<div class="column-img leistung-img-topout">
+<div class="leistung-img-wrapper"><img alt="Mehrere Personen sitzen in einem Meetingraum. Ein Mann steht und erklärt etwas." class="image-14" loading="lazy" sizes="(max-width: 560px) 100vw, 560px" src="/images/leistung-beratung.jpg" srcset="/images/leistung-beratung-p-500.jpg 500w, /images/leistung-beratung.jpg 560w"/></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-color"></div>
+</section>
+<section class="section margin-12rem">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom">
+<div class="content-wrapper">
+<div class="flex space-between">
+<div class="column-img leistung-img">
+<div class="leistung-img-wrapper"><img alt="Eine Person mit tätowiertem Arm hält ein iPad. Daneben steht ein Laptop." class="image-15" loading="lazy" sizes="(max-width: 560px) 100vw, 560px" src="/images/leistung-konzept.jpg" srcset="/images/leistung-konzept-p-500.jpg 500w, /images/leistung-konzept.jpg 560w"/></div>
+</div>
+<div class="leistung-column-text">
+<div class="content-margin-btm _3rem">
+<div class="subhead-wrapper">
+<h3 class="p2-base-light coral">02  UX Engineering</h3>
+</div>
+<div class="head-wrapper margin-btm-2-5rem">
+<h2 class="heading-h3">Wir machen Datenströme menschlich nutzbar.</h2>
+</div>
+<div class="paragraph-wrapper">
+<p class="p1-small-light">Gute Software fühlt sich nicht nach Arbeit an. Ob Mobile App oder komplexe Business-Anwendung – wir überführen komplizierte Anforderungen in eine intuitive UX-Strategie. Unser Ziel: Komplexität radikal reduzieren und digitale Erlebnisse schaffen, die Nutzerinnen und Nutzer wirklich gern bedienen.</p>
+</div>
+</div>
+<div class="content-margin-btm _5rem">
+<div class="label-wrapper">
+<div class="label">
+<div class="label-txt">UX Engineering</div>
+</div>
+<div class="label">
+<div class="label-txt">Wireframing</div>
+</div>
+<div class="label">
+<div class="label-txt">Prototyping</div>
+</div>
+<div class="label">
+<div class="label-txt">UI Design</div>
+</div>
+<div class="label">
+<div class="label-txt">Digital Branding</div>
+</div>
+<div class="label">
+<div class="label-txt">Usability Testing</div>
+</div>
+</div>
+</div>
+<a class="btn-medium w-inline-block" data-w-id="b3ec7cfd-7e85-4ebe-1a4c-c77e7158c04d" href="/leistungen/ux-engineering">
+<div class="btn-content-wrapper">
+<div class="btn-medium-text">Mehr erfahren</div>
+<div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
+</div>
+<div class="btn-line-wrapper">
+<div class="btn-next-line green"></div>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section margin-12rem">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom">
+<div class="content-wrapper">
+<div class="flex space-between">
+<div class="leistung-column-text">
+<div class="content-margin-btm _3rem">
+<div class="subhead-wrapper">
+<h3 class="p2-base-light coral">03  Softwareentwicklung &amp; Cloud</h3>
+</div>
+<div class="head-wrapper margin-btm-2-5rem">
+<h2 class="heading-h3">Wir liefern die Architektur für euren Erfolg.</h2>
+</div>
+<div class="paragraph-wrapper">
+<p class="p1-small-light">Die wichtigste Aufgabe von Software? Sie muss funktionieren. Wir liefern stabilen Code, der sicher skaliert und euer Business nachhaltig trägt. Dabei setzen wir auf Technologien, die heute sinnvoll sind und morgen noch laufen – von Web- bis Enterprise-Applikationen, immer sicher in der Cloud.</p>
+</div>
+</div>
+<div class="content-margin-btm _5rem">
+<div class="label-wrapper">
+<div class="label">
+<div class="label-txt">Android apps</div>
+</div>
+<div class="label">
+<div class="label-txt">iOS Apps</div>
+</div>
+<div class="label">
+<div class="label-txt">Web Apps</div>
+</div>
+<div class="label">
+<div class="label-txt">Webseiten</div>
+</div>
+<div class="label">
+<div class="label-txt">Typescript</div>
+</div>
+<div class="label">
+<div class="label-txt">React</div>
+</div>
+<div class="label">
+<div class="label-txt">Next.JS</div>
+</div>
+<div class="label">
+<div class="label-txt">Enterprise</div>
+</div>
+<div class="label">
+<div class="label-txt">Nestjs</div>
+</div>
+<div class="label">
+<div class="label-txt">Spring</div>
+</div>
+<div class="label">
+<div class="label-txt">Cloud</div>
+</div>
+<div class="label">
+<div class="label-txt">AWS</div>
+</div>
+<div class="label">
+<div class="label-txt">Microsoft Azure</div>
+</div>
+</div>
+</div>
+<a class="btn-medium w-inline-block" data-w-id="b3ec7cfd-7e85-4ebe-1a4c-c77e7158c04d" href="/leistungen/softwareentwicklung">
+<div class="btn-content-wrapper">
+<div class="btn-medium-text">Mehr erfahren</div>
+<div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
+</div>
+<div class="btn-line-wrapper">
+<div class="btn-next-line green"></div>
+</div>
+</a>
+</div>
+<div class="column-img leistung-img">
+<div class="leistung-img-wrapper"><img alt="Ein Mann sitzt an einem Computer und programmiert etwas" class="image-13" loading="lazy" sizes="(max-width: 560px) 100vw, 560px" src="/images/leistung-entwicklung.jpg" srcset="/images/leistung-entwicklung-p-500.jpg 500w, /images/leistung-entwicklung.jpg 560w"/></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section margin-12rem">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom">
+<div class="content-wrapper">
+<div class="flex space-between">
+<div class="column-img _6top">
+<div class="leistung-img-wrapper"><img alt="Ein Mann sitzt gestikulierend vor einem Computer" class="image-11" loading="lazy" sizes="(max-width: 560px) 100vw, 560px" src="/images/leistung-data.jpg" srcset="/images/leistung-data-p-500.jpg 500w, /images/leistung-data.jpg 560w"/></div>
+</div>
+<div class="leistung-column-text">
+<div class="content-margin-btm _3rem">
+<div class="subhead-wrapper">
+<h3 class="p2-base-light coral">04  Data Intelligence &amp; KI</h3>
+</div>
+<div class="head-wrapper margin-btm-2-5rem">
+<h2 class="heading-h3">Wir verleihen Daten Intelligenz – mit Verstand.</h2>
+</div>
+<div class="paragraph-wrapper">
+<p class="p1-small-light">KI ist bei uns kein Trend-Thema, sondern täglich genutztes Werkzeug. Unsere Modelle optimieren eure Abläufe autonom und intelligent. Wir liefern messbare Ergebnisse und echte Transformation statt vager Versprechen – damit eure Daten endlich das tun, was sie am besten können: Mehrwert schaffen.</p>
+</div>
+</div>
+<div class="data-btn-wrapper-mobile">
+<a class="btn-xxlarge-data w-inline-block" data-w-id="c4309046-562a-7b8f-9138-be776740b646" href="/leistungen/data-intelligence-ki">
+<div class="wrapper">
+<div class="content-margin-btm _1-8-rem">
+<div class="heading-h3">Ist KI auch was für dein Unternehmen?</div>
+</div>
+</div>
+<div class="div-block-11">
+<div class="btn-wrapper">
+<div class="btn-content-wrapper">
+<div class="btn-text-small-wrapper">
+<div class="btn-small-text">Mehr erfahren</div>
+</div>
+<div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
+</div>
+<div class="btn-line-wrapper_alt">
+<div class="btn-line-small pink"></div>
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="content-margin-btm _5rem">
+<div class="label-wrapper">
+<div class="label">
+<div class="label-txt">Künstliche Intelligenz</div>
+</div>
+<div class="label">
+<div class="label-txt">Predictive Analytics</div>
+</div>
+<div class="label">
+<div class="label-txt">Machine Learning</div>
+</div>
+<div class="label">
+<div class="label-txt">Data-Mining</div>
+</div>
+<div class="label">
+<div class="label-txt">Anomaly Detection</div>
+</div>
+</div>
+</div>
+<a class="btn-medium w-inline-block" data-w-id="b3ec7cfd-7e85-4ebe-1a4c-c77e7158c04d" href="/leistungen/data-intelligence-ki">
+<div class="btn-content-wrapper">
+<div class="btn-medium-text">Mehr erfahren</div>
+<div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
+</div>
+<div class="btn-line-wrapper">
+<div class="btn-next-line green"></div>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-color"></div>
+</section>
+<section class="section margin-12rem">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom">
+<div class="content-wrapper">
+<div class="flex space-between">
+<div class="leistung-column-text">
+<div class="content-margin-btm _3rem">
+<div class="subhead-wrapper">
+<h3 class="p2-base-light coral">05  Test Engineering</h3>
+</div>
+<div class="head-wrapper margin-btm-2-5rem">
+<h2 class="heading-h3">Wir vertrauen nur dem, was wir selbst getestet haben.</h2>
+</div>
+<div class="paragraph-wrapper">
+<p class="p1-small-light">Qualität ist bei uns kein nachträglicher Check, sondern Teil der DNA. Mit lückenlosem Testing und Code-Reviews garantieren wir höchste Standards für eure Lösung. Damit ihr und eure Kunden sich blind auf die Software verlassen können.</p>
+</div>
+</div>
+<div class="label-wrapper">
+<div class="label">
+<div class="label-txt">Testgetriebene Entwicklung</div>
+</div>
+<div class="label">
+<div class="label-txt">Automatisierte Tests (Cypress/PLAYWRIGHT)</div>
+</div>
+<div class="label">
+<div class="label-txt">Testmanagement &amp; Dokumentation (TestMO)</div>
+</div>
+</div>
+</div>
+<div class="column-img leistung-img">
+<div class="leistung-img-wrapper"><img alt="Ein Mann testet eine Software auf einem iPad und einem iPhone" class="image-12" loading="lazy" sizes="(max-width: 560px) 100vw, 560px" src="/images/leistung-testing.jpg" srcset="/images/leistung-testing-p-500.jpg 500w, /images/leistung-testing.jpg 560w"/></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section-howwework color-padding _20rem">
+<div class="padding-side-color _6-5rem">
+<div class="main-container">
+<div class="padding-top-bottom _12rem">
+<div class="content-wrapper">
+<div class="content-margin-btm">
+<div class="content-margin-btm _8rem">
+<div class="wrapper _60">
+<h3 class="p2-base-light coral">Wie wir arbeiten</h3>
+<h2 class="heading-h2">Intelligenz hat bei uns Methode.</h2>
+</div>
+</div>
+<div class="flex start _10rem_btm">
+<div class="howwework-img-wrapper">
+<div class="leistung-01" data-animation-type="lottie" data-autoplay="0" data-default-duration="2" data-direction="1" data-duration="0" data-is-ix2-target="1" data-loading="eager" data-loop="0" data-renderer="svg" data-src="/documents/leistungen-01.json" data-w-id="a99b6d60-6f01-4753-ddd6-ce19b04113ba"></div>
+</div>
+<div class="howwework-item">
+<div class="content-margin-btm _2-5rem">
+<h3 class="heading-h3">Verstehen</h3>
+</div>
+<div class="stick-text_detail steps1">
+<p class="p1-small-light">Wir hören zu, damit aus eurer Idee ein Konzept mit klarer Kante wird. Gemeinsam legen wir sinnvolle Ziele fest und entwickeln Strategien, die exakt in eure Prozesse greifen. Dabei immer im Fokus: eure User.</p>
+</div>
+</div>
+</div>
+<div class="flex start _10rem_btm">
+<div class="howwework-img-wrapper">
+<div class="leistung-01" data-animation-type="lottie" data-autoplay="0" data-default-duration="2" data-direction="1" data-duration="0" data-is-ix2-target="1" data-loading="eager" data-loop="0" data-renderer="svg" data-src="/documents/leistungen-02.json" data-w-id="f225363b-61a3-d839-e63d-bf5a15a4b6c5"></div>
+</div>
+<div class="howwework-item">
+<div class="content-margin-btm _2-5rem">
+<h3 class="heading-h3">Gestalten</h3>
+</div>
+<div class="stick-text_detail steps1">
+<p class="p1-small-light">Wir brennen für optimale User Experience. Deshalb hinterfragen wir kontinuierlich und iterieren hart am Nutzerbedürfnis. Nur so reduzieren wir Komplexität und sichern die Qualität, die uns ausmacht.</p>
+</div>
+</div>
+</div>
+<div class="flex start _10rem_btm">
+<div class="howwework-img-wrapper z-03">
+<div class="leistung-01" data-animation-type="lottie" data-autoplay="0" data-default-duration="2" data-direction="1" data-duration="0" data-is-ix2-target="1" data-loading="eager" data-loop="0" data-renderer="svg" data-src="/documents/leistungen-03.json" data-w-id="46189a09-ca86-5441-5ded-b1148300d8a0"></div>
+</div>
+<div class="howwework-item">
+<div class="content-margin-btm _2-5rem">
+<h3 class="heading-h3">Umsetzen</h3>
+</div>
+<div class="stick-text_detail steps1">
+<p class="p1-small-light">Egal ob Mobile, Web oder Enterprise: Wir bauen eure Lösung so, dass sie performant und flexibel bleibt. Wir binden euch direkt in unsere Sprints ein – für volle Transparenz und Software, die euer Business wirklich voranbringt.</p>
+</div>
+</div>
+</div>
+<div class="flex start">
+<div class="howwework-img-wrapper z-04">
+<div class="leistung-01" data-animation-type="lottie" data-autoplay="0" data-default-duration="2" data-direction="1" data-duration="0" data-is-ix2-target="1" data-loading="eager" data-loop="0" data-renderer="svg" data-src="/documents/leistungen-04.json" data-w-id="eff57ae1-1490-e81b-32f0-effff86d1c80"></div>
+</div>
+<div class="howwework-item">
+<div class="content-margin-btm _2-5rem">
+<h3 class="heading-h3">Verbessern</h3>
+</div>
+<div class="stick-text_detail steps1">
+<p class="p1-small-light">Stillstand ist nicht unser Ding. Wir optimieren zeitnah, testen unter Realbedingungen und nutzen Datenintelligenz, um herauszufinden, was wirklich funktioniert. So bleibt eure Lösung immer einen Schritt voraus.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section-clients">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom _15rem-btm">
+<div class="content-wrapper">
+<div class="clientwall-wrapper">
+<CmsList {...cms[0]} />
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section" data-wf--next-side-nav--variant="base">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom _11rem">
+<div class="content-wrapper">
+<div class="wrapper">
+<CmsList {...cms[1]} />
+</div>
+</div>
+<div class="big-link-line"></div>
+</div>
+</div>
+</div>
+</section>
+<Footer />
+</main>
+</div><script is:inline src="/vendor/jquery-3.5.1.min.js" type="text/javascript"></script><script is:inline src="/js/webflow.js" type="text/javascript"></script><script is:inline src="/vendor/gsap-3.15.0.min.js" type="text/javascript"></script><script is:inline>
+$(document).ready(function() {
+    $('.menu__btn').click(function() {
+        $('body').toggleClass('overflow-hidden');
+        $('body-black').toggleClass('overflow-hidden');
+    });
+});
+</script><script is:inline>
+(function(){
+  function norm(p){p=decodeURI(p||'/').toLowerCase().replace(/\/+$/,'');return p||'/';}
+  function path(it){var a=it.querySelector('a[href]');return a?norm(new URL(a.getAttribute('href'),location.href).pathname):null;}
+  function live(p){
+    var k='nsn:'+p;try{var c=sessionStorage.getItem(k);if(c)return Promise.resolve(c==='1');}catch(e){}
+    return fetch(p,{method:'HEAD',credentials:'same-origin'}).then(function(r){return r.status!==404;}).catch(function(){return true;})
+      .then(function(ok){try{sessionStorage.setItem(k,ok?'1':'0');}catch(e){}return ok;});
+  }
+  document.querySelectorAll('[data-next-nav]').forEach(function(list){
+    var items=[].slice.call(list.querySelectorAll('.w-dyn-item'));
+    if(!items.length)return;
+    var cur=norm(location.pathname), idx=-1;
+    items.forEach(function(it,i){if(idx<0&&path(it)===cur)idx=i;});
+    var n=1;
+    (function next(){
+      if(n>=items.length){list.classList.add('nsn-ready');return;}
+      var it=items[(idx+n)%items.length], p=path(it); n++;
+      if(!p||p===cur)return next();
+      live(p).then(function(ok){if(ok){it.classList.add('is-next');list.classList.add('nsn-ready');}else next();});
+    })();
+  });
+})();
+</script>
+</WebflowLayout>

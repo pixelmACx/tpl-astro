@@ -1,0 +1,389 @@
+[
+ {
+  "route": "/",
+  "file": "src/pages/index.astro",
+  "wfPage": "64b6f43b7d860df2917ff748",
+  "title": "Software, Design & KI mit Substanz | the peak lab",
+  "description": "Wir geben Technologie eine Richtung. Gemeinsam mit euch entwickeln wir digitale Produkte mit echter Substanz.",
+  "canonical": "https://www.thepeaklab.com",
+  "robots": null
+ },
+ {
+  "route": "/404",
+  "file": "src/pages/404.astro",
+  "wfPage": "64b6f43b7d860df2917ff786",
+  "title": "the peak lab - Page Not Found",
+  "description": null,
+  "canonical": "https://www.thepeaklab.com/404",
+  "robots": null
+ },
+ {
+  "route": "/bestatigung",
+  "file": "src/pages/bestatigung.astro",
+  "wfPage": "64b9a1b59f2e1fc4b109a71e",
+  "title": "Bestätigung",
+  "description": null,
+  "canonical": "https://www.thepeaklab.com/bestatigung",
+  "robots": null
+ },
+ {
+  "route": "/datenschutz",
+  "file": "src/pages/datenschutz.astro",
+  "wfPage": "64b6f43b7d860df2917ff789",
+  "title": "the peak lab - Datenschutz",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/datenschutz",
+  "robots": null
+ },
+ {
+  "route": "/impressum",
+  "file": "src/pages/impressum.astro",
+  "wfPage": "64b6f43b7d860df2917ff7cf",
+  "title": "the peak lab - Impressum",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/impressum",
+  "robots": null
+ },
+ {
+  "route": "/karriere",
+  "file": "src/pages/karriere.astro",
+  "wfPage": "64b6f43b7d860df2917ff7d0",
+  "title": "Karriere: Gib deinem Talent Relevanz | the peak lab",
+  "description": "Wir verbinden Weitsicht mit Umsetzungsstärke. Lernt das Team von the peak lab im CORE Oldenburg kennen.",
+  "canonical": "https://www.thepeaklab.com/karriere",
+  "robots": null
+ },
+ {
+  "route": "/kontakt",
+  "file": "src/pages/kontakt.astro",
+  "wfPage": "64b6f43b7d860df2917ff7d1",
+  "title": "Kontakt: Euer Partner für Software & KI | the peak lab",
+  "description": "Eure Vision braucht eine Richtung? Wir beraten euch persönlich zu Software, KI-Strategie und UX Design.",
+  "canonical": "https://www.thepeaklab.com/kontakt",
+  "robots": null
+ },
+ {
+  "route": "/leistungen",
+  "file": "src/pages/leistungen.astro",
+  "wfPage": "64b6f43b7d860df2917ff7d2",
+  "title": "Digitale Leistungen: Von Strategie bis Software & KI | the peak lab",
+  "description": "Von der Idee zum Produkt. Wir begleiten euch mit Beratung, UX, Software & KI in allen Phasen.",
+  "canonical": "https://www.thepeaklab.com/leistungen",
+  "robots": null
+ },
+ {
+  "route": "/leistungen/beratung-strategie",
+  "file": "src/pages/leistungen/beratung-strategie.astro",
+  "wfPage": "650c00a7d7e78e49ce8916c4",
+  "title": "Strategie & Konzepte: Beratung mit Weitblick | the peak lab",
+  "description": "Wir planen euer technologisches Fundament und entwickeln Strategien für skalierbare Geschäftsmodelle.",
+  "canonical": "https://www.thepeaklab.com/leistungen/beratung-strategie",
+  "robots": null
+ },
+ {
+  "route": "/leistungen/data-intelligence-ki",
+  "file": "src/pages/leistungen/data-intelligence-ki.astro",
+  "wfPage": "64b6f43b7d860df2917ff788",
+  "title": "Data Intelligence & KI: Mit Verstand | the peak lab",
+  "description": "Wir machen eure Daten produktiv. Erhaltet messbare Ergebnisse durch unsere individuellen KI-Modelle.",
+  "canonical": "https://www.thepeaklab.com/leistungen/data-intelligence-ki",
+  "robots": null
+ },
+ {
+  "route": "/leistungen/softwareentwicklung",
+  "file": "src/pages/leistungen/softwareentwicklung.astro",
+  "wfPage": "6512c0ca247b7737d8e04481",
+  "title": "Softwareentwicklung & Cloud-Architektur: Mit Substanz | the peak lab",
+  "description": "Wir liefern stabilen Code, der sicher skaliert. Eure Web- & Enterprise-Apps auf modernsten Cloud-Strukturen.",
+  "canonical": "https://www.thepeaklab.com/leistungen/softwareentwicklung",
+  "robots": null
+ },
+ {
+  "route": "/leistungen/ux-engineering",
+  "file": "src/pages/leistungen/ux-engineering.astro",
+  "wfPage": "650d79c7a99cf98717846bf1",
+  "title": "UX Enineering: Komplexe Daten intuitiv nutzen | the peak lab",
+  "description": "Wir machen Datenströme für Menschen nutzbar. Erlebt intuitives Design für komplexe Anwendungen.",
+  "canonical": "https://www.thepeaklab.com/leistungen/ux-engineering",
+  "robots": null
+ },
+ {
+  "route": "/loesungen",
+  "file": "src/pages/loesungen.astro",
+  "wfPage": "6a159ab6c6ea457ac147ba84",
+  "title": "Digitale Lösungen: Schneller am Ziel | the peak lab",
+  "description": "Die Basis steht, den Rest bauen wir für euch. Entdeckt unsere anpassbaren Lösungen für KI, Vertrieb & Service.",
+  "canonical": "https://www.thepeaklab.com/loesungen",
+  "robots": null
+ },
+ {
+  "route": "/loesungen/barrierefreiheit",
+  "file": "src/pages/loesungen/barrierefreiheit.astro",
+  "wfPage": "6a33a5f8a8add156df00a807",
+  "title": "Barrierefreiheit: Software für alle User | the peak lab",
+  "description": "Orientiert an WCAG und BITV machen wir eure Software für alle zugänglich und begeistern durch Usability.",
+  "canonical": "https://www.thepeaklab.com/loesungen/barrierefreiheit",
+  "robots": null
+ },
+ {
+  "route": "/loesungen/custom-llm",
+  "file": "src/pages/loesungen/custom-llm.astro",
+  "wfPage": "6a325966cc776929b91b2a9b",
+  "title": "Custom LLM: Eure eigene, sichere KI | the peak lab",
+  "description": "Eure KI trainiert auf eurem Fachwissen. Wir entwickeln maßgeschneiderte und datenschutzkonforme Sprachmodelle.",
+  "canonical": "https://www.thepeaklab.com/loesungen/custom-llm",
+  "robots": null
+ },
+ {
+  "route": "/loesungen/data-lakehouse",
+  "file": "src/pages/loesungen/data-lakehouse.astro",
+  "wfPage": "6a325184d3065c8d2106c4cd",
+  "title": "Data Lakehouse: Struktur für eure Daten | the peak lab",
+  "description": "Die flexible Datenbasis für euer Business. Wir schaffen das skalierbare Fundament für sichere Entscheidungen.",
+  "canonical": "https://www.thepeaklab.com/loesungen/data-lakehouse",
+  "robots": null
+ },
+ {
+  "route": "/loesungen/designsysteme",
+  "file": "src/pages/loesungen/designsysteme.astro",
+  "wfPage": "6a33a78584637db7d0f778b6",
+  "title": "Designsysteme: Effizient & konsistent | the peak lab",
+  "description": "Design und Code perfekt vereint. Wir entwickeln skalierbare Designsysteme für mehr Konsistenz und schnelles Tempo.",
+  "canonical": "https://www.thepeaklab.com/loesungen/designsysteme",
+  "robots": null
+ },
+ {
+  "route": "/loesungen/predictive-maintenance",
+  "file": "src/pages/loesungen/predictive-maintenance.astro",
+  "wfPage": "6a315a508512a285afd3f2d6",
+  "title": "Predictive Maintenance: Ausfälle minimieren | the peak lab",
+  "description": "Ungeplante Stillstände reduzieren. Wir machen eure Maschinendaten vorausschauend nutzbar für stabilere Prozesse.",
+  "canonical": "https://www.thepeaklab.com/loesungen/predictive-maintenance",
+  "robots": null
+ },
+ {
+  "route": "/loesungen/rapid-prototyping",
+  "file": "src/pages/loesungen/rapid-prototyping.astro",
+  "wfPage": "6a33a420ff3cd64e6d5771d8",
+  "title": "Rapid Prototyping: Ideen schnell testen | the peak lab",
+  "description": "Erst testen, dann bauen. Wir erstellen interaktive Demos für Nutzerfeedback vor dem Entwicklungsstart.",
+  "canonical": "https://www.thepeaklab.com/loesungen/rapid-prototyping",
+  "robots": null
+ },
+ {
+  "route": "/loesungen/service-vertriebsplattformen",
+  "file": "src/pages/loesungen/service-vertriebsplattformen.astro",
+  "wfPage": "6a325c8ccc776929b91e7ccd",
+  "title": "Service- & Vertriebsplattformen: Prozesse digitalisieren | the peak lab",
+  "description": "Schluss mit langsamen Abläufen. Wir entwickeln digitale Plattformen, die eure Teams entlasten und Kunden begeistern.",
+  "canonical": "https://www.thepeaklab.com/loesungen/service-vertriebsplattformen",
+  "robots": null
+ },
+ {
+  "route": "/loesungen/servicedesk-und-support-management",
+  "file": "src/pages/loesungen/servicedesk-und-support-management.astro",
+  "wfPage": "6a326273a9828abcd95dcbfe",
+  "title": "ServiceDesk & Supportmanagement: Stabiler IT-Betrieb | the peak lab",
+  "description": "Wir halten euch den Rücken frei. Zuverlässiger Support und kontinuierliche Optimierung eurer Systeme nach dem Release.",
+  "canonical": "https://www.thepeaklab.com/loesungen/servicedesk-und-support-management",
+  "robots": null
+ },
+ {
+  "route": "/loesungen/vertriebs-praesentationsloesung",
+  "file": "src/pages/loesungen/vertriebs-praesentationsloesung.astro",
+  "wfPage": "6a3260c39dd1e3aef1db33f4",
+  "title": "Vertriebs- & Präsentationslösung: Starker Auftritt | the peak lab",
+  "description": "Überzeugend präsentieren. Mit unseren interaktiven Lösungen punktet euer Sales-Team bei jedem Kundentermin.",
+  "canonical": "https://www.thepeaklab.com/loesungen/vertriebs-praesentationsloesung",
+  "robots": null
+ },
+ {
+  "route": "/projekte",
+  "file": "src/pages/projekte.astro",
+  "wfPage": "64b6f43b7d860df2917ff7d3",
+  "title": "Projekte & Case Studies: Einblick in unsere Lösungen | the peak lab",
+  "description": "Echte Lösungen für eure Business-Herausforderungen. Entdeckt unsere Referenzen von KI bis Cloud.",
+  "canonical": "https://www.thepeaklab.com/projekte",
+  "robots": null
+ },
+ {
+  "route": "/referenz/cleverreach",
+  "file": "src/pages/referenz/cleverreach.astro",
+  "wfPage": "6aeddf1c02277cb5f2eeefb4",
+  "title": "the peak lab - Projekt: CleverReach Rebranding",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/referenz/cleverreach",
+  "robots": null
+ },
+ {
+  "route": "/referenz/core-oldenburg",
+  "file": "src/pages/referenz/core-oldenburg.astro",
+  "wfPage": "6af1ddfd6063d5ba4325a42b",
+  "title": "the peak lab - Projekt: CORE Oldenburg",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/referenz/core-oldenburg",
+  "robots": null
+ },
+ {
+  "route": "/referenz/curaspace",
+  "file": "src/pages/referenz/curaspace.astro",
+  "wfPage": "6aec4a4848953e711dc00879",
+  "title": "the peak lab - Projekt: Cura Space",
+  "description": "Mixed Reality revolutioniert Notfall- und Regelversorgung",
+  "canonical": "https://www.thepeaklab.com/referenz/curaspace",
+  "robots": null
+ },
+ {
+  "route": "/referenz/enercon-plattform",
+  "file": "src/pages/referenz/enercon-plattform.astro",
+  "wfPage": "6af1d140cbf38c3fd8f122fc",
+  "title": "the peak lab - Projekt: Enercon",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/referenz/enercon-plattform",
+  "robots": null
+ },
+ {
+  "route": "/referenz/enercon-sip-mobile",
+  "file": "src/pages/referenz/enercon-sip-mobile.astro",
+  "wfPage": "6af1a508949c285adca1e726",
+  "title": "the peak lab - Projekt: Enercon SIP mobile",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/referenz/enercon-sip-mobile",
+  "robots": null
+ },
+ {
+  "route": "/referenz/energieversorger",
+  "file": "src/pages/referenz/energieversorger.astro",
+  "wfPage": "6af1ddfda27d6ca17639508a",
+  "title": "the peak lab - Projekt: Energieversorger App",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/referenz/energieversorger",
+  "robots": null
+ },
+ {
+  "route": "/referenz/ewe-go-app",
+  "file": "src/pages/referenz/ewe-go-app.astro",
+  "wfPage": "6af1ddfe8f5f9e3d1b91e6e7",
+  "title": "the peak lab - Projekt: EWE GO App",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/referenz/ewe-go-app",
+  "robots": null
+ },
+ {
+  "route": "/referenz/icompanion",
+  "file": "src/pages/referenz/icompanion.astro",
+  "wfPage": "6aeddd8cad9229ea489aa97e",
+  "title": "the peak lab - Projekt: iCompanion",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/referenz/icompanion",
+  "robots": null
+ },
+ {
+  "route": "/referenz/intelliknife",
+  "file": "src/pages/referenz/intelliknife.astro",
+  "wfPage": "6af1d13f219ded060c7a2ada",
+  "title": "the peak lab - Projekt: IntelliKnife",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/referenz/intelliknife",
+  "robots": null
+ },
+ {
+  "route": "/referenz/iqon",
+  "file": "src/pages/referenz/iqon.astro",
+  "wfPage": "6af1ddfcd1a3e4f5a22689bd",
+  "title": "the peak lab - Projekt: IQON Oldenburg",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/referenz/iqon",
+  "robots": null
+ },
+ {
+  "route": "/referenz/marvin",
+  "file": "src/pages/referenz/marvin.astro",
+  "wfPage": "6aede14b28e152a57854e6a6",
+  "title": "the peak lab - Projekt: Marvin AI",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/referenz/marvin",
+  "robots": null
+ },
+ {
+  "route": "/referenz/peakwind",
+  "file": "src/pages/referenz/peakwind.astro",
+  "wfPage": "6af1a5076dc7be1930e20166",
+  "title": "the peak lab - Projekt: PeakWind",
+  "description": "Mixed Reality für das Monitoring von Windparks",
+  "canonical": "https://www.thepeaklab.com/referenz/peakwind",
+  "robots": null
+ },
+ {
+  "route": "/referenz/ppc-ag",
+  "file": "src/pages/referenz/ppc-ag.astro",
+  "wfPage": "6af1c153bc0c679c87625717",
+  "title": "the peak lab - Projekt: PPC Network Management Software",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/referenz/ppc-ag",
+  "robots": null
+ },
+ {
+  "route": "/referenz/skillsmatch",
+  "file": "src/pages/referenz/skillsmatch.astro",
+  "wfPage": "6af1a5071c76afa2e8fcb45c",
+  "title": "the peak lab - Projekt: GIZ Skillsmatch",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/referenz/skillsmatch",
+  "robots": null
+ },
+ {
+  "route": "/referenz/solarpark-management",
+  "file": "src/pages/referenz/solarpark-management.astro",
+  "wfPage": "6af1c15227b2345935a4638c",
+  "title": "the peak lab - Solarpark Management",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/referenz/solarpark-management",
+  "robots": null
+ },
+ {
+  "route": "/referenz/tvs",
+  "file": "src/pages/referenz/tvs.astro",
+  "wfPage": "6aeb57ce6999fc07b2157567",
+  "title": "the peak lab - Projekt: TVS Motor Company",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/referenz/tvs",
+  "robots": null
+ },
+ {
+  "route": "/referenz/webid-wallet",
+  "file": "src/pages/referenz/webid-wallet.astro",
+  "wfPage": "6af1d141cc1187efc25c2e17",
+  "title": "the peak lab - Projekt: WebID Wallet",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/referenz/webid-wallet",
+  "robots": null
+ },
+ {
+  "route": "/review/doepker",
+  "file": "src/pages/review/doepker.astro",
+  "wfPage": "6aec9735f142af996be54729",
+  "title": "the peak lab - Projekt: Döpker Projektgesellschaft",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/review/doepker",
+  "robots": null
+ },
+ {
+  "route": "/review/ewr-ag",
+  "file": "src/pages/review/ewr-ag.astro",
+  "wfPage": "6af1c1523ae2e0a5739cbef2",
+  "title": "EWR AG",
+  "description": "the peak lab macht aus komplexen Anforderungen einfache Lösungen, die begeistern. In der Cloud, im Web und Mobile.",
+  "canonical": "https://www.thepeaklab.com/review/ewr-ag",
+  "robots": null
+ },
+ {
+  "route": "/team",
+  "file": "src/pages/team.astro",
+  "wfPage": "64b6f43b7d860df2917ff7d5",
+  "title": "Über uns: Euer Team für digitale Transformation | the peak lab",
+  "description": "Strategische Weitsicht & echte Umsetzungsstärke. Das Team von the peak lab im CORE Oldenburg stellt sich vor.",
+  "canonical": "https://www.thepeaklab.com/team",
+  "robots": null
+ }
+]

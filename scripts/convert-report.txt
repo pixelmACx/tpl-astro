@@ -1,0 +1,104 @@
+Assets kopiert nach public/
+Layout: 9 Head-Elemente, 1 Body-Präfix, 0 Body-Suffix gemeinsam
+404.html -> src/pages/404.astro
+bestatigung.html -> src/pages/bestatigung.astro
+datenschutz.html -> src/pages/datenschutz.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+impressum.html -> src/pages/impressum.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+index.html -> src/pages/index.astro
+  CMS-Liste -> referenzen {"orderBy": {"sort_home": "desc"}}
+  CMS-Liste -> kunden_logos {"orderBy": {"sortierung": "asc"}}
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+karriere.html -> src/pages/karriere.astro
+  CMS-Liste -> benefits {"orderBy": {"sortierung": "asc"}}
+  CMS-Liste -> jobs {"orderBy": {"sortierung": "asc"}}
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+kontakt.html -> src/pages/kontakt.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+leistungen.html -> src/pages/leistungen.astro
+  CMS-Liste -> kunden_logos {"orderBy": {"sortierung": "asc"}}
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+leistungen/beratung-strategie.html -> src/pages/leistungen/beratung-strategie.astro
+  CMS-Liste -> referenzen {"orderBy": {"sort": "desc"}, "where": {"kategorie": "beratung-strategie"}}
+  CMS-Liste -> kunden_logos {"orderBy": {"sortierung": "asc"}}
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+leistungen/data-intelligence-ki.html -> src/pages/leistungen/data-intelligence-ki.astro
+  Navigation ist eine Variante (z.B. dunkel) – bleibt in der Seite
+  CMS-Liste -> referenzen {"orderBy": {"sort": "desc"}, "where": {"kategorie": "data-intelligence-ki"}}
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+leistungen/softwareentwicklung.html -> src/pages/leistungen/softwareentwicklung.astro
+  CMS-Liste -> referenzen {"orderBy": {"sort": "desc"}, "where": {"kategorie": "softwareentwicklung-cloud"}}
+  CMS-Liste -> kunden_logos {"orderBy": {"sortierung": "asc"}}
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+leistungen/ux-engineering.html -> src/pages/leistungen/ux-engineering.astro
+  CMS-Liste -> referenzen {"orderBy": {"sort": "desc"}, "where": {"kategorie": "ux-engineering"}}
+  CMS-Liste -> kunden_logos {"orderBy": {"sortierung": "asc"}}
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+loesungen.html -> src/pages/loesungen.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+loesungen/barrierefreiheit.html -> src/pages/loesungen/barrierefreiheit.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+loesungen/custom-llm.html -> src/pages/loesungen/custom-llm.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+loesungen/data-lakehouse.html -> src/pages/loesungen/data-lakehouse.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+loesungen/designsysteme.html -> src/pages/loesungen/designsysteme.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+loesungen/predictive-maintenance.html -> src/pages/loesungen/predictive-maintenance.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+loesungen/rapid-prototyping.html -> src/pages/loesungen/rapid-prototyping.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+loesungen/service-vertriebsplattformen.html -> src/pages/loesungen/service-vertriebsplattformen.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+loesungen/servicedesk-und-support-management.html -> src/pages/loesungen/servicedesk-und-support-management.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+loesungen/vertriebs-praesentationsloesung.html -> src/pages/loesungen/vertriebs-praesentationsloesung.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+projekte.html -> src/pages/projekte.astro
+  CMS-Liste -> referenzen {"orderBy": {"sort": "desc"}}
+  CMS-Liste -> kunden_logos {"orderBy": {"sortierung": "asc"}}
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+referenz/cleverreach.html -> src/pages/referenz/cleverreach.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+referenz/core-oldenburg.html -> src/pages/referenz/core-oldenburg.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+referenz/curaspace.html -> src/pages/referenz/curaspace.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+referenz/enercon-plattform.html -> src/pages/referenz/enercon-plattform.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+referenz/enercon-sip-mobile.html -> src/pages/referenz/enercon-sip-mobile.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+referenz/energieversorger.html -> src/pages/referenz/energieversorger.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+referenz/ewe-go-app.html -> src/pages/referenz/ewe-go-app.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+referenz/icompanion.html -> src/pages/referenz/icompanion.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+referenz/intelliknife.html -> src/pages/referenz/intelliknife.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+referenz/iqon.html -> src/pages/referenz/iqon.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+referenz/marvin.html -> src/pages/referenz/marvin.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+referenz/peakwind.html -> src/pages/referenz/peakwind.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+referenz/ppc-ag.html -> src/pages/referenz/ppc-ag.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+referenz/skillsmatch.html -> src/pages/referenz/skillsmatch.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+referenz/solarpark-management.html -> src/pages/referenz/solarpark-management.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+referenz/tvs.html -> src/pages/referenz/tvs.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+referenz/webid-wallet.html -> src/pages/referenz/webid-wallet.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+review/doepker.html -> src/pages/review/doepker.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+review/ewr-ag.html -> src/pages/review/ewr-ag.astro
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+team.html -> src/pages/team.astro
+  CMS-Liste -> team_slider {"orderBy": {"sortierung": "asc"}}
+  CMS-Liste -> team_slider {"orderBy": {"sortierung": "asc"}}
+  CMS-Liste -> next_nav {"orderBy": {"reihenfolge": "asc"}}
+43 Seiten erzeugt

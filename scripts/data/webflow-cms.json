@@ -1,0 +1,1438 @@
+{
+ "referenzliste": [
+  {
+   "id": "6acf8f9fcee88710effa6c16",
+   "draft": false,
+   "archived": false,
+   "subline": "Solarpark Management",
+   "thumbnail-2": {
+    "fileId": "6ad25172a4b03c6614720d04",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6ad25172a4b03c6614720d04_solarpark-teaser.webp",
+    "alt": null
+   },
+   "ki-generiert": false,
+   "link": "/referenz/solarpark-management",
+   "sortierung-startseite": 17,
+   "sortierung": 17,
+   "kategorien": null,
+   "name": "Dienstleister für PV-Anlagenbetrieb",
+   "slug": "dienstleister-fur-pv-anlagenbetrieb"
+  },
+  {
+   "id": "6abe18ce63f5c41ce3e0f50f",
+   "draft": false,
+   "archived": false,
+   "subline": "E-Scooter per Smartphone mieten & bezahlen.",
+   "thumbnail-2": {
+    "fileId": "6ac3b8aa3da444a643aa8b09",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6ac3b8aa3da444a643aa8b09_tvs-teaser.webp",
+    "alt": null
+   },
+   "ki-generiert": false,
+   "link": "/referenz/tvs",
+   "sortierung-startseite": 16,
+   "sortierung": 16,
+   "kategorien": null,
+   "name": "TVS Motor Company",
+   "slug": "tvs"
+  },
+  {
+   "id": "6a748074b5beae2f174a010c",
+   "draft": false,
+   "archived": false,
+   "subline": "Interaktiver Vertrieb für den Außendienst.",
+   "thumbnail-2": {
+    "fileId": "6a7481b972f633f84de87e81",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6a7481b972f633f84de87e81_icompanion-vorschau.webp",
+    "alt": null
+   },
+   "ki-generiert": false,
+   "link": "/referenz/icompanion",
+   "sortierung-startseite": 14,
+   "sortierung": 14,
+   "kategorien": null,
+   "name": "Gedeon Richter Pharma GmbH",
+   "slug": "gedeon-richter"
+  },
+  {
+   "id": "6a67555327f454dd6849d71d",
+   "draft": false,
+   "archived": false,
+   "subline": "Echtzeit-Monitoring mit Apple Vision Pro.",
+   "thumbnail-2": {
+    "fileId": "6a67637f5f545c5cba9c700e",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6a67637f5f545c5cba9c700e_thumb-peakwind.webp",
+    "alt": null
+   },
+   "ki-generiert": true,
+   "link": "/referenz/peakwind",
+   "sortierung-startseite": 13,
+   "sortierung": 13,
+   "kategorien": null,
+   "name": "PeakWind",
+   "slug": "windpark-monitoring"
+  },
+  {
+   "id": "6917001240558ee3e574ffe9",
+   "draft": false,
+   "archived": false,
+   "subline": "Apple Vision Pro Prototyp für die Notaufnahme.",
+   "thumbnail-2": {
+    "fileId": "6a855b7c9f47814a479444e7",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6a855b7c9f47814a479444e7_pius-thumb.avif",
+    "alt": null
+   },
+   "ki-generiert": true,
+   "link": "/referenz/curaspace",
+   "sortierung-startseite": 11,
+   "sortierung": 11,
+   "kategorien": null,
+   "name": "Pius-Hospital Oldenburg",
+   "slug": "pius-hospital-oldenburg"
+  },
+  {
+   "id": "68398b078ca4e8c141dec537",
+   "draft": false,
+   "archived": false,
+   "subline": "Daten zentral nutzbar machen – dank Cloud & Data Lake.",
+   "thumbnail-2": {
+    "fileId": "6a8eea9f7a60f5052e35fa6f",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6a8eea9f7a60f5052e35fa6f_project-image-enercon-plattform.jpg",
+    "alt": null
+   },
+   "ki-generiert": false,
+   "link": "/referenz/enercon-plattform",
+   "sortierung-startseite": 15,
+   "sortierung": 15,
+   "kategorien": null,
+   "name": "ENERCON Global GmbH",
+   "slug": "enercon-plattform"
+  },
+  {
+   "id": "68270cafd6015f731eb222ca",
+   "draft": false,
+   "archived": false,
+   "subline": "Dank KI mehr Zeit fürs Wesentliche.",
+   "thumbnail-2": {
+    "fileId": "68270dc50b3332de8a5e2059",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/68270dc50b3332de8a5e2059_marvin-thumb.avif",
+    "alt": null
+   },
+   "ki-generiert": false,
+   "link": "/referenz/marvin",
+   "sortierung-startseite": 12,
+   "sortierung": 12,
+   "kategorien": [
+    "6acf9c42a0ac83ca82dd4e2c"
+   ],
+   "name": "MARVIN AI",
+   "slug": "marvin-ai"
+  },
+  {
+   "id": "6749d0759779113251f6b479",
+   "draft": false,
+   "archived": false,
+   "subline": "Der neue Kern der Stadt.",
+   "thumbnail-2": {
+    "fileId": "674c40b7ba458e09cc449ab6",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/674c40b7ba458e09cc449ab6_core-thumb.avif",
+    "alt": null
+   },
+   "ki-generiert": false,
+   "link": "/referenz/core-oldenburg",
+   "sortierung-startseite": 2,
+   "sortierung": 2,
+   "kategorien": null,
+   "name": "CORE Oldenburg",
+   "slug": "core-oldenburg"
+  },
+  {
+   "id": "6749d05c3e5c5a95869a0c20",
+   "draft": false,
+   "archived": false,
+   "subline": "KI-gestützte Karriereplattform für Ostafrika.",
+   "thumbnail-2": {
+    "fileId": "674c410a11bf5448ab373750",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/674c410a11bf5448ab373750_skillsmatch-thumb.avif",
+    "alt": null
+   },
+   "ki-generiert": false,
+   "link": "/referenz/skillsmatch",
+   "sortierung-startseite": 3,
+   "sortierung": 3,
+   "kategorien": null,
+   "name": "GIZ GmbH",
+   "slug": "skillsmatch"
+  },
+  {
+   "id": "6749d037e18911fb58074294",
+   "draft": false,
+   "archived": false,
+   "subline": "Wo Ideen Wirklichkeit werden.",
+   "thumbnail-2": {
+    "fileId": "674c4112f47212f0fe1e7151",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/674c4112f47212f0fe1e7151_iqon-thumb.avif",
+    "alt": null
+   },
+   "ki-generiert": false,
+   "link": "/referenz/iqon",
+   "sortierung-startseite": 1,
+   "sortierung": 1,
+   "kategorien": null,
+   "name": "IQON",
+   "slug": "iqon"
+  },
+  {
+   "id": "6749d01d419e4a1bccd43fdd",
+   "draft": false,
+   "archived": false,
+   "subline": "Solarenergie im virtuellen Konto speichern.",
+   "thumbnail-2": {
+    "fileId": "6aeb4a43ecc5e1545c5421d3",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6aeb4a43ecc5e1545c5421d3_6aeb49c107157462989a2da8_energieapp-thumb.avif",
+    "alt": "Smartphone mit der Energie-App für Solarstrom"
+   },
+   "ki-generiert": false,
+   "link": "/referenz/energieversorger",
+   "sortierung-startseite": 7,
+   "sortierung": 7,
+   "kategorien": null,
+   "name": "Energieversorger",
+   "slug": "energieversorger"
+  },
+  {
+   "id": "6749cfeb6fef3112b686e4e0",
+   "draft": false,
+   "archived": false,
+   "subline": "Smartmetergateways auf einen Blick.",
+   "thumbnail-2": {
+    "fileId": "674c4133b061743931e2e353",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/674c4133b061743931e2e353_ppc-thumb.avif",
+    "alt": null
+   },
+   "ki-generiert": false,
+   "link": "/referenz/ppc-ag",
+   "sortierung-startseite": 9,
+   "sortierung": 9,
+   "kategorien": null,
+   "name": "PPC AG",
+   "slug": "ppc-ag"
+  },
+  {
+   "id": "6749cfd0efd1a37b5104a6b7",
+   "draft": false,
+   "archived": false,
+   "subline": "Windenergie Performance in Echtzeit.",
+   "thumbnail-2": {
+    "fileId": "674c414bdb39f6e0df157d4e",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/674c414bdb39f6e0df157d4e_enercon-sip-thumb.avif",
+    "alt": null
+   },
+   "ki-generiert": false,
+   "link": "/referenz/enercon-sip-mobile",
+   "sortierung-startseite": 10,
+   "sortierung": 10,
+   "kategorien": [
+    "6acf9c42a0ac83ca82dd4e2c"
+   ],
+   "name": "ENERCON Global GmbH",
+   "slug": "enercon-sip-mobile"
+  },
+  {
+   "id": "6749cfadef445b2b756edb7a",
+   "draft": false,
+   "archived": false,
+   "subline": "Die digitale Brieftasche.",
+   "thumbnail-2": {
+    "fileId": "674c4157ba458e09cc44e551",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/674c4157ba458e09cc44e551_web-id-thumb.avif",
+    "alt": null
+   },
+   "ki-generiert": false,
+   "link": "/referenz/webid-wallet",
+   "sortierung-startseite": 8,
+   "sortierung": 8,
+   "kategorien": null,
+   "name": "WebID Solutions GmbH",
+   "slug": "webid-wallet"
+  },
+  {
+   "id": "6749cf56d4977682bbdc9292",
+   "draft": false,
+   "archived": false,
+   "subline": "Das smarte Schneidesystem.",
+   "thumbnail-2": {
+    "fileId": "673729e838fdfe7ea311e43a",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/673729e838fdfe7ea311e43a_intelliknife-thumb.avif",
+    "alt": null
+   },
+   "ki-generiert": false,
+   "link": "/referenz/intelliknife",
+   "sortierung-startseite": 6,
+   "sortierung": 6,
+   "kategorien": null,
+   "name": "Smarte Industrial-IoT-Software",
+   "slug": "intelliknife"
+  },
+  {
+   "id": "6749cf3b6ac206d7c58cb757",
+   "draft": false,
+   "archived": false,
+   "subline": "Ladesäule finden, Auto laden & online zahlen.",
+   "thumbnail-2": {
+    "fileId": "673729cb416b0d4680a86ff2",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/673729cb416b0d4680a86ff2_ewego-thumb.avif",
+    "alt": null
+   },
+   "ki-generiert": false,
+   "link": "/referenz/ewe-go-app",
+   "sortierung-startseite": 4,
+   "sortierung": 4,
+   "kategorien": null,
+   "name": "EWE Go GmbH",
+   "slug": "ewe-go-app"
+  },
+  {
+   "id": "6749ceb7381522af008d7ccf",
+   "draft": false,
+   "archived": false,
+   "subline": "E-Mail-Marketing für alle.",
+   "thumbnail-2": {
+    "fileId": "673729b138fdfe7ea311a859",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/673729b138fdfe7ea311a859_cleverreach-thumb.avif",
+    "alt": null
+   },
+   "ki-generiert": false,
+   "link": "/referenz/cleverreach",
+   "sortierung-startseite": 5,
+   "sortierung": 5,
+   "kategorien": null,
+   "name": "CleverReach GmbH & Co. KG",
+   "slug": "cleverreach"
+  }
+ ],
+ "projekt-kategorie": [
+  {
+   "id": "6acf9c42a0ac83ca82dd4e2c",
+   "draft": false,
+   "archived": false,
+   "name": "Data Intelligence & KI",
+   "slug": "data-intelligence-ki"
+  },
+  {
+   "id": "6acf9c42a0ac83ca82dd4e2a",
+   "draft": false,
+   "archived": false,
+   "name": "Softwareentwicklung & Cloud",
+   "slug": "softwareentwicklung-cloud"
+  },
+  {
+   "id": "6acf9c42a0ac83ca82dd4e28",
+   "draft": false,
+   "archived": false,
+   "name": "UX Engineering",
+   "slug": "ux-engineering"
+  },
+  {
+   "id": "6acf9c42a0ac83ca82dd4e26",
+   "draft": false,
+   "archived": false,
+   "name": "Beratung & Strategie",
+   "slug": "beratung-strategie"
+  }
+ ],
+ "next-nav": [
+  {
+   "id": "6ad086987ae69779745bbe64",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 83,
+   "button-text": "Mehr zu Solarpark Management",
+   "url": "/referenz/solarpark-management",
+   "name": "Solarpark Management",
+   "slug": "solarpark-management"
+  },
+  {
+   "id": "6ac3b76c0d0fa0da4be4138f",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 84,
+   "button-text": "Mehr zu TVS",
+   "url": "/referenz/tvs",
+   "name": "TVS",
+   "slug": "tvs"
+  },
+  {
+   "id": "6a7f2526da8afd1b04db8d19",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 85,
+   "button-text": "Mehr zu Enercon",
+   "url": "/referenz/enercon-plattform",
+   "name": "Enercon",
+   "slug": "enercon-plattform"
+  },
+  {
+   "id": "6a6b4b9e929f91dfcd35fe3d",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 94,
+   "button-text": "Mehr zu IntelliKnife",
+   "url": "/referenz/intelliknife",
+   "name": "IntelliKnife",
+   "slug": "intelliknife"
+  },
+  {
+   "id": "6a61fc8774001fa0c9e4e6b3",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 87,
+   "button-text": "Mehr zu Gedeon Richter",
+   "url": "/referenz/icompanion",
+   "name": "Gedeon Richter",
+   "slug": "gedeon-richter"
+  },
+  {
+   "id": "6a61fc4107bd3dfc7ac8af07",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 86,
+   "button-text": "Mehr zu PeakWind",
+   "url": "/referenz/peakwind",
+   "name": "PeakWind",
+   "slug": "peak-wind"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac54",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": null,
+   "button-text": null,
+   "url": "/datenschutz",
+   "name": "Datenschutz",
+   "slug": "datenschutz"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac51",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": null,
+   "button-text": null,
+   "url": "/impressum",
+   "name": "Impressum",
+   "slug": "impressum"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac4e",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 102,
+   "button-text": "Zum Kontakt",
+   "url": "/kontakt",
+   "name": "Kontakt",
+   "slug": "kontakt"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac4b",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 101,
+   "button-text": "Werde Teil von the peak lab",
+   "url": "/karriere",
+   "name": "Karriere",
+   "slug": "karriere"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac48",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 100,
+   "button-text": "Mehr über uns",
+   "url": "/team",
+   "name": "Team",
+   "slug": "team"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac45",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 99,
+   "button-text": "Mehr zu IQON",
+   "url": "/referenz/iqon",
+   "name": "IQON",
+   "slug": "iqon"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac42",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 98,
+   "button-text": "Mehr zu CORE Oldenburg",
+   "url": "/referenz/core-oldenburg",
+   "name": "CORE Oldenburg",
+   "slug": "core-oldenburg"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac3f",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 97,
+   "button-text": "Mehr zu GIZ GmbH",
+   "url": "/referenz/skillsmatch",
+   "name": "Skillsmatch",
+   "slug": "skillsmatch"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac3c",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 96,
+   "button-text": "Mehr zu EWE Go GmbH",
+   "url": "/referenz/ewe-go-app",
+   "name": "EWE GO App",
+   "slug": "ewe-go-app"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac39",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 95,
+   "button-text": "Mehr zu CleverReach GmbH & Co. KG",
+   "url": "/referenz/cleverreach",
+   "name": "CleverReach",
+   "slug": "cleverreach"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac36",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 93,
+   "button-text": "Mehr zu Energieversorger",
+   "url": "/referenz/energieversorger",
+   "name": "Energieversorger",
+   "slug": "energieversorger"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac33",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 92,
+   "button-text": "Mehr zu WebID Solutions GmbH",
+   "url": "/referenz/webid-wallet",
+   "name": "WebID Wallet",
+   "slug": "webid-wallet"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac30",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 91,
+   "button-text": "Mehr zu PPC AG",
+   "url": "/referenz/ppc-ag",
+   "name": "PPC AG",
+   "slug": "ppc-ag"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac2d",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 90,
+   "button-text": "Mehr zu ENERCON Global GmbH",
+   "url": "/referenz/enercon-sip-mobile",
+   "name": "ENERCON SIP App",
+   "slug": "enercon-sip-app"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac2a",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 89,
+   "button-text": "Mehr zu Pius-Hospital Oldenburg",
+   "url": "/referenz/curaspace",
+   "name": "Pius Hospital Oldenburg - Cura Space",
+   "slug": "pius-hospital-oldenburg---cura-space"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac27",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 88,
+   "button-text": "Mehr zu MARVIN AI",
+   "url": "/referenz/marvin",
+   "name": "Marvin AI",
+   "slug": "marvin-ai"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac24",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 17,
+   "button-text": "Unsere Projekte im Detail ",
+   "url": "/projekte",
+   "name": "Projekte",
+   "slug": "projekte"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac21",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 16,
+   "button-text": "Mehr zu ServiceDesk- & Supportmanagement",
+   "url": "/loesungen/servicedesk-und-support-management",
+   "name": "ServiceDesk- & Supportmanagement",
+   "slug": "servicedesk--und-support-management"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac1e",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 15,
+   "button-text": "Mehr zu Vertriebs- & Präsentationslösung",
+   "url": "/loesungen/vertriebs-praesentationsloesung",
+   "name": "Vertriebs- & Präsentationslösung",
+   "slug": "vertriebs--und-prasentationslosung"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac1b",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 14,
+   "button-text": "Mehr zu Service- & Vertriebsplattformen",
+   "url": "/loesungen/service-vertriebsplattformen",
+   "name": "Service- & Vertriebsplattformen",
+   "slug": "service--vertriebsplattformen"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac18",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 13,
+   "button-text": "Mehr zu Designsysteme",
+   "url": "/loesungen/designsysteme",
+   "name": "Designsysteme",
+   "slug": "designsysteme"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac15",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 12,
+   "button-text": "Mehr zu Rapid Prototyping",
+   "url": "/loesungen/rapid-prototyping",
+   "name": "Rapid Prototyping",
+   "slug": "rapid-prototyping"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac12",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 11,
+   "button-text": "Mehr zu Barrierefreiheit",
+   "url": "/loesungen/barrierefreiheit",
+   "name": "Barrierefreiheit",
+   "slug": "barrierefreiheit"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac0f",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 10,
+   "button-text": "Mehr zu Custom LLM",
+   "url": "/loesungen/custom-llm",
+   "name": "Custom LLM",
+   "slug": "custom-llm"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac0c",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 9,
+   "button-text": "Mehr zu Data Lakehouse",
+   "url": "/loesungen/data-lakehouse",
+   "name": "Data Lakehouse",
+   "slug": "data-lakehouse"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac09",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 8,
+   "button-text": "Mehr zu Predictive Maintenance",
+   "url": "/loesungen/predictive-maintenance",
+   "name": "Predictive Maintenance",
+   "slug": "predictive-maintenance"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac06",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 7,
+   "button-text": "Unsere Lösungen im Detail",
+   "url": "/loesungen",
+   "name": "Lösungen",
+   "slug": "losungen"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac03",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 6,
+   "button-text": "Mehr zu Data Intelligence & KI",
+   "url": "/leistungen/data-intelligence-ki",
+   "name": "Data Intelligence KI",
+   "slug": "data-intelligence-ki"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caac00",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 5,
+   "button-text": "Mehr zu Softwareentwicklung & Cloud",
+   "url": "/leistungen/softwareentwicklung",
+   "name": "Softwareentwicklung & Cloud",
+   "slug": "softwareentwicklung-cloud"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caabfd",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 4,
+   "button-text": "Mehr zu UX Engineering",
+   "url": "/leistungen/ux-engineering",
+   "name": "UX Engineering",
+   "slug": "ux-engineering"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caabfa",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 3,
+   "button-text": "Mehr zu Beratung & Strategie",
+   "url": "/leistungen/beratung-strategie",
+   "name": "Beratung & Strategie",
+   "slug": "beratung-strategie"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caabf7",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 2,
+   "button-text": "Unsere Leistungen im Detail",
+   "url": "/leistungen",
+   "name": "Leistungen",
+   "slug": "leistungen"
+  },
+  {
+   "id": "6a54eac548bd28b9d0caabf4",
+   "draft": false,
+   "archived": false,
+   "reihenfolge": 1,
+   "button-text": "Zur Startseite",
+   "url": "/",
+   "name": "Home",
+   "slug": "home"
+  }
+ ],
+ "kunden-logos": [
+  {
+   "id": "6985fa6dc758f2be8887321b",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "6985fa68777497316b2e0657",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6985fa68777497316b2e0657_web-id-logo.svg",
+    "alt": null
+   },
+   "name": "webid",
+   "slug": "webid"
+  },
+  {
+   "id": "6985fa5cff65865813981e6c",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "6985fa59ce5977274603e26f",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6985fa59ce5977274603e26f_vierol-logo.svg",
+    "alt": null
+   },
+   "name": "vierol",
+   "slug": "vierol"
+  },
+  {
+   "id": "6985fa4aae927f6bfac87794",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "6985fa46313c411b9c567761",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6985fa46313c411b9c567761_tvs-logo.svg",
+    "alt": null
+   },
+   "name": "tvs",
+   "slug": "tvs"
+  },
+  {
+   "id": "6985fa39c40d028f2a5cbd02",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "6985fa34fd01fa3777b6a629",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6985fa34fd01fa3777b6a629_pius-logo.svg",
+    "alt": null
+   },
+   "name": "pius-hospital",
+   "slug": "pius-hospital"
+  },
+  {
+   "id": "6985fa1e639f2ca251494de1",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "6985fa1a7fe74758bf95a250",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6985fa1a7fe74758bf95a250_kubus-logo.svg",
+    "alt": null
+   },
+   "name": "kubus-immobilien",
+   "slug": "kubus-immobilien"
+  },
+  {
+   "id": "6985fa0437b380366a638e82",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "6985f9feed362f77c0cea26c",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6985f9feed362f77c0cea26c_icon-logo.svg",
+    "alt": null
+   },
+   "name": "iqon",
+   "slug": "iqon"
+  },
+  {
+   "id": "6985f9ea0bddf7667db64fcb",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "6985f9e376ee0dcc43f70bd4",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6985f9e376ee0dcc43f70bd4_doepker-logo.svg",
+    "alt": null
+   },
+   "name": "doepker-bau",
+   "slug": "doepker-bau"
+  },
+  {
+   "id": "6985f9aea6e10cfc05004039",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "6985f9a8dc5dfa019d0ad511",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6985f9a8dc5dfa019d0ad511_angelis-partner-logo.svg",
+    "alt": null
+   },
+   "name": "Angelis & Partner",
+   "slug": "angelis-partner"
+  },
+  {
+   "id": "6841b70dd00fd6b95c1e1407",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "6841b718c695a554a222d746",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6841b718c695a554a222d746_olb.svg",
+    "alt": null
+   },
+   "name": "olb",
+   "slug": "olb"
+  },
+  {
+   "id": "6841847f2c772ebb6581cdb4",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "684184c5e69158d5950a05d0",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/684184c5e69158d5950a05d0_mvv.svg",
+    "alt": null
+   },
+   "name": "mvv",
+   "slug": "mvv"
+  },
+  {
+   "id": "68418461d64ffd682661aaf5",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "6841846e16140bbe268714f7",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6841846e16140bbe268714f7_mvv-netze.svg",
+    "alt": null
+   },
+   "name": "mvv-netz",
+   "slug": "mvv-netz"
+  },
+  {
+   "id": "68418439bb8b503c00d0e664",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "68418443194aa5013953a843",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/68418443194aa5013953a843_broetje.svg",
+    "alt": null
+   },
+   "name": "broetje-automation",
+   "slug": "broetje-automation"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff7dc",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "64b6f43b7d860df2917ff75f",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/643d42ac61039cd80dfe53cf_enercon.svg",
+    "alt": null
+   },
+   "name": "enercon",
+   "slug": "enercon"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff7de",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "64b6f43b7d860df2917ff760",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/643d426c03135235e9ad9842_pwc.svg",
+    "alt": null
+   },
+   "name": "pwc",
+   "slug": "pwc"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff7a1",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "64b6f43b7d860df2917ff876",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/643d425b851e0b303c21a83c_ppc.svg",
+    "alt": null
+   },
+   "name": "ppc",
+   "slug": "ppc"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff7db",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "64b6f43b7d860df2917ff875",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/643d424ce503a1565ac38089_polar.svg",
+    "alt": null
+   },
+   "name": "polar",
+   "slug": "polar"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff7e0",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "64b6f43b7d860df2917ff75b",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/643d423fad04be6105073bd4_pfalzwerke.svg",
+    "alt": null
+   },
+   "name": "pfalzwerke",
+   "slug": "pfalzwerke"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff78c",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "64b6f43b7d860df2917ff75d",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/643d4229a48889b41fec3d0c_gedeonrichter.svg",
+    "alt": null
+   },
+   "name": "gedeonrichter",
+   "slug": "gedeonrichter"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff7df",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "64b6f43b7d860df2917ff75c",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/643d41fcb12eb515906a02e8_ewr.svg",
+    "alt": null
+   },
+   "name": "ewr",
+   "slug": "ewr"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff7bb",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "64b6f43b7d860df2917ff758",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/643d41ecab5dcf39555ef002_ewego.svg",
+    "alt": null
+   },
+   "name": "ewego",
+   "slug": "ewego"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff7da",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "64b6f43b7d860df2917ff759",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/643d41dd69bf4a11ca72ebb8_ewe.svg",
+    "alt": null
+   },
+   "name": "ewe",
+   "slug": "ewe"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff7dd",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "64b6f43b7d860df2917ff75a",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/643d41c734f67ae22b4e19cb_cleverreach.svg",
+    "alt": null
+   },
+   "name": "cleverreach",
+   "slug": "cleverreach"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff775",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "64b6f43b7d860df2917ff757",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/643d41abe402d47387c60c4e_btc.svg",
+    "alt": null
+   },
+   "name": "btc",
+   "slug": "btc"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff7d9",
+   "draft": false,
+   "archived": false,
+   "logo-svg": {
+    "fileId": "64b6f43b7d860df2917ff756",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/643d419d817061137cd9e58a_ayva.svg",
+    "alt": null
+   },
+   "name": "ayva",
+   "slug": "ayva"
+  }
+ ],
+ "benefits": [
+  {
+   "id": "64b6f43b7d860df2917ff7eb",
+   "draft": false,
+   "archived": false,
+   "icon": {
+    "fileId": "64b6f43b7d860df2917ff765",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/64468836ba6b4899fd9c25bb_hansefit.svg",
+    "alt": null
+   },
+   "text": "Bleibt fit – mit Training, das zu eurem Alltag passt.",
+   "sortierung": 7,
+   "name": "Hansefit",
+   "slug": "hansefit"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff7ef",
+   "draft": true,
+   "archived": true,
+   "icon": {
+    "fileId": "64b6f43b7d860df2917ff764",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/64468819ecc74ee0f4fd3b5b_books.svg",
+    "alt": null
+   },
+   "text": "Sagt uns, welches Wissen euch fehlt, und wir bestellen das passende Buch.",
+   "sortierung": 8,
+   "name": "Bücher",
+   "slug": "bucher"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff7f0",
+   "draft": false,
+   "archived": false,
+   "icon": {
+    "fileId": "64b6f43b7d860df2917ff763",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/64468805cd94767b14043b66_jobrad.svg",
+    "alt": null
+   },
+   "text": "Bleibt mobil – auf dem Weg zur Arbeit und darüber hinaus.",
+   "sortierung": 6,
+   "name": "Job Rad",
+   "slug": "job-rad"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff7ec",
+   "draft": false,
+   "archived": false,
+   "icon": {
+    "fileId": "64b6f43b7d860df2917ff762",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/644687ec6fb62482c7151c71_spendit.svg",
+    "alt": null
+   },
+   "text": "Nutzt euren steuerfreien Zuschuss, um euch jeden Monat etwas Gutes zu tun! Ein kleines Geburtstagsgeschenk gibt’s oben drauf.",
+   "sortierung": 5,
+   "name": "Spendit Card",
+   "slug": "spendit-card"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff7f2",
+   "draft": false,
+   "archived": false,
+   "icon": {
+    "fileId": "64b6f43b7d860df2917ff761",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/644687c9ecc74eab2ffd326d_urlaub.svg",
+    "alt": null
+   },
+   "text": "Opfert eure Urlaubstage nicht für Heiligabend und Silvester – die halben Tage gibt’s als Weihnachtsgeschenk von uns.",
+   "sortierung": 4,
+   "name": "Urlaub Plus",
+   "slug": "urlaub-plus"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff7f1",
+   "draft": false,
+   "archived": true,
+   "icon": {
+    "fileId": "64b6f43b7d860df2917ff7bc",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/644687a6dca652440ccc60b6_technik.svg",
+    "alt": null
+   },
+   "text": "Entscheid selbst, mit welcher Hardware und welchem Betriebssystem du am besten arbeiten kannst.",
+   "sortierung": 3,
+   "name": "Modernste Technik",
+   "slug": "modernste-technik"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff7ee",
+   "draft": false,
+   "archived": false,
+   "icon": {
+    "fileId": "64b6f43b7d860df2917ff7a2",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6446878bb7d83c36fb9193f0_onboarding.svg",
+    "alt": null
+   },
+   "text": "Gestaltet euren Einstieg im eigenen Tempo mit eurem persönlichen Buddy.",
+   "sortierung": 1,
+   "name": "Onboarding",
+   "slug": "onboarding"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff7ed",
+   "draft": false,
+   "archived": false,
+   "icon": {
+    "fileId": "64b6f43b7d860df2917ff75e",
+    "url": "https://cdn.prod.website-files.com/63ec9c87fa7285a5709ed341/6446876229fa8f3844bef86f_arbeitszeiten.svg",
+    "alt": null
+   },
+   "text": "Teilt euch den Tag so ein, wie es für euer Team und euer Leben passt.",
+   "sortierung": 2,
+   "name": "Flexible Arbeitszeiten",
+   "slug": "flexible-arbeitszeiten"
+  }
+ ],
+ "personio": [
+  {
+   "id": "686fa894bd9ade068be6a75a",
+   "draft": false,
+   "archived": true,
+   "zeitraum": "Vollzeit",
+   "job-beschreibung": "<h5 id=\"\">Deine Mission bei uns</h5><p id=\"\"><strong id=\"\">‍</strong>Als Data Scientist (m/w/d) bei the peak lab bist Du der Schlüssel, um aus Daten faszinierende digitale Produkte und intelligente Lösungen zu schmieden. Du tauchst tief in Kundenprojekte und unsere internen Innovationen ein, um mit Deiner Expertise echten Mehrwert zu schaffen und unser Data Science Lab weiter voranzubringen. Deine Mission ist es, den gesamten Weg von der ersten Idee über die Konzeption und Implementierung bis hin zur erfolgreichen Anwendung von KI-gestützten Lösungen aktiv mitzugestalten und unsere Kunden – und uns selbst – digital zu begeistern.</p><h5 id=\"\">Was wir von dir erwarten</h5><ul id=\"\"><li id=\"\">Deine Basis: Du hast ein abgeschlossenes Studium im Bereich Data Science, MINT, BWL/VWL oder einer vergleichbaren Fachrichtung</li><li id=\"\">Deine Erfahrung: Du bringst relevante Berufserfahrung mit (mindestens ein Jahr bei einem Master- oder zwei Jahre bei einem Bachelorabschluss)</li><li id=\"\">Dein Fundament: Du verfügst über ein solides Wissen in Statistik und den theoretischen Konzepten des Machine Learnings</li><li id=\"\">Dein Tech-Stack: Du gehst sicher mit Python, SQL und gängigen ML-Frameworks (z.B. PyTorch, Tensorflow, Scikit-learn) um</li><li id=\"\">Deine Cloud-Expertise: Du hast praktische Erfahrung mit Cloud-Plattformen wie AWS oder Azure und bringst idealerweise Kenntnisse in Technologien wie Apache Spark, Kubernetes, Dask oder Terraform mit</li><li id=\"\">Deine Arbeitsweise: Du nutzt die Code-Versionierung mit Git als Selbstverständlichkeit und bringst ein grundlegendes Verständnis für CI/CD- und MLOps-Praktiken mit</li><li id=\"\">Deine Stärke: Du kommunizierst komplexe, datengetriebene Lösungen klar, verständlich und überzeugend – sowohl im Team als auch im direkten Austausch mit unseren Kunden</li></ul><h5 id=\"\">Was du bei uns tun sollst</h5><ul id=\"\"><li id=\"\">Du bereicherst Kundenprojekte und interne Vorhaben mit Deiner Data Science Expertise und entwickelst innovative, datengetriebene Lösungen</li><li id=\"\">Du implementierst und optimierst Machine Learning Modelle sowie Datenverarbeitungspipelines, vornehmlich auf Cloud-Plattformen wie AWS und Azure, gerne auch unter Nutzung von Plattformen wie Databricks</li><li id=\"\">Du gestaltest den gesamten Data-Science-Prozess end-to-end: von der Anforderungsanalyse und Konzeption über die Entwicklung und Implementierung bis hin zum Testing und Deployment</li><li id=\"\">Du kommunizierst proaktiv und transparent mit allen Stakeholdern – intern im Team mit Product Ownern, Designern und Entwicklern sowie extern mit unseren Kunden, um komplexe Probleme und Lösungen leicht verdaulich zu vermitteln</li><li id=\"\">Du teilst Dein Wissen, bringst neue Ideen ein und trägst zur kontinuierlichen Weiterentwicklung unseres Data Science Labs bei</li></ul><h5 id=\"\">Wer wir sind</h5><p id=\"\">the peak lab bringt Ideen in die digitale Welt. Aus komplexen Anforderungen machen wir klare, einfache Lösungen, die funktionieren. Der Mensch steht bei unseren Ideen und Produkten immer im Mittelpunkt. Wir schaffen Mehrwerte und begeistern. Wir setzen auf modernste Technologien und skalierbare Infrastruktur, um nachhaltige und zukunftssichere Produkte zu entwickeln. Unsere Arbeit basiert auf fünf Schwerpunkten: Strategie &amp; Beratung, UX &amp; Design, Technologie &amp; Entwicklung, Forschung sowie Datenwissenschaften.</p><h5 id=\"\">Worauf wir Wert legen</h5><p id=\"\">Teamgeist, respektvolles Miteinander, ständigen internen Austausch und eine kreative Arbeitsatmosphäre. Flache Organisationsstruktur, eigene Gestaltungsideen, Weiterbildung und Mitbestimmung sind elementar für uns. Wir glauben an den Erfolg durch Iteration, Kollaboration, Kommunikation, Transparenz und Nachhaltigkeit. Dies gilt nicht nur für unsere Teams, sondern auch in Zusammenarbeit mit unseren Kunden.</p><h5 id=\"\">Was wir dir bieten</h5><p id=\"\">Seit 2020 ist Remote Working bei uns der Standard. Das heißt nicht, dass wir keinen festen Treffpunkt mehr haben. Viel mehr bedeutet es, dass wir unsere Prozesse auf die Arbeit aus der Ferne ausrichten. Du kannst also selbst entscheiden, von wo du arbeiten möchtest. Buxtehude, Berlin oder Bayern – Hauptsache, du passt ins Team.</p><p id=\"\">Du hast Bock auf Büro? Dann nutz unsere flexiblen Arbeitsplätze im Oldenburger <a id=\"\" href=\"https://www.core-oldenburg.de/\">CORE</a>.</p><p id=\"\">Als moderner Co-Working-Space hat CORE alles, was du zum Arbeiten brauchst: schnieke Meeting- und Seminarräume, gemütliche Ruhezonen, Sitzecken zum Schnacken, einen Communitytable zum Mittagessen und eine Kaffeeküche. Der Clou: Im Erdgeschoss findest du eine Markthalle, in der es tolle Foodstände und den besten Kaffee der Stadt gibt.</p><p id=\"\">Weitere Benefits findest du unter Karriere auf unserer <a id=\"\" href=\"https://www.thepeaklab.com/karriere\">Website</a>.</p><p id=\"\">Wir hätten dich gern in Festanstellung unter Vertrag und bieten eine faire Bezahlung.</p><h5 id=\"\">Werde Teil unseres Teams</h5><p id=\"\">Interessiert an einem Schreibtisch in der Oldenburger Innenstadt oder einfach remote von zuhause? Dann freuen wir uns auf deine Bewerbung!</p>",
+   "job-id": "2235490",
+   "link": "https://thepeaklab.jobs.personio.de/job/2235490?language=de&display=de",
+   "name": "Data Scientist (m/w/d)",
+   "slug": "data-scientist-m-w-d"
+  },
+  {
+   "id": "67d16793733bbcccda897a19",
+   "draft": false,
+   "archived": true,
+   "zeitraum": "Vollzeit",
+   "job-beschreibung": "<p id=\"\">Gestalte mit uns die digitale Zukunft: Du brennst für agile Softwareentwicklung und möchtest die Produkte von morgen aktiv mitgestalten? Du willst Verantwortung übernehmen, deine Ideen einbringen und dich in einem dynamischen Team weiterentwickeln? Dann bist du bei uns genau richtig! Wir suchen Menschen wie dich – engagiert, neugierig und voller Tatendrang.</p><h5 id=\"\"><strong id=\"\">Was wir von dir erwarten&nbsp;</strong></h5><ul id=\"\"><li>Du hast bereits erste Erfahrungen als Junior Product Owner für komplexe Softwareprodukte im agilen Umfeld gesammelt</li><li>Du triffst Entscheidungen mit Weitblick und förderst die Weiterentwicklung von Produkten</li><li>Du priorisierst Aufgaben im Product-Backlog und ermöglichst deinem Entwicklungsteam fokussiertes Arbeiten</li><li>Du bist empathisch, kannst vermitteln und moderieren – immer mit dem Ziel, das beste Ergebnis für alle Beteiligten zu erreichen</li><li>Du erkennst Hindernisse frühzeitig und reagierst proaktiv mit passenden Lösungen</li><li>Du bist entscheidungsfreudig, hast ein großes Koordinationsgeschick und delegierst effizient</li><li>Du lässt andere gern an deinen Erfahrungen und Erfolgen teilhaben; außerdem zeichnest du dich durch Engagement, Lernbereitschaft und Teamfähigkeit aus&nbsp;</li></ul><h5 id=\"\"><strong id=\"\">Was du bei uns tun sollst</strong></h5><ul id=\"\"><li>Du bist als Junior Product Owner Teil unseres Product Owner Teams und unterstützt laufende Projekte als Bindeglied zwischen Entwicklung, Design und Kunden&nbsp;</li><li>Du verantwortest die Priorisierung sowie die Begleitung von Konzeption, Implementierung und Optimierung von Produkten</li><li>Du entwickelst Produkte kontinuierlich und aus eigenem Antrieb weiter</li><li>Du kommunizierst direkt mit unseren Kunden, nimmst Anforderungen auf und übersetzt sie in klare und umsetzbare User Stories&nbsp;</li><li>Du planst gemeinsam mit dem Product Owner Team die Kunden-Projekte und berücksichtigst dabei die Kapazitäten unseres Teams</li></ul><h5 id=\"\">‍<strong id=\"\">Wer wir sind</strong></h5><p id=\"\">the peak lab bringt Ideen in die digitale Welt. Aus komplexen Anforderungen machen wir klare, einfache Lösungen, die funktionieren. Der Mensch steht bei unseren Ideen und Produkten immer im Mittelpunkt. Wir schaffen Mehrwerte und begeistern. Wir setzen auf modernste Technologien und skalierbare Infrastruktur, um nachhaltige und zukunftssichere Produkte zu entwickeln. Unsere Arbeit basiert auf fünf Schwerpunkten: Strategie &amp; Beratung, UX &amp; Design, Technologie &amp; Entwicklung, Forschung sowie Datenwissenschaften.</p><h5 id=\"\">‍<strong id=\"\">Worauf wir Wert legen</strong></h5><p id=\"\">Teamgeist, respektvolles Miteinander, ständigen internen Austausch und eine kreative Arbeitsatmosphäre. Flache Organisationsstruktur, eigene Gestaltungsideen, Weiterbildung und Mitbestimmung sind elementar für uns. Wir glauben an den Erfolg durch Iteration, Kollaboration, Kommunikation, Transparenz und Nachhaltigkeit. Dies gilt nicht nur für unsere Teams, sondern auch in Zusammenarbeit mit unseren Kunden.</p><h5 id=\"\">‍<strong id=\"\">Was wir dir bieten</strong></h5><p id=\"\">Seit 2020 ist Remote Working bei uns der Standard. Das heißt nicht, dass wir keinen festen Treffpunkt mehr haben. Viel mehr bedeutet es, dass wir unsere Prozesse auf die Arbeit aus der Ferne ausrichten. Du kannst also selbst entscheiden, von wo du arbeiten möchtest. Buxtehude, Berlin oder Bayern – Hauptsache, du passt ins Team.</p><p id=\"\">Du hast Bock auf Büro? Dann nutz unsere flexiblen Arbeitsplätze im Oldenburger <a id=\"\" href=\"https://www.core-oldenburg.de/\">CORE</a>.</p><p id=\"\">Als moderner Co-Working-Space hat CORE alles, was du zum Arbeiten brauchst: schnieke Meeting- und Seminarräume, gemütliche Ruhezonen, Sitzecken zum Schnacken, einen Communitytable zum Mittagessen und eine Kaffeeküche. Der Clou: Im Erdgeschoss findest du eine Markthalle, in der es tolle Foodstände und den besten Kaffee der Stadt gibt.</p><p id=\"\">Weitere Benefits findest du unter Karriere auf unserer <a id=\"\" href=\"https://www.thepeaklab.com/karriere\">Website</a>.</p><p id=\"\">Wir hätten dich gern in Festanstellung unter Vertrag und bieten eine faire Bezahlung.</p><h5 id=\"\">‍<strong id=\"\">Werde Teil unseres Teams</strong></h5><p id=\"\">Interessiert an einem Schreibtisch in der Oldenburger Innenstadt oder einfach remote von zuhause? Dann freuen wir uns auf deine Bewerbung!</p>",
+   "job-id": "1200604",
+   "link": null,
+   "name": "Junior Product Owner (m/w/d)",
+   "slug": "junior-product-owner-m-w-d"
+  },
+  {
+   "id": "67bc7a77e9b2dedb8c2f0a43",
+   "draft": false,
+   "archived": true,
+   "zeitraum": "Vollzeit/Teilzeit",
+   "job-beschreibung": "<p id=\"\">Gemeinsam agil durchstarten! Agil ist für dich mehr als ein Buzzword? Du liebst es, Teams zu befähigen, Prozesse zu verbessern und eine echte agile Kultur zu leben? Dann bist du bei uns genau richtig!</p><h5 id=\"\">‍<strong id=\"\">Was wir von dir erwarten: </strong></h5><ul id=\"\"><li id=\"\">Du hast Erfahrung mit agilen Frameworks und Methoden und weißt, wie man sie an den richtigen Stellen einsetzt</li><li id=\"\">Kommunikation ist dein Ding – du kannst Menschen motivieren, inspirieren und begeistern</li><li id=\"\">Du bist pragmatisch und lösungsorientiert, dabei aber immer mit Herz und Verstand unterwegs</li><li id=\"\">Du hast Lust, mit uns gemeinsam unsere agile Kultur zu stärken und weiterzuentwickeln</li><li id=\"\">Du hast bereits Berufserfahrung als Agile Coach, Scrum Master oder in einer ähnlichen Rolle gesammelt und bist es gewohnt, eng mit Teams zusammenzuarbeiten. Eine entsprechende Qualifikation oder Ausbildung ist von Vorteil – entscheidend ist aber dein agiles Mindset und deine Fähigkeit, Teams zu inspirieren und weiterzuentwickeln. Wenn das nach dir klingt, lass uns quatschen!</li></ul><h5 id=\"\">‍<strong id=\"\">Was du bei uns tun sollst:</strong></h5><ul id=\"\"><li id=\"\">Du unterstützt unsere Teams dabei, agile Methoden (Scrum, Kanban &amp; Co.) nicht nur anzuwenden, sondern wirklich zu leben.</li><li id=\"\">Du förderst eine offene, feedbackbasierte Arbeitskultur und hilfst dabei, kontinuierliche Verbesserung zum Standard zu machen.</li><li id=\"\">Du erkennst Hindernisse und findest gemeinsam mit dem Team clevere Lösungen.</li><li id=\"\">Du moderierst Retros und Workshops – immer mit Blick auf das große Ganze.</li><li id=\"\">Du coachst Teams und Einzelpersonen, unterstützt sie dabei, ihre Stärken zu entfalten, und förderst ein agiles Mindset. Dabei schaffst du Räume für Reflexion und Wachstum</li><li id=\"\">Du bist Sparringsperson für unsere Product Owner und hilfst ihnen, noch besser zu werden.</li></ul><h5 id=\"\">‍<strong id=\"\">Wer wir sind</strong></h5><p id=\"\">the peak lab bringt Ideen in die digitale Welt. Aus komplexen Anforderungen machen wir klare, einfache Lösungen, die funktionieren. Der Mensch steht bei unseren Ideen und Produkten immer im Mittelpunkt. Wir schaffen Mehrwerte und begeistern. Wir setzen auf modernste Technologien und skalierbare Infrastruktur, um nachhaltige und zukunftssichere Produkte zu entwickeln. Unsere Arbeit basiert auf fünf Schwerpunkten: Strategie &amp; Beratung, UX &amp; Design, Technologie &amp; Entwicklung, Forschung sowie Datenwissenschaften.</p><h5 id=\"\">‍<strong id=\"\">Worauf wir Wert legen</strong></h5><p id=\"\">Teamgeist, respektvolles Miteinander, ständigen internen Austausch und eine kreative Arbeitsatmosphäre. Flache Organisationsstruktur, eigene Gestaltungsideen, Weiterbildung und Mitbestimmung sind elementar für uns. Wir glauben an den Erfolg durch Iteration, Kollaboration, Kommunikation, Transparenz und Nachhaltigkeit. Dies gilt nicht nur für unsere Teams, sondern auch in Zusammenarbeit mit unseren Kunden.</p><h5 id=\"\">‍<strong id=\"\">Was wir dir bieten</strong></h5><p id=\"\">Seit 2020 ist Remote Working bei uns der Standard. Das heißt nicht, dass wir keinen festen Treffpunkt mehr haben. Viel mehr bedeutet es, dass wir unsere Prozesse auf die Arbeit aus der Ferne ausrichten. Du kannst also selbst entscheiden, von wo du arbeiten möchtest. Buxtehude, Berlin oder Bayern – Hauptsache, du passt ins Team.</p><p id=\"\">Du hast Bock auf Büro? Dann nutz unsere flexiblen Arbeitsplätze im Oldenburger <a id=\"\" href=\"https://www.core-oldenburg.de/\">CORE</a>.</p><p id=\"\">Als moderner Co-Working-Space hat CORE alles, was du zum Arbeiten brauchst: schnieke Meeting- und Seminarräume, gemütliche Ruhezonen, Sitzecken zum Schnacken, einen Communitytable zum Mittagessen und eine Kaffeeküche. Der Clou: Im Erdgeschoss findest du eine Markthalle, in der es tolle Foodstände und den besten Kaffee der Stadt gibt.</p><p id=\"\">Weitere Benefits findest du unter Karriere auf unserer <a id=\"\" href=\"https://www.thepeaklab.com/karriere\">Website</a>.</p><p id=\"\">Wir hätten dich gern in Festanstellung unter Vertrag und bieten eine faire Bezahlung.</p><h5 id=\"\">‍<strong id=\"\">Werde Teil unseres Teams</strong></h5><p id=\"\">Interessiert an einem Schreibtisch in der Oldenburger Innenstadt oder einfach remote von zuhause? Dann freuen wir uns auf deine Bewerbung!</p>",
+   "job-id": "1988758",
+   "link": null,
+   "name": "Agile Coach (m/w/d)",
+   "slug": "agile-coach-m-w-d"
+  },
+  {
+   "id": "67bc49d3b1603fb2d90510b9",
+   "draft": false,
+   "archived": true,
+   "zeitraum": "Vollzeit",
+   "job-beschreibung": "<h5 id=\"\">Deine Mission bei uns:</h5><p id=\"\">Als Lead Backend &amp; Cloud Developer (m/w/d) bist Du zentral taktgebend für unser Backend &amp; Cloud Team. In der Rolle des Servant Leaders führst Du mit Empathie und Expertise, schaffst die besten Rahmenbedingungen für Dein Team und treibst die Entwicklung moderner Softwareprodukte aktiv voran. Gleichzeitig bist Du Teil unseres Führungsteams, gestaltest strategische Entscheidungen mit und lebst den TPL-Spirit der Zusammenarbeit. Dein Herz schlägt nicht nur für strategische Themen, sondern auch für hands-on Coding und technische Innovation.</p><h5 id=\"\">Was wir von Dir erwarten:</h5><ul id=\"\"><li id=\"\">Du bringst mehrjährige Erfahrung in der Softwareentwicklung mit, idealerweise verfügst Du bereits über Führungserfahrung</li><li id=\"\">Du fühlst dich in Technologien wie Nest.js, TypeScript, Java, MongoDB und Redis zu Hause oder bist motiviert, dich darin weiterzuentwickeln. Auch mit Cloud- und Container-Infrastrukturen wie AWS, Azure, Docker, Terraform oder DataBricks bist du vertraut und hast Lust, dein Wissen gemeinsam mit uns einzubringen und auszubauen</li><li id=\"\">Du lebst moderne Software-Architektur und beherrschst agile Entwicklungsmethoden im Schlaf</li><li id=\"\">Du hast Leadership-DNA, inspirierst, motivierst und entwickelst Menschen weiter. Dabei triffst Du mit Deinem Team fundierte Entscheidungen, die technische Exzellenz und unternehmerisches Denken vereinen</li><li id=\"\">Du bist ein Problemlöser, erkennst Herausforderungen schnell und agierst lösungsorientiert – mit einem klaren Fokus auf Qualität und Effizienz</li><li id=\"\">Du bist ein Ass in Kommunikation, hast Fingerspitzengefühl und ein Talent für Moderation und Vermittlung </li><li id=\"\">Du hast einen klaren Qualitätsfokus: Testgetriebenes Arbeiten ist für Dich und Dein Team keine Option, sondern Standard</li></ul><h5 id=\"\">Was Du bei uns tun sollst:</h5><ul id=\"\"><li id=\"\">Du unterstützt Dein Team als Servant Leader und schaffst ein Umfeld, in dem Innovation, Zusammenarbeit und kontinuierliche Verbesserung gedeihen</li><li id=\"\">Du arbeitest eng mit Design, Product Ownern und weiteren Teams zusammen, um technische Konzepte zu erstellen, Aufwände zu schätzen und innovative Lösungen voranzutreiben</li><li id=\"\">Du stellst sicher, dass unsere Unternehmenswerte nach Innen und Außen gelebt werden – jeden Tag</li><li id=\"\">Du entwickelst und optimierst gemeinsam mit Deinem Team Softwarelösungen mithilfe von Technologien wie Nest.js, TypeScript, Java, MongoDB und Redis</li><li id=\"\">Du verantwortest den Einsatz und die Weiterentwicklung unserer Cloud- und Container-Infrastruktur mittels AWS, Azure, Docker und Terraform</li><li id=\"\">Du sorgst für die kontinuierliche Verbesserung und Qualitätssicherung mittels Pair-Programming, Code-Reviews und agilen Prozessen</li></ul><h5 id=\"\">Wer wir sind</h5><p id=\"\">the peak lab bringt Ideen in die digitale Welt. Aus komplexen Anforderungen machen wir klare, einfache Lösungen, die funktionieren. Der Mensch steht bei unseren Ideen und Produkten immer im Mittelpunkt. Wir schaffen Mehrwerte und begeistern. Wir setzen auf modernste Technologien und skalierbare Infrastruktur, um nachhaltige und zukunftssichere Produkte zu entwickeln. Unsere Arbeit basiert auf fünf Schwerpunkten: Strategie &amp; Beratung, UX &amp; Design, Technologie &amp; Entwicklung, Forschung sowie Datenwissenschaften.</p><h5 id=\"\">Worauf wir Wert legen</h5><p id=\"\">Teamgeist, respektvolles Miteinander, ständigen internen Austausch und eine kreative Arbeitsatmosphäre. Flache Organisationsstruktur, eigene Gestaltungsideen, Weiterbildung und Mitbestimmung sind elementar für uns. Wir glauben an den Erfolg durch Iteration, Kollaboration, Kommunikation, Transparenz und Nachhaltigkeit. Dies gilt nicht nur für unsere Teams, sondern auch in Zusammenarbeit mit unseren Kunden.</p><h5 id=\"\">Was wir dir bieten</h5><p id=\"\">Seit 2020 ist Remote Working bei uns der Standard. Das heißt nicht, dass wir keinen festen Treffpunkt mehr haben. Viel mehr bedeutet es, dass wir unsere Prozesse auf die Arbeit aus der Ferne ausrichten. Du kannst also selbst entscheiden, von wo du arbeiten möchtest. Buxtehude, Berlin oder Bayern – Hauptsache, du passt ins Team.</p><p id=\"\">Du hast Bock auf Büro? Dann nutz unsere flexiblen Arbeitsplätze im Oldenburger <a id=\"\" href=\"https://www.core-oldenburg.de/\">CORE</a>.</p><p id=\"\">Als moderner Co-Working-Space hat CORE alles, was du zum Arbeiten brauchst: schnieke Meeting- und Seminarräume, gemütliche Ruhezonen, Sitzecken zum Schnacken, einen Communitytable zum Mittagessen und eine Kaffeeküche. Der Clou: Im Erdgeschoss findest du eine Markthalle, in der es tolle Foodstände und den besten Kaffee der Stadt gibt.</p><p id=\"\">Weitere Benefits findest du unter Karriere auf unserer Website.</p><p id=\"\">Wir hätten dich gern in Festanstellung unter Vertrag und bieten eine faire Bezahlung.</p><h5 id=\"\">Werde Teil unseres Teams</h5><p id=\"\">Interessiert an einem Schreibtisch in der Oldenburger Innenstadt oder einfach remote von zuhause? Dann freuen wir uns auf deine Bewerbung!</p>",
+   "job-id": "1843385",
+   "link": "https://thepeaklab.jobs.personio.de/job/1843385?language=de&display=de",
+   "name": "Lead Backend & Cloud Developer (m/w/d)",
+   "slug": "lead-backend-cloud-developer-m-w-d"
+  },
+  {
+   "id": "679b44a148d02ec1865d47f5",
+   "draft": false,
+   "archived": true,
+   "zeitraum": "Teilzeit",
+   "job-beschreibung": "<h5 id=\"\">Arbeiten während des Studiums?</h5><p id=\"\">Kein Problem! Wir suchen Studierende, die uns in folgenden Bereichen unterstützen: <br><br><strong id=\"\">Software Testing</strong></p><ul id=\"\"><li id=\"\">Du unterstützt uns beim Testen von Softwareprodukten, Features und Bugfixes für Web- und Mobile-Applikationen</li><li id=\"\">Du sicherst durch Regressionstests sowie manuelle und explorative Tests die Qualität unserer Softwareprodukte</li></ul><p id=\"\"><strong id=\"\">Frontend Development</strong></p><ul id=\"\"><li id=\"\">Du unterstützt uns bei Softwareprojekten und der Umsetzung unserer benutzerfreundlichen Designs. Dabei geht es vor allem um Anforderungen wie Nutzerregistrierung, Datenbankzugriff und -manipulation, Schnittstellendesign und -anbindung sowie API-Integration</li></ul><p id=\"\"><strong id=\"\">Backend Development</strong></p><ul id=\"\"><li id=\"\">Du unterstützt uns bei der Arbeit an größeren Codebases, die viele unterschiedliche Funktionalitäten enthalten</li></ul><p id=\"\"><strong id=\"\">iOS Development</strong></p><ul id=\"\"><li id=\"\">Du unterstützt uns bei der Weiterentwicklung nativer iOS Apps in Swift</li></ul><h5 id=\"\">Was wir von dir erwarten</h5><ul id=\"\"><li id=\"\">Du bist noch mindestens ein Jahr als Student oder Studentin eingeschrieben</li><li id=\"\">Du hast in der Woche mindestens 16 Stunden Zeit, uns zu unterstützen</li></ul><h5 id=\"\">Wer wir sind</h5><p id=\"\">the peak lab bringt Ideen in die digitale Welt. Aus komplexen Anforderungen machen wir klare, einfache Lösungen, die funktionieren. Der Mensch steht bei unseren Ideen und Produkten immer im Mittelpunkt. Wir schaffen Mehrwerte und begeistern. Wir setzen auf modernste Technologien und skalierbare Infrastruktur, um nachhaltige und zukunftssichere Produkte zu entwickeln. Unsere Arbeit basiert auf fünf Schwerpunkten: Strategie &amp; Beratung, UX &amp; Design, Technologie &amp; Entwicklung, Forschung sowie Data Science.</p><h5 id=\"\">Worauf wir Wert legen</h5><p id=\"\">Teamgeist, respektvolles Miteinander, ständigen internen Austausch und eine kreative Arbeitsatmosphäre. Flache Organisationsstruktur, eigene Gestaltungsideen, Weiterbildung und Mitbestimmung sind elementar für uns. Wir glauben an den Erfolg durch Iteration, Kollaboration, Kommunikation, Transparenz und Nachhaltigkeit. Dies gilt nicht nur für unsere Teams, sondern auch in Zusammenarbeit mit unseren Kundinnen und Kunden :)</p><h5 id=\"\">Was wir dir bieten</h5><p id=\"\">Seit 2020 ist Remote Working bei uns der Standard. Das heißt nicht, dass wir keinen festen Treffpunkt mehr haben. Viel mehr bedeutet es, dass wir unsere Prozesse auf die Arbeit aus der Ferne ausrichten. Du kannst also selbst entscheiden, von wo du arbeiten möchtest. Buxtehude, Berlin oder Bayern – Hauptsache, du passt ins Team.<br><br>Du hast Bock auf Büro? Dann nutz unsere flexiblen Arbeitsplätze im Oldenburger <a id=\"\" href=\"https://www.core-oldenburg.de/\">CORE</a>.<br><br>Als moderner Co-Working-Space hat CORE alles, was du zum Arbeiten brauchst: schnieke Meeting- und Seminarräume, gemütliche Ruhezonen, Sitzecken zum Schnacken, einen Communitytable zum Mittagessen und eine Kaffeeküche. Der Clou: Im Erdgeschoss findest du eine Markthalle, in der es tolle Foodstände und den besten Kaffee der Stadt gibt.<br><br>PS: Arbeitsgeräte bekommst du selbstverständlich von uns gestellt!</p><h5 id=\"\">Werde Teil unseres Teams</h5><p id=\"\">Interessiert an einem dieser Studi-Job? Dann freuen wir uns auf deine Bewerbung!</p>",
+   "job-id": "1043167",
+   "link": null,
+   "name": "Werkstudierende (m/w/d)",
+   "slug": "werkstudierende-0125"
+  },
+  {
+   "id": "679b44a051ba2f6ff1efb8ae",
+   "draft": false,
+   "archived": false,
+   "zeitraum": "full-or-part-time",
+   "job-beschreibung": "<h5>Kein passender Job dabei?</h5><strong>Du bist der Meinung, wir sollten dich kennenlernen, obwohl wir gerade keinen passenden Job im Angebot haben? Dann ergreif die Initiative und bewirb dich trotzdem! Wir freuen uns drauf!</strong><h5>Worauf wir Wert legen</h5>Teamgeist, respektvolles Miteinander, ständigen internen Austausch und eine kreative Arbeitsatmosphäre. Flache Organisationsstruktur, eigene Gestaltungsideen, Weiterbildung und Mitbestimmung sind elementar für uns. Wir glauben an den Erfolg durch Iteration, Kollaboration, Kommunikation, Transparenz und Nachhaltigkeit. Dies gilt nicht nur für unsere Teams, sondern auch in Zusammenarbeit mit unseren Kundinnen und Kunden :)<h5>Was wir dir bieten</h5>Seit 2020 ist Remote Working bei uns der Standard. Das heißt nicht, dass wir keinen festen Treffpunkt mehr haben. Viel mehr bedeutet es, dass wir unsere Prozesse auf die Arbeit aus der Ferne ausrichten. Du kannst also selbst entscheiden, von wo du arbeiten möchtest. Buxtehude, Berlin oder Bayern – Hauptsache, du passt ins Team.<br><br>Du hast Bock auf Büro? Dann nutz unsere flexiblen Arbeitsplätze im Oldenburger <a href=\"https://www.core-oldenburg.de/\">CORE</a>.<br><br>Als moderner Co-Working-Space hat CORE alles, was du zum Arbeiten brauchst: schnieke Meeting- und Seminarräume, gemütliche Ruhezonen, Sitzecken zum Schnacken, einen Communitytable zum Mittagessen und eine Kaffeeküche. Der Clou: Im Erdgeschoss findest du eine Markthalle, in der es tolle Foodstände und den besten Kaffee der Stadt gibt.<br><br>Weitere Benefits findest du unter <a href=\"https://thepeaklab.com/de/jobs/\">Jobs</a> auf unserer Website.",
+   "job-id": "626115",
+   "link": "https://thepeaklab.jobs.personio.de/job/626115?language=de&display=de",
+   "name": "Initiativbewerbung (m/w/d)",
+   "slug": "initiativbewerbung-01-25"
+  },
+  {
+   "id": "679b449ed27beea8afc43206",
+   "draft": false,
+   "archived": true,
+   "zeitraum": "Vollzeit",
+   "job-beschreibung": "<h5 id=\"\">Deine Ausbildung im Überblick</h5><p id=\"\">In deiner Ausbildung als Fachinformatiker/in für Daten- und Prozessanalyse (w/m/d) entwickelst und optimierst datenbasierte Lösungen, die digitale Produktions- und Geschäftsprozesse effizienter machen. Dabei setzt du diese um, passt sie flexibel an und treibst die Digitalisierung voran. Mit deinen Skills sorgst du für smarte und zukunftsfähige Arbeitsprozesse.</p><h5 id=\"\">Deine Ausbildungsinhalte</h5><p id=\"\">1. Ausbildungsjahr – Grundlagen schaffen</p><ul id=\"\"><li id=\"\">Einführung in Hard- und Software</li><li id=\"\">IT-Sicherheits-Basics</li><li id=\"\">Erste Programmiererfahrungen (Python)</li><li id=\"\">Umgang mit Office-Anwendungen</li><li id=\"\">Grundlagen Projektmanagement</li><li id=\"\">Basics in Statistik &amp; Machine Learning</li></ul><p id=\"\">2. Ausbildungsjahr – Vertiefung und erste Anwendungen</p><ul id=\"\"><li id=\"\">Datenbankverwaltung (Grundlagen)</li><li id=\"\">Erstellung und Dokumentation von Programmen</li><li id=\"\">Anpassung und Pflege kundenspezifischer Software</li><li id=\"\">Vertiefung in Statistik &amp; Machine Learning</li></ul><p id=\"\">3. Ausbildungsjahr – Spezialisierung und Projektarbeit</p><ul id=\"\"><li id=\"\">Planung und Umsetzung von IT-Dienstleistungen</li><li id=\"\">Arbeiten mit IT-Systemen (auch auf Englisch)</li><li id=\"\">Erstellung, Wartung und Auswertung von Datenbanken</li><li id=\"\">Entwicklung und Betreuung von IT-Lösungen</li><li id=\"\">Analyse großer Datenmengen zur Prozessoptimierung</li><li id=\"\">Visualisierung und Automatisierung von Daten</li><li id=\"\">Optimierung digitaler Geschäftsmodelle</li><li id=\"\">Spezialisierung in Machine Learning (z. B. NLP, Computer Vision, Zeitreihenanalyse)</li></ul><h5 id=\"\">Was wir von dir erwarten</h5><ul id=\"\"><li id=\"\">Schulabschluss: Realschulabschluss oder (Fach-)Abitur</li><li id=\"\">Sprachkenntnisse: Deutsch auf Niveau C1 und Englisch auf Niveau A2</li><li id=\"\">Schulfächer: Interesse an Informatik, Englisch und Mathematik</li><li id=\"\">Persönliche Stärken: Gute analytische Fähigkeiten, Verständnis für komplexe Zusammenhänge, logisches Denkvermögen und Freude an innovativen Problemlösungsstrategien. Außerdem: Engagement, Lernbereitschaft und Teamfähigkeit </li></ul><h5 id=\"\">Wer wir sind</h5><p id=\"\">the peak lab bringt Ideen in die digitale Welt. Aus komplexen Anforderungen machen wir klare, einfache Lösungen, die funktionieren. Der Mensch steht bei unseren Ideen und Produkten immer im Mittelpunkt. Wir schaffen Mehrwerte und begeistern. Wir setzen auf modernste Technologien und skalierbare Infrastruktur, um nachhaltige und zukunftssichere Produkte zu entwickeln. Unsere Arbeit basiert auf fünf Schwerpunkten: Strategie &amp; Beratung, UX &amp; Design, Technologie &amp; Entwicklung, Forschung sowie Datenwissenschaften.</p><h5 id=\"\">Worauf wir Wert legen</h5><p id=\"\">Teamgeist, respektvolles Miteinander, ständigen internen Austausch und eine kreative Arbeitsatmosphäre. Flache Organisationsstruktur, eigene Gestaltungsideen, Weiterbildung und Mitbestimmung sind elementar für uns. Wir glauben an den Erfolg durch Iteration, Kollaboration, Kommunikation, Transparenz und Nachhaltigkeit. Dies gilt nicht nur für unsere Teams, sondern auch in Zusammenarbeit mit unseren Kunden.</p><h5 id=\"\">Was wir dir bieten</h5><p id=\"\">Seit 2020 ist Remote Working bei uns der Standard. Das heißt nicht, dass wir keinen festen Treffpunkt mehr haben. Viel mehr bedeutet es, dass wir unsere Prozesse auf die Arbeit aus der Ferne ausrichten. Du kannst also selbst entscheiden, von wo du arbeiten möchtest. Buxtehude, Berlin oder Bayern – Hauptsache, du passt ins Team.<br><br>Du hast Bock auf Büro? Dann nutz unsere flexiblen Arbeitsplätze im Oldenburger <a id=\"\" href=\"https://www.core-oldenburg.de/\" target=\"_blank\">CORE</a>.<br><br>Als moderner Co-Working-Space hat CORE alles, was du zum Arbeiten brauchst: schnieke Meeting- und Seminarräume, gemütliche Ruhezonen, Sitzecken zum Schnacken, einen Communitytable zum Mittagessen und eine Kaffeeküche. Der Clou: Im Erdgeschoss findest du eine Markthalle, in der es tolle Foodstände und den besten Kaffee der Stadt gibt.<br><br>Weitere Benefits findest du unter <a id=\"\" href=\"https://thepeaklab.com/de/jobs/\" target=\"_blank\">Jobs</a> auf unserer Website.<br><br>Wir hätten dich gern in Festanstellung unter Vertrag und bieten eine faire Bezahlung.<br>Werde Teil unseres Teams</p><h5 id=\"\">Werde Teil unseres Teams</h5><p id=\"\">Wenn Softwareentwicklung deine Leidenschaft ist und du an der digitalen Zukunft mitarbeiten willst, freuen wir uns auf deine Bewerbung. Bewirb dich jetzt online und werde Teil von the peak lab! Wir freuen uns auf dich und drücken dir die Daumen.</p>",
+   "job-id": "1912029",
+   "link": null,
+   "name": "Ausbildung zum Fachinformatiker Daten- & Prozessanalyse (w/m/d)",
+   "slug": "daten-prozessanalyse-0125"
+  },
+  {
+   "id": "679b449dee163157a7cd292a",
+   "draft": false,
+   "archived": true,
+   "zeitraum": "Vollzeit",
+   "job-beschreibung": "<h5 id=\"\">Deine Ausbildung im Überblick</h5><p id=\"\">In deiner Ausbildung als <strong id=\"\">Fachinformatiker der Fachrichtung Anwendungsentwicklung (w/m/d)</strong> lernst du, wie man Software entwickelt, die begeistert – von der ersten Idee bis zum finalen Feinschliff. Du planst, programmierst, testest und optimierst Anwendungen, gestaltest benutzerfreundliche Oberflächen und sorgst dafür, dass alles reibungslos läuft. Dabei bist du immer am Puls der neuesten Technologien und machst Software fit für die Anforderungen von morgen.</p><h5 id=\"\">Deine Ausbildungsinhalte</h5><p id=\"\">Du tauchst tief in die Welt der Softwareentwicklung ein und lernst alles von Projektplanung bis hin zur Programmierung. In verschiedenen Ausbildungsabschnitten sammelst du Praxiserfahrung, entwickelst eigene Anwendungen, testest Software und arbeitest an spannenden Projekten – immer mit Unterstützung erfahrener Teammitglieder. <br><br>1. Ausbildungsjahr – Grundlagen schaffen</p><ul id=\"\"><li id=\"\">Einführung in Hard- und Software</li><li id=\"\">Erste Schritte in der Programmierung</li><li id=\"\">Grundlagen des Softwareentwicklungsprozesses: Planung, Entwicklung, Testen</li><li id=\"\">Basics der IT-Sicherheit</li><li id=\"\">Betriebssysteme kennenlernen</li><li id=\"\">Projektmanagement-Grundlagen</li></ul><p id=\"\">2. Ausbildungsjahr – Vertiefung und erste Anwendungen</p><ul id=\"\"><li id=\"\">Teamarbeit an größeren Kundenprojekten</li><li id=\"\">Erstellung und Dokumentation von Programmen</li><li id=\"\">Anpassung und Pflege kundenspezifischer Software</li><li id=\"\">Vertiefung in IT-Sicherheit und Datenschutz</li></ul><p id=\"\">3. Ausbildungsjahr – Spezialisierung und Projektarbeit</p><ul id=\"\"><li id=\"\">Entwicklung von Konzepten und Systemdesign</li><li id=\"\">Programmierung komplexer, kundenspezifischer Anwendungen</li><li id=\"\">Arbeit mit umfangreichen Softwarearchitekturen</li><li id=\"\">Datenbankmanagement und -integration</li><li id=\"\">Eigenständige Planung, Durchführung und Kontrolle deines Abschlussprojekts</li></ul><h5 id=\"\">Was wir von dir erwarten</h5><ul id=\"\"><li id=\"\">Schulabschluss: Realschulabschluss oder (Fach-)Abitur</li><li id=\"\">Sprachkenntnisse: Deutsch auf Niveau C1 und Englisch auf Niveau A2</li><li id=\"\">Schulfächer: Interesse an Informatik, Englisch und Mathematik</li><li id=\"\">Persönliche Stärken: Gute analytische Fähigkeiten, Verständnis für komplexe Zusammenhänge, logisches Denkvermögen und Freude an innovativen Problemlösungsstrategien. Außerdem: Engagement, Lernbereitschaft und Teamfähigkeit </li></ul><h5 id=\"\">Wer wir sind</h5><p id=\"\">the peak lab bringt Ideen in die digitale Welt. Aus komplexen Anforderungen machen wir klare, einfache Lösungen, die funktionieren. Der Mensch steht bei unseren Ideen und Produkten immer im Mittelpunkt. Wir schaffen Mehrwerte und begeistern. Wir setzen auf modernste Technologien und skalierbare Infrastruktur, um nachhaltige und zukunftssichere Produkte zu entwickeln. Unsere Arbeit basiert auf fünf Schwerpunkten: Strategie &amp; Beratung, UX &amp; Design, Technologie &amp; Entwicklung, Forschung sowie Datenwissenschaften.</p><h5 id=\"\">Worauf wir Wert legen</h5><p id=\"\">Teamgeist, respektvolles Miteinander, ständigen internen Austausch und eine kreative Arbeitsatmosphäre. Flache Organisationsstruktur, eigene Gestaltungsideen, Weiterbildung und Mitbestimmung sind elementar für uns. Wir glauben an den Erfolg durch Iteration, Kollaboration, Kommunikation, Transparenz und Nachhaltigkeit. Dies gilt nicht nur für unsere Teams, sondern auch in Zusammenarbeit mit unseren Kunden.</p><h5 id=\"\">Was wir dir bieten</h5><p id=\"\">Seit 2020 ist Remote Working bei uns der Standard. Das heißt nicht, dass wir keinen festen Treffpunkt mehr haben. Viel mehr bedeutet es, dass wir unsere Prozesse auf die Arbeit aus der Ferne ausrichten. Du kannst also selbst entscheiden, von wo du arbeiten möchtest. Buxtehude, Berlin oder Bayern – Hauptsache, du passt ins Team.<br><br>Du hast Bock auf Büro? Dann nutz unsere flexiblen Arbeitsplätze im Oldenburger <a id=\"\" href=\"https://www.core-oldenburg.de/\" target=\"_blank\">CORE</a>.<br><br>Als moderner Co-Working-Space hat CORE alles, was du zum Arbeiten brauchst: schnieke Meeting- und Seminarräume, gemütliche Ruhezonen, Sitzecken zum Schnacken, einen Communitytable zum Mittagessen und eine Kaffeeküche. Der Clou: Im Erdgeschoss findest du eine Markthalle, in der es tolle Foodstände und den besten Kaffee der Stadt gibt.<br><br>Weitere Benefits findest du unter <a id=\"\" href=\"https://thepeaklab.com/de/jobs/\" target=\"_blank\">Jobs</a> auf unserer Website.<br><br>Wir hätten dich gern in Festanstellung unter Vertrag und bieten eine faire Bezahlung.</p><h5 id=\"\">Werde Teil unseres Teams</h5><p id=\"\">Wenn Softwareentwicklung deine Leidenschaft ist und du an der digitalen Zukunft mitarbeiten willst, freuen wir uns auf deine Bewerbung. Bewirb dich jetzt online und werde Teil von the peak lab! Wir freuen uns auf dich und drücken dir die Daumen.</p>",
+   "job-id": "1911948",
+   "link": null,
+   "name": "Fachinformatiker Anwendungsentwicklung (w/m/d)",
+   "slug": "anwendungsentwicklung-0125"
+  },
+  {
+   "id": "679b449cd27beea8afc430b1",
+   "draft": false,
+   "archived": true,
+   "zeitraum": "Vollzeit",
+   "job-beschreibung": "<h5>Was wir von dir erwarten</h5><ul><li>Du hast umfassende Kenntnisse mit OOP wie bspw. Java/Kotlin oder Typescript/Python</li><li>Du kennst dich mit Konzepten von Enterprise Frameworks wie bspw. Spring oder Java EE sehr gut aus</li><li>Du weißt, worauf es beim Software-Engineering ankommt und hast idealerweise Architekturen bereits selber entworfen</li><li>Bei der Erstellung von REST Services hast du viel Erfahrungen gesammelt</li><li>Du hast ein hohes Qualitätsbewusstsein und arbeitest idealerweise heute schon testgetrieben</li><li>CI/CD ist kein Fremdwort und du stellst deine Container oder Serverless-Anwendungen mittels IaC bereit</li><li>Du hast vielleicht schon mal mit AWS, Azure oder Google Cloud gearbeitet</li><li>Du hast Erfahrung mit Versionsverwaltungssystemen; idealerweise mit Git</li><li>Du setzt Entwicklungsprojekte nicht nur stumpf um, sondern denkst mit und hinterfragst die Sinnhaftigkeit von Anforderungen, um für User das beste Ergebnis zu realisieren</li><li>Agile Entwicklung und Projektmanagement beherrscht du im Schlaf, du arbeitest motiviert, strukturiert und zielorientiert</li></ul><h5>Was du bei uns tun sollst</h5><ul><li>Du bist für die Konzeption und Implementierung von Enterprise Anwendungen verantwortlich</li><li>Du betreust die Weiterentwicklung und Optimierung bestehender Anwendungen</li><li>Du entwirfst Architekturen und stimmst diese mit deinem Team ab</li><li>Innerhalb deines Teams erarbeitest du, zusammen mit Designern und PO, technische Konzepte und bewertest Aufwände</li><li>Du erhöhst die Entwicklungsqualität mittels Pair-Programming und Reviews</li></ul><h5>Wer wir sind</h5>the peak lab bringt Ideen in die digitale Welt. Aus komplexen Anforderungen machen wir klare, einfache Lösungen, die funktionieren. Der Mensch steht bei unseren Ideen und Produkten immer im Mittelpunkt. Wir schaffen Mehrwerte und begeistern. Wir setzen auf modernste Technologien und skalierbare Infrastruktur, um nachhaltige und zukunftssichere Produkte zu entwickeln. Unsere Arbeit basiert auf fünf Schwerpunkten: Strategie & Beratung, UX & Design, Technologie & Entwicklung, Forschung sowie Datenwissenschaften.<h5>Worauf wir Wert legen</h5>Teamgeist, respektvolles Miteinander, ständigen internen Austausch und eine kreative Arbeitsatmosphäre. Flache Organisationsstruktur, eigene Gestaltungsideen, Weiterbildung und Mitbestimmung sind elementar für uns. Wir glauben an den Erfolg durch Iteration, Kollaboration, Kommunikation, Transparenz und Nachhaltigkeit. Dies gilt nicht nur für unsere Teams, sondern auch in Zusammenarbeit mit unseren Kunden.<h5>Was wir dir bieten</h5>Seit 2020 ist Remote Working bei uns der Standard. Das heißt nicht, dass wir keinen festen Treffpunkt mehr haben. Viel mehr bedeutet es, dass wir unsere Prozesse auf die Arbeit aus der Ferne ausrichten. Du kannst also selbst entscheiden, von wo du arbeiten möchtest. Buxtehude, Berlin oder Bayern – Hauptsache, du passt ins Team.<br><br>Du hast Bock auf Büro? Dann nutz unsere flexiblen Arbeitsplätze im Oldenburger <a href=\"https://www.core-oldenburg.de\">CORE</a>.<br><br>Als moderner Co-Working-Space hat CORE alles, was du zum Arbeiten brauchst: schnieke Meeting- und Seminarräume, gemütliche Ruhezonen, Sitzecken zum Schnacken, einen Communitytable zum Mittagessen und eine Kaffeeküche. Der Clou: Im Erdgeschoss findest du eine Markthalle, in der es tolle Foodstände und den besten Kaffee der Stadt gibt.<br><br>Weitere Benefits findest du unter <a href=\"https://thepeaklab.com/de/jobs/\">Jobs</a> auf unserer Website.<br><br>Wir hätten dich gern in Festanstellung unter Vertrag und bieten eine faire Bezahlung.<h5>Werde Teil unseres Teams</h5>Interessiert an einem Schreibtisch in der Oldenburger Innenstadt oder einfach remote von zuhause? Dann freuen wir uns auf deine Bewerbung!",
+   "job-id": "265803",
+   "link": null,
+   "name": "Developer (m/w/d)",
+   "slug": "developer-0125"
+  }
+ ],
+ "team-slider": [
+  {
+   "id": "64b9264ecf90f859d1bc0506",
+   "draft": false,
+   "archived": false,
+   "slider-image": {
+    "fileId": "64b926479cae7ff4271b89fc",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/64b926479cae7ff4271b89fc_TPL0223084.webp",
+    "alt": null
+   },
+   "sortierung": 15,
+   "name": "Drei Frauen sitzen in einem Büro und betrachten zusammen ein iPad",
+   "slug": "drei-frauen-sitzen-in-einem-buro-und-betrachten-zusammen-ein-ipad"
+  },
+  {
+   "id": "64b9260c04fe47407969ce3e",
+   "draft": false,
+   "archived": false,
+   "slider-image": {
+    "fileId": "64b9260772782f01aad7fe4c",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/64b9260772782f01aad7fe4c_TPL0223071.webp",
+    "alt": null
+   },
+   "sortierung": 14,
+   "name": "Ein Mann sitzt konzentriert vor einem Monitor und lächelt",
+   "slug": "ein-mann-sitzt-konzentriert-vor-einem-monitor-und-lachelt"
+  },
+  {
+   "id": "64b925aa806237ea74a06c75",
+   "draft": false,
+   "archived": false,
+   "slider-image": {
+    "fileId": "64b925a74a53bf97a2a2f5a3",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/64b925a74a53bf97a2a2f5a3_TPL0223145.webp",
+    "alt": null
+   },
+   "sortierung": 13,
+   "name": "Ein Mann sitzt entspannt in einem Büro und lächelt",
+   "slug": "ein-mann-sitzt-entspannt-in-einem-buro-und-lachelt"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff86f",
+   "draft": false,
+   "archived": false,
+   "slider-image": {
+    "fileId": "64b6f43b7d860df2917ff87a",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/6480a8ac37a5a05a8eefa848_6253f58dcc94932922c06df5_tpl2022138.jpeg",
+    "alt": null
+   },
+   "sortierung": 9,
+   "name": "Eine Frau sitzt mit Computer auf einem Sofa und blickt in die Kamera.",
+   "slug": "slider-12"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff86e",
+   "draft": false,
+   "archived": false,
+   "slider-image": {
+    "fileId": "64b6f43b7d860df2917ff878",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/6480a8acf80c1b5044dcd487_6253f57b719af96900e7a5fa_tpl2022175.jpeg",
+    "alt": null
+   },
+   "sortierung": 10,
+   "name": "Eine Frau und zwei Männer sitzen mit einem Computer an einem Tisch und lachen.",
+   "slug": "slider-11"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff86d",
+   "draft": false,
+   "archived": false,
+   "slider-image": {
+    "fileId": "64b6f43b7d860df2917ff879",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/6480a8ac7ac3737f47fe23ab_6253f56d5372daf57920b627_tpl2022217.jpeg",
+    "alt": null
+   },
+   "sortierung": 11,
+   "name": "Zwei Frauen sitzen lachend in einem Büro und schauen auf einem Computer.",
+   "slug": "slider-10"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff86c",
+   "draft": false,
+   "archived": false,
+   "slider-image": {
+    "fileId": "64b6f43b7d860df2917ff877",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/6480a8aca2a68ec1521253bf_6253f5593d6da11c50a70234_tpl2022229.jpeg",
+    "alt": null
+   },
+   "sortierung": 6,
+   "name": "Zwei Männer sitzen am Schreibtisch und einer lacht in die Kamera.",
+   "slug": "slider-09"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff86b",
+   "draft": false,
+   "archived": false,
+   "slider-image": {
+    "fileId": "64b6f43b7d860df2917ff87c",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/6480a8aca2a68ec152125368_6253f52c9ba2de858ee5a9c3_tpl2022133.jpeg",
+    "alt": null
+   },
+   "sortierung": 12,
+   "name": "Eine Frau und ein Mann stehen in einem Büro mit Computern und lachen eine weitere Personen an.",
+   "slug": "slider-07"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff86a",
+   "draft": false,
+   "archived": false,
+   "slider-image": {
+    "fileId": "64b6f43b7d860df2917ff87b",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/6480a8acb4dae5ec07776e29_6253f53cf3981a6e75371469_tpl2022241.jpeg",
+    "alt": null
+   },
+   "sortierung": 4,
+   "name": "Zwei Männer sitzen in einem Büro und arbeiten an Computern. Einer trägt Kopfhörer.",
+   "slug": "slider-08"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff869",
+   "draft": false,
+   "archived": false,
+   "slider-image": {
+    "fileId": "64b6f43b7d860df2917ff842",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/6480a8acb3186e9209946e3e_6253f512d258e4295eab03eb_tpl2022106.jpeg",
+    "alt": null
+   },
+   "sortierung": 4,
+   "name": "Zwei Männer stehen am Tresen in einer Kaffeeküche.",
+   "slug": "slider-05"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff868",
+   "draft": false,
+   "archived": false,
+   "slider-image": {
+    "fileId": "64b6f43b7d860df2917ff855",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/6480a8aca9e41f6beaa59a8e_6253f51c66c730756d9e3bf4_tpl2022120.jpeg",
+    "alt": null
+   },
+   "sortierung": 8,
+   "name": "Ein Mann sitzt in einem Hängestuhl und schaut aus dem Fenster.",
+   "slug": "slider-06"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff866",
+   "draft": false,
+   "archived": false,
+   "slider-image": {
+    "fileId": "64b6f43b7d860df2917ff867",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/6480a8acb4007bd95026e5ae_6253f4f9bf4084267d99bb8b_tpl2022069.jpeg",
+    "alt": null
+   },
+   "sortierung": 2,
+   "name": "Drei Frauen sitzen in einem Büro auf einem Sofa, zwei Personen laufen an ihnen vorbei.",
+   "slug": "slider-03"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff865",
+   "draft": false,
+   "archived": false,
+   "slider-image": {
+    "fileId": "64b6f43b7d860df2917ff829",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/6480a8ab8e717af6934d0293_6253f508ed5fff0a7fb5cc23_tpl2022073.jpeg",
+    "alt": null
+   },
+   "sortierung": 7,
+   "name": "Drei Frauen sitzen auf einem Sofa. Eine telefoniert, eine hat einen Computer auf dem Schoss, eine hält eine Tasse in den Händen.",
+   "slug": "slider-04"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff863",
+   "draft": false,
+   "archived": false,
+   "slider-image": {
+    "fileId": "64b6f43b7d860df2917ff7f6",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/6480a8ab98f5c86c98093c4c_6253f4e283dfe86b7516d3db_tpl2022023.jpeg",
+    "alt": null
+   },
+   "sortierung": 1,
+   "name": "Frau sitzt im Büro am Computer und lacht.",
+   "slug": "slider-01"
+  },
+  {
+   "id": "64b6f43b7d860df2917ff864",
+   "draft": false,
+   "archived": false,
+   "slider-image": {
+    "fileId": "64b6f43b7d860df2917ff813",
+    "url": "https://uploads-ssl.webflow.com/63ec9c87fa7285a5709ed341/6480a8abe0ff262bec9c6a63_6253f4eedb7cb22d07731bd7_tpl2022044.jpeg",
+    "alt": null
+   },
+   "sortierung": 5,
+   "name": "Eine Frau und ein Mann sitzen am Schreibtisch und schauen konzentriert auf einen Monitor.",
+   "slug": "slider-02"
+  }
+ ]
+}

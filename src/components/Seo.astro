@@ -1,0 +1,35 @@
+---
+/**
+ * Meta-Tags 1:1 wie auf der Webflow-Seite (Title, Description, Open Graph,
+ * Twitter, Canonical, Robots, JSON-LD). Werte kommen pro Seite aus dem Frontmatter.
+ */
+export interface SeoProps {
+	title: string;
+	description?: string;
+	ogTitle?: string;
+	ogDescription?: string;
+	ogImage?: string;
+	ogType?: string;
+	twitterTitle?: string;
+	twitterDescription?: string;
+	twitterImage?: string;
+	twitterCard?: string;
+	canonical?: string;
+	robots?: string;
+	jsonLd?: string[];
+}
+const p = Astro.props as SeoProps;
+---
+<title>{p.title}</title>
+{p.description && <meta content={p.description} name="description" />}
+{p.ogTitle && <meta content={p.ogTitle} property="og:title" />}
+{p.ogDescription && <meta content={p.ogDescription} property="og:description" />}
+{p.ogImage && <meta content={p.ogImage} property="og:image" />}
+{p.twitterTitle && <meta content={p.twitterTitle} name="twitter:title" />}
+{p.twitterDescription && <meta content={p.twitterDescription} name="twitter:description" />}
+{p.twitterImage && <meta content={p.twitterImage} name="twitter:image" />}
+{p.ogType && <meta property="og:type" content={p.ogType} />}
+{p.twitterCard && <meta content={p.twitterCard} name="twitter:card" />}
+{p.robots && <meta content={p.robots} name="robots" />}
+{p.canonical && <link href={p.canonical} rel="canonical" />}
+{(p.jsonLd ?? []).map((json) => <script is:inline type="application/ld+json" set:html={json} />)}

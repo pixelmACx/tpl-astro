@@ -13,3 +13,7 @@ data.db-*
 !.env.example
 .dev.vars
 .dev.vars.*
+
+# Migration
+/tpl-2023.webflow/
+/.smoke/
