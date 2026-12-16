@@ -1,0 +1,39 @@
+---
+// Bild: großes Bild über die Breite, zentriert oder schmal; optional mit farbigem Übergang
+import { img } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+const format = b.format || "breit";
+// Abstand oben/unten (Webflow-Klassen)
+const ABSTAND: Record<string, string> = {
+	"keiner": "padding-top-bottom _3rem-btm",
+	"klein": "padding-top-bottom _7rem-btm",
+	"mittel": "padding-top-bottom _10-15rem",
+	"groß": "padding-top-bottom _15rem-btm",
+	"normal": "padding-top-bottom",
+	"rundum klein": "padding-top-bottom _7rem",
+};
+const pad = ABSTAND[b.abstand] ?? ABSTAND.normal;
+// Übergang in die hellblaue Fläche darunter / darüber
+const band = b.uebergang === "nach unten" ? "black-bg-btm lightblue" : b.uebergang === "nach oben" ? "black-bg-btm lightblue top" : "";
+const a = img(b.bild, Astro.locals as any, format === "zentriert" ? "(max-width: 1650px) 100vw, 1650px" : "(max-width: 1920px) 100vw, 1920px");
+---
+<div class={format === "schmal" ? "section" : undefined}>
+<div class="padding-side">
+<div class="main-container">
+<div class={pad}>
+<div class="content-wrapper">
+<div class="wrapper">
+{format === "zentriert" ? (
+<div class="center-image"><img class="_74rem-image" loading="lazy" {...a}/></div>
+) : format === "schmal" ? (
+<img class="image-5" loading="lazy" {...a}/>
+) : (
+<div class="img-wrapper-ref"><img class="full-image" loading="lazy" {...a}/></div>
+)}
+</div>
+</div>
+</div>
+</div>
+{band && <div class={band}></div>}
+</div>
+</div>

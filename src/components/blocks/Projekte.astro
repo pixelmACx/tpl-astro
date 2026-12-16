@@ -1,0 +1,48 @@
+---
+// Projekte-Raster: Referenzen kommen automatisch aus der Collection "Referenzen"
+import CmsList from "../CmsList.astro";
+import listen from "../../data/listen.json";
+import { t, has } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+const kat = b.auswahl || "alle";
+const liste: any =
+	kat === "startseite" ? listen.projekte_startseite
+	: kat === "alle" ? listen.projekte_alle
+	: { ...listen.projekte_kategorie, query: { ...listen.projekte_kategorie.query, where: { kategorie: kat } } };
+---
+<section class="section-work">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom _15rem">
+<div class="content-wrapper">
+<div class="content-margin-btm">
+<div class="wrapper">
+<div class="content-margin-btm _6rem">
+{has(b.kicker) && <h4 class="p2-base-light coral" set:html={t(b.kicker)}></h4>}
+<h2 class="heading-h2" set:html={t(b.titel)}></h2>
+</div>
+</div>
+</div>
+<div class="ref-wrapper padding-side-6-5rem _7-5rembtm">
+<div class="ref-container">
+<CmsList {...liste} />
+</div>
+</div>
+{has(b.button_text) && (
+<div class="wrapper flex-center">
+<a class="btn-medium w-inline-block" data-w-id="ead82154-14d5-e122-0f83-176b6224c5f4" href={b.button_link || "/projekte"}>
+<div class="btn-wrapper-main">
+<div class="btn-content-wrapper">
+<div class="btn-medium-text" set:html={t(b.button_text)}></div>
+<div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
+</div>
+<div class="btn-line-green"></div>
+</div>
+</a>
+</div>
+)}
+</div>
+</div>
+</div>
+</div>
+</section>

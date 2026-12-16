@@ -1,0 +1,8 @@
+---
+// VORSCHAU während des Umbaus: neue Bausteinseiten unter /neu/{slug}
+import BausteinSeite from "../../components/BausteinSeite.astro";
+import { loadBausteinSeite } from "../../lib/baustein-seite";
+const page = await loadBausteinSeite(Astro, "pages", Astro.params.slug);
+if (!page) return Astro.rewrite("/404");
+---
+<BausteinSeite page={page} />

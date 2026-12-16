@@ -4,11 +4,16 @@ const here = Astro.url.pathname.replace(/\/+$/, "") || "/";
 const isCur = (p: string) => (p.replace(/\/+$/, "") || "/") === here;
 const cls = (base: string, p: string) => (isCur(p) ? `${base} w--current` : base);
 const cur = (p: string) => (isCur(p) ? "page" : undefined);
+// Dunkle Variante (z. B. Data Intelligence & KI): helle Schrift, schwarzer Hintergrund
+interface Props { dunkel?: boolean }
+const { dunkel = false } = Astro.props;
+const dk = (hell: string, dunkelKlasse: string) => (dunkel ? dunkelKlasse : hell);
+
 ---
-<div class="section-nav w-nav" data-animation="over-right" data-collapse="medium" data-doc-height="1" data-duration="500" data-easing="ease-out-quart" data-easing2="ease-in-quad" data-w-id="a93f526a-9d39-c5fd-6920-a9f4bb1a4f2a" role="banner">
+<div class={dk("section-nav w-nav", "section-nav black w-nav")} data-animation="over-right" data-collapse="medium" data-doc-height="1" data-duration="500" data-easing="ease-out-quart" data-easing2="ease-in-quad" data-w-id="a93f526a-9d39-c5fd-6920-a9f4bb1a4f2a" role="banner">
 <div class="container-nav">
 <a href="/" class={cls("tpl-logo w-nav-brand", "/")} aria-current={cur("/")}>
-<div class="tpl-logo-svg w-embed">
+<div class={dk("tpl-logo-svg w-embed", "tpl-logo-svg white w-embed")}>
 <svg id="tpl-logo-tiny" viewbox="0 0 193 30.99" xmlns="http://www.w3.org/2000/svg">
 <defs>
 <style is:inline>.cls-1{fill:currentcolor;fill-rule:evenodd;}</style>
@@ -19,10 +24,10 @@ const cur = (p: string) => (isCur(p) ? "page" : undefined);
 </svg>
 </div>
 </a>
-<nav class="nav-menu w-nav-menu" role="navigation">
+<nav class={dk("nav-menu w-nav-menu", "nav-menu dark w-nav-menu")} role="navigation">
 <div class="nav-wrap-desktop">
 <div class="w-dropdown" data-delay="0" data-hover="true">
-<div class="nav-drop w-dropdown-toggle">
+<div class={dk("nav-drop w-dropdown-toggle", "nav-drop white w-dropdown-toggle")}>
 <div class="icon-4 w-icon-dropdown-toggle"></div>
 <div class="nav-text dropdown">Leistungen</div>
 </div>
@@ -34,26 +39,26 @@ const cur = (p: string) => (isCur(p) ? "page" : undefined);
 <a href="/leistungen/data-intelligence-ki" class={cls("dropdown-navlink w-dropdown-link", "/leistungen/data-intelligence-ki")} aria-current={cur("/leistungen/data-intelligence-ki")}>Data Intelligence &amp; KI</a>
 </nav>
 </div>
-<a data-w-id="a93f526a-9d39-c5fd-6920-a9f4bb1a4f34" href="/loesungen" class={cls("nav-link-block w-inline-block", "/loesungen")} aria-current={cur("/loesungen")}>
+<a data-w-id="a93f526a-9d39-c5fd-6920-a9f4bb1a4f34" href="/loesungen" class={cls(dk("nav-link-block w-inline-block", "nav-link-block white w-inline-block"), "/loesungen")} aria-current={cur("/loesungen")}>
 <div class="nav-text">Lösungen</div>
 <div class="simple-line"></div>
 </a>
-<a data-w-id="8e0c02b5-fa41-0dc4-439f-a10a37767fcc" href="/projekte" class={cls("nav-link-block w-inline-block", "/projekte")} aria-current={cur("/projekte")}>
+<a data-w-id="8e0c02b5-fa41-0dc4-439f-a10a37767fcc" href="/projekte" class={cls(dk("nav-link-block w-inline-block", "nav-link-block white w-inline-block"), "/projekte")} aria-current={cur("/projekte")}>
 <div class="nav-text">Projekte</div>
 <div class="simple-line"></div>
 </a>
-<a data-w-id="a93f526a-9d39-c5fd-6920-a9f4bb1a4f38" href="/team" class={cls("nav-link-block w-inline-block", "/team")} aria-current={cur("/team")}>
+<a data-w-id="a93f526a-9d39-c5fd-6920-a9f4bb1a4f38" href="/team" class={cls(dk("nav-link-block w-inline-block", "nav-link-block white w-inline-block"), "/team")} aria-current={cur("/team")}>
 <div class="nav-text">Team</div>
 <div class="simple-line"></div>
 </a>
-<a data-w-id="a93f526a-9d39-c5fd-6920-a9f4bb1a4f3c" href="/karriere" class={cls("nav-link-block w-inline-block", "/karriere")} aria-current={cur("/karriere")}>
+<a data-w-id="a93f526a-9d39-c5fd-6920-a9f4bb1a4f3c" href="/karriere" class={cls(dk("nav-link-block w-inline-block", "nav-link-block white w-inline-block"), "/karriere")} aria-current={cur("/karriere")}>
 <div class="nav-text">Karriere</div>
 <div class="simple-line"></div>
 </a>
 <div class="divider-wrapper">
-<div class="divider"></div>
+<div class={dk("divider", "divider dark")}></div>
 </div>
-<a data-w-id="a93f526a-9d39-c5fd-6920-a9f4bb1a4f42" href="/kontakt" class={cls("nav-link-block w-inline-block", "/kontakt")} aria-current={cur("/kontakt")}>
+<a data-w-id="a93f526a-9d39-c5fd-6920-a9f4bb1a4f42" href="/kontakt" class={cls(dk("nav-link-block w-inline-block", "nav-link-block white w-inline-block"), "/kontakt")} aria-current={cur("/kontakt")}>
 <div class="nav-text">Kontakt</div>
 <div class="simple-line"></div>
 </a>
@@ -64,28 +69,28 @@ const cur = (p: string) => (isCur(p) ? "page" : undefined);
 <div class="menu-head">Menu</div>
 </div>
 <div class="dropdown-mobile w-dropdown" data-delay="0" data-hover="false" data-w-id="06f15343-9f8f-7c7c-2d0d-6e78ed2f0c44">
-<div class="dropdown-toggle-mobile w-dropdown-toggle">
+<div class={dk("dropdown-toggle-mobile w-dropdown-toggle", "dropdown-toggle-mobile white w-dropdown-toggle")}>
 <div class="text-block-28">Leistungen</div>
-<div class="arrow-icon"><img alt="" loading="lazy" src="/images/dropArrow.svg"/></div>
+<div class="arrow-icon"><img alt="" loading="lazy" src={dk("/images/dropArrow.svg", "/images/dropArrow-white.svg")}/></div>
 </div>
 <nav class="dropdown-list-3 w-dropdown-list">
-<a href="/leistungen" class={cls("dropdown-link-black w-dropdown-link", "/leistungen")} aria-current={cur("/leistungen")}>Übersicht</a>
-<a href="/leistungen/beratung-strategie" class={cls("dropdown-link-black w-dropdown-link", "/leistungen/beratung-strategie")} aria-current={cur("/leistungen/beratung-strategie")}>Beratung &amp; Strategie</a>
-<a href="/leistungen/ux-engineering" class={cls("dropdown-link-black w-dropdown-link", "/leistungen/ux-engineering")} aria-current={cur("/leistungen/ux-engineering")}>UX Engineering</a>
-<a href="/leistungen/softwareentwicklung" class={cls("dropdown-link-black w-dropdown-link", "/leistungen/softwareentwicklung")} aria-current={cur("/leistungen/softwareentwicklung")}>Softwareentwicklung &amp; Cloud</a>
-<a href="/leistungen/data-intelligence-ki" class={cls("dropdown-link-black w-dropdown-link", "/leistungen/data-intelligence-ki")} aria-current={cur("/leistungen/data-intelligence-ki")}>Data Intelligence &amp; KI</a>
+<a href="/leistungen" class={cls(dk("dropdown-link-black w-dropdown-link", "dropdown-link-white w-dropdown-link"), "/leistungen")} aria-current={cur("/leistungen")}>Übersicht</a>
+<a href="/leistungen/beratung-strategie" class={cls(dk("dropdown-link-black w-dropdown-link", "dropdown-link-white w-dropdown-link"), "/leistungen/beratung-strategie")} aria-current={cur("/leistungen/beratung-strategie")}>Beratung &amp; Strategie</a>
+<a href="/leistungen/ux-engineering" class={cls(dk("dropdown-link-black w-dropdown-link", "dropdown-link-white w-dropdown-link"), "/leistungen/ux-engineering")} aria-current={cur("/leistungen/ux-engineering")}>UX Engineering</a>
+<a href="/leistungen/softwareentwicklung" class={cls(dk("dropdown-link-black w-dropdown-link", "dropdown-link-white w-dropdown-link"), "/leistungen/softwareentwicklung")} aria-current={cur("/leistungen/softwareentwicklung")}>Softwareentwicklung &amp; Cloud</a>
+<a href="/leistungen/data-intelligence-ki" class={cls(dk("dropdown-link-black w-dropdown-link", "dropdown-link-white w-dropdown-link"), "/leistungen/data-intelligence-ki")} aria-current={cur("/leistungen/data-intelligence-ki")}>Data Intelligence &amp; KI</a>
 </nav>
 </div>
-<a href="/loesungen" class={cls("nav-link-mobile", "/loesungen")} aria-current={cur("/loesungen")}>Lösungen</a>
-<a href="/projekte" class={cls("nav-link-mobile", "/projekte")} aria-current={cur("/projekte")}>Projekte</a>
-<a href="/team" class={cls("nav-link-mobile", "/team")} aria-current={cur("/team")}>Team</a>
-<a href="/karriere" class={cls("nav-link-mobile", "/karriere")} aria-current={cur("/karriere")}>Karriere</a>
-<a href="/kontakt" class={cls("nav-link-mobile", "/kontakt")} aria-current={cur("/kontakt")}>Kontakt</a>
+<a href="/loesungen" class={cls(dk("nav-link-mobile", "nav-link-mobile white"), "/loesungen")} aria-current={cur("/loesungen")}>Lösungen</a>
+<a href="/projekte" class={cls(dk("nav-link-mobile", "nav-link-mobile white"), "/projekte")} aria-current={cur("/projekte")}>Projekte</a>
+<a href="/team" class={cls(dk("nav-link-mobile", "nav-link-mobile white"), "/team")} aria-current={cur("/team")}>Team</a>
+<a href="/karriere" class={cls(dk("nav-link-mobile", "nav-link-mobile white"), "/karriere")} aria-current={cur("/karriere")}>Karriere</a>
+<a href="/kontakt" class={cls(dk("nav-link-mobile", "nav-link-mobile white"), "/kontakt")} aria-current={cur("/kontakt")}>Kontakt</a>
 </div>
 </div>
 </nav>
 <div class="menu__btn w-nav-button">
-<div class="lottie-animation" data-animation-type="lottie" data-autoplay="0" data-default-duration="0.8666666666666667" data-direction="1" data-duration="0" data-is-ix2-target="1" data-ix2-initial-state="0" data-loading="eager" data-loop="0" data-renderer="svg" data-src="/documents/tpl-munu-icon.json" data-w-id="a93f526a-9d39-c5fd-6920-a9f4bb1a4f56"></div>
+<div class="lottie-animation" data-animation-type="lottie" data-autoplay="0" data-default-duration="0.8666666666666667" data-direction="1" data-duration="0" data-is-ix2-target="1" data-ix2-initial-state="0" data-loading="eager" data-loop="0" data-renderer="svg" data-src={dk("/documents/tpl-munu-icon.json", "/documents/tpl-menu-white.json")} data-w-id="a93f526a-9d39-c5fd-6920-a9f4bb1a4f56"></div>
 </div>
 </div>
 </div>

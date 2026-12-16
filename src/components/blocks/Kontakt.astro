@@ -1,0 +1,58 @@
+---
+// Kontaktformular: Text, Kontaktdaten, Formular (Pipedrive) und Karte zum Standort
+import { t, has, esc } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+const tel = String(b.telefon ?? "").trim();
+const mail = String(b.email ?? "").trim();
+const kontakt = [
+	mail && `<a class="kontakt-link" href="mailto:${esc(mail)}">${esc(mail)}</a>`,
+	tel && `<a class="kontakt-link" href="tel:${esc(tel.replace(/[^+\d]/g, ""))}">${esc(tel)}</a>`,
+].filter(Boolean).join("<br/>\n");
+---
+<section class="section">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom _0-13rem">
+<div class="content-wrapper">
+<div class="content-margin-btm _2rem">
+<div class="grid-2-culumn">
+<div class="wrapper">
+<div class="content-margin-btm _4rem">
+<div class="max-widht _40rem">
+<p class="p2-base-light" set:html={t(b.text)}></p>
+</div>
+</div>
+<div>
+<h3 class="heading-h3-bold" set:html={kontakt}></h3>
+</div>
+</div>
+<div class="div-block-45 kontakt-formular">
+<div class="html-embed-4 w-embed w-script">
+<div class="pipedriveWebForms" data-pd-webforms="https://webforms.pipedrive.com/f/5X8jbo8unSCaBi3DElg5XvgcJz2I9NN1aauHnUs5si7ibSxyr3wWDyg2K1T14WkPCP">
+<script is:inline src="https://webforms.pipedrive.com/f/loader"></script>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+{has(b.karte_titel) && (
+<div class="flex">
+<div class="wrapper _50">
+<a class="card-xxlarge rose w-inline-block" href={b.karte_link || "#"}>
+<div class="wrapper">
+<div class="content-margin-btm _1-8-rem">
+<div class="heading-h3" set:html={t(b.karte_titel)}></div>
+</div>
+</div>
+<div class="kontakt-card-wrapper">
+<p class="p1-small-light" set:html={t(b.karte_text)}></p>
+</div>
+</a>
+</div>
+</div>
+)}
+</div>
+</div>
+</section>

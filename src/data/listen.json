@@ -1,0 +1,156 @@
+{
+ "weiter_navigation": {
+  "collection": "next_nav",
+  "query": {
+   "orderBy": {
+    "reihenfolge": "asc"
+   }
+  },
+  "outerOpen": "<div class=\"w-dyn-list\" data-next-nav=\"true\">",
+  "outerClose": "</div>",
+  "itemsOpen": "<div class=\"w-dyn-items\" role=\"list\">",
+  "itemsClose": "</div>",
+  "item": "<div class=\"next-nav-item w-dyn-item\" role=\"listitem\">\n<a class=\"btn-underline w-inline-block\" href=\"{{href:url}}\">\n<div class=\"btn-underline-big\">\n<div class=\"btn-text-big\">{{button_text}}</div>\n<div class=\"btn-text-big-arrow\">↗</div>\n</div>\n<div class=\"w-embed\">\n<style>\n.btn-underline {\nbackground-size: 100% 0.1875rem;\nbackground-repeat: no-repeat;\nbackground-position: bottom left;\ntransition: background-size 300ms ease;\n}\n.btn-underline:hover {\nbackground-size: 100% 50%;\n}\n</style>\n</div>\n</a>\n</div>",
+  "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
+ },
+ "weiter_navigation_dunkel": {
+  "collection": "next_nav",
+  "query": {
+   "orderBy": {
+    "reihenfolge": "asc"
+   }
+  },
+  "outerOpen": "<div class=\"w-dyn-list\" data-next-nav=\"true\">",
+  "outerClose": "</div>",
+  "itemsOpen": "<div class=\"w-dyn-items\" role=\"list\">",
+  "itemsClose": "</div>",
+  "item": "<div class=\"next-nav-item w-dyn-item\" role=\"listitem\">\n<a class=\"btn-underline w-inline-block\" href=\"{{href:url}}\">\n<div class=\"btn-underline-big\">\n<div class=\"btn-text-big w-variant-0936f3bc-c423-5f9b-85b0-cc07d0ccae47\">{{button_text}}</div>\n<div class=\"btn-text-big-arrow w-variant-0936f3bc-c423-5f9b-85b0-cc07d0ccae47\">↗</div>\n</div>\n<div class=\"w-embed\">\n<style>\n.btn-underline {\nbackground-size: 100% 0.1875rem;\nbackground-repeat: no-repeat;\nbackground-position: bottom left;\ntransition: background-size 300ms ease;\n}\n.btn-underline:hover {\nbackground-size: 100% 50%;\n}\n</style>\n</div>\n</a>\n</div>",
+  "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
+ },
+ "projekte_startseite": {
+  "collection": "referenzen",
+  "query": {
+   "orderBy": {
+    "sort_home": "desc"
+   }
+  },
+  "outerOpen": "<div class=\"work_wrapper desktop w-dyn-list\">",
+  "outerClose": "</div>",
+  "itemsOpen": "<div class=\"work_list w-dyn-items\" role=\"list\">",
+  "itemsClose": "</div>",
+  "item": "<div class=\"work_item w-dyn-item\" role=\"listitem\">\n<a class=\"link-block-2 w-inline-block\" href=\"{{href:link}}\">\n<div class=\"text-wrapper margin-btm-0-625\">\n<h3 class=\"p2-base-regular ref-title\">{{title}}</h3>\n</div>\n<div class=\"text-wrapper margin-btm-1-5rem\">\n<div class=\"p1-small-light\">{{subline}}</div>\n</div>\n<div class=\"ref-img-wrapper\"><img alt=\"{{alt:thumbnail}}\" class=\"ref-img\" loading=\"lazy\" src=\"{{img:thumbnail}}\"/>\n<div class=\"plus-lottie\" data-animation-type=\"lottie\" data-autoplay=\"0\" data-default-duration=\"0.5\" data-direction=\"1\" data-duration=\"0\" data-is-ix2-target=\"1\" data-ix2-initial-state=\"1\" data-loading=\"eager\" data-loop=\"0\" data-renderer=\"svg\" data-src=\"/documents/plus-ref.json\" data-w-id=\"3966088c-3345-ee85-b3a8-698a47382704\"></div>\n</div>\n</a>\n</div>",
+  "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
+ },
+ "projekte_kategorie": {
+  "collection": "referenzen",
+  "query": {
+   "orderBy": {
+    "sort": "desc"
+   }
+  },
+  "outerOpen": "<div class=\"work_wrapper desktop w-dyn-list\">",
+  "outerClose": "</div>",
+  "itemsOpen": "<div class=\"work_list w-dyn-items\" role=\"list\">",
+  "itemsClose": "</div>",
+  "item": "<div class=\"work_item w-dyn-item\" role=\"listitem\">\n<a class=\"link-block-2 w-inline-block\" href=\"{{href:link}}\">\n<div class=\"text-wrapper margin-btm-0-625\">\n<h3 class=\"p2-base-regular ref-title\">{{title}}</h3>\n</div>\n<div class=\"text-wrapper margin-btm-1-5rem\">\n<div class=\"p1-small-light\">{{subline}}</div>\n</div>\n<div class=\"ref-img-wrapper\"><img alt=\"{{alt:thumbnail}}\" class=\"ref-img\" loading=\"lazy\" src=\"{{img:thumbnail}}\"/>\n<div class=\"plus-lottie\" data-animation-type=\"lottie\" data-autoplay=\"0\" data-default-duration=\"0.5\" data-direction=\"1\" data-duration=\"0\" data-is-ix2-target=\"1\" data-ix2-initial-state=\"1\" data-loading=\"eager\" data-loop=\"0\" data-renderer=\"svg\" data-src=\"/documents/plus-ref.json\" data-w-id=\"3966088c-3345-ee85-b3a8-698a47382704\"></div>\n</div>\n</a>\n</div>",
+  "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
+ },
+ "projekte_alle": {
+  "collection": "referenzen",
+  "query": {
+   "orderBy": {
+    "sort": "desc"
+   }
+  },
+  "outerOpen": "<div class=\"work_wrapper desktop w-dyn-list\">",
+  "outerClose": "</div>",
+  "itemsOpen": "<div class=\"work_list w-dyn-items\" role=\"list\">",
+  "itemsClose": "</div>",
+  "item": "<div class=\"work_item w-dyn-item\" role=\"listitem\">\n<a class=\"link-block-2 w-inline-block\" href=\"{{href:link}}\">\n<div class=\"text-wrapper margin-btm-0-625\">\n<h3 class=\"p2-base-regular ref-title\">{{title}}</h3>\n</div>\n<div class=\"text-wrapper margin-btm-1-5rem\">\n<div class=\"p1-small-light\">{{subline}}</div>\n</div>\n<div class=\"ref-img-wrapper\" data-w-id=\"85d4cc9e-479c-8335-9e6a-6ca35aaf302f\"><img alt=\"{{alt:thumbnail}}\" class=\"ref-img\" loading=\"lazy\" src=\"{{img:thumbnail}}\"/>\n<div class=\"plus-lottie\" data-animation-type=\"lottie\" data-autoplay=\"0\" data-default-duration=\"0.5\" data-direction=\"1\" data-duration=\"0\" data-is-ix2-target=\"1\" data-ix2-initial-state=\"1\" data-loading=\"eager\" data-loop=\"0\" data-renderer=\"svg\" data-src=\"/documents/plus-ref.json\" data-w-id=\"85d4cc9e-479c-8335-9e6a-6ca35aaf3031\"></div>\n</div>\n</a>\n</div>",
+  "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
+ },
+ "kundenlogos": {
+  "collection": "kunden_logos",
+  "query": {
+   "orderBy": {
+    "sortierung": "asc"
+   }
+  },
+  "outerOpen": "<div class=\"w-dyn-list\">",
+  "outerClose": "</div>",
+  "itemsOpen": "<div class=\"cleintwall-grid w-dyn-items\" role=\"list\">",
+  "itemsClose": "</div>",
+  "item": "<div class=\"w-dyn-item\" data-w-id=\"c7b79d97-f399-5e9c-f4bc-2c9049d11b98\" role=\"listitem\">\n<div class=\"clientlogo-wrapper\"><img alt=\"{{alt:logo}}\" class=\"image-2\" loading=\"lazy\" src=\"{{img:logo}}\"/></div>\n</div>",
+  "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
+ },
+ "benefits": {
+  "collection": "benefits",
+  "query": {
+   "orderBy": {
+    "sortierung": "asc"
+   }
+  },
+  "outerOpen": "<div class=\"w-dyn-list\">",
+  "outerClose": "</div>",
+  "itemsOpen": "<div class=\"collection-list-3 w-dyn-items\" role=\"list\">",
+  "itemsClose": "</div>",
+  "item": "<div class=\"w-dyn-item\" role=\"listitem\">\n<div class=\"benefit-wrapper\">\n<div class=\"benefit-icon-wrapper\"><img alt=\"{{alt:icon}}\" class=\"image-18\" loading=\"lazy\" src=\"{{img:icon}}\"/></div>\n<div class=\"benefit-text-wrapper\">\n<div class=\"content-margin-btm _1rem\">\n<h4 class=\"heading-h5\">{{title}}</h4>\n</div>\n<p class=\"p1-small-light\">{{text}}</p>\n</div>\n</div>\n</div>",
+  "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
+ },
+ "stellen": {
+  "collection": "jobs",
+  "query": {
+   "orderBy": {
+    "sortierung": "asc"
+   }
+  },
+  "outerOpen": "<div class=\"w-dyn-list\">",
+  "outerClose": "</div>",
+  "itemsOpen": "<div class=\"job-list w-dyn-items\" role=\"list\">",
+  "itemsClose": "</div>",
+  "item": "<div class=\"job-item w-dyn-item\" role=\"listitem\">\n<a class=\"job-bg w-inline-block\" data-w-id=\"873e2e8c-d204-e51c-be04-cd5a909d953d\" href=\"{{href:link}}\">\n<div class=\"div-block-43\">\n<h3 class=\"h3-jobs\">{{title}}</h3>\n</div>\n<div class=\"div-block-42\">\n<div class=\"medium\" data-w-id=\"873e2e8c-d204-e51c-be04-cd5a909d9542\">\n<div class=\"btn-wrapper-main\">\n<div class=\"btn-content-wrapper-white\">\n<div class=\"job-btn-medium-text\">Mehr erfahren</div>\n<div class=\"btn-arrow white\"><img alt=\"\" class=\"image-28\" loading=\"lazy\" src=\"/images/btn-arrow.svg\"/></div>\n</div>\n<div class=\"btn-line-color\" style=\"width:100%;height:0.1875rem;opacity:1\"></div>\n</div>\n</div>\n</div>\n</a>\n</div>",
+  "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
+ },
+ "team_slider_bilder": {
+  "collection": "team_slider",
+  "query": {
+   "orderBy": {
+    "sortierung": "asc"
+   }
+  },
+  "outerOpen": "<div class=\"fs-slider_collection-list-wrapper w-dyn-list\">",
+  "outerClose": "</div>",
+  "itemsOpen": "<div class=\"fs-slider_collection-list w-dyn-items\" role=\"list\">",
+  "itemsClose": "</div>",
+  "item": "<div class=\"fs-slider_collection-item w-dyn-item\" role=\"listitem\">\n<div class=\"slide_wrapper\"><img alt=\"{{alt:image}}\" class=\"jobs_stage_bg\" loading=\"eager\" src=\"{{img:image}}\"/>\n<div class=\"darken\"></div>\n</div>\n</div>",
+  "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
+ },
+ "team_slider_2": {
+  "collection": "team_slider",
+  "query": {
+   "orderBy": {
+    "sortierung": "asc"
+   }
+  },
+  "outerOpen": "<div class=\"fs-slider_collection-list-wrapper hide w-dyn-list\">",
+  "outerClose": "</div>",
+  "itemsOpen": "<div class=\"fs-slider_collection-list w-dyn-items\" fs-cmsslider-element=\"list\" role=\"list\">",
+  "itemsClose": "</div>",
+  "item": "<div class=\"fs-slider_collection-item w-dyn-item\" role=\"listitem\">\n<div class=\"slide_wrapper\"><img alt=\"{{alt:image}}\" class=\"jobs_stage_bg\" loading=\"eager\" src=\"{{img:image}}\"/>\n<div class=\"darken\"></div>\n</div>\n</div>",
+  "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
+ },
+ "projekte_dunkel": {
+  "collection": "referenzen",
+  "query": {
+   "orderBy": {
+    "sort": "desc"
+   }
+  },
+  "outerOpen": "<div class=\"work_wrapper desktop w-dyn-list\">",
+  "outerClose": "</div>",
+  "itemsOpen": "<div class=\"work_list w-dyn-items\" role=\"list\">",
+  "itemsClose": "</div>",
+  "item": "<div class=\"work_item w-dyn-item\" role=\"listitem\">\n<a class=\"link-block-2 w-inline-block\" href=\"{{href:link}}\">\n<div class=\"text-wrapper margin-btm-0-625\">\n<h3 class=\"p2-base-regular ref-title\">{{title}}</h3>\n</div>\n<div class=\"text-wrapper margin-btm-1-5rem\">\n<div class=\"p1-small-light\">{{subline}}</div>\n</div>\n<div class=\"ref-img-wrapper\"><img alt=\"{{alt:thumbnail}}\" class=\"ref-img\" loading=\"lazy\" src=\"{{img:thumbnail}}\"/>\n<div class=\"plus-lottie\" data-animation-type=\"lottie\" data-autoplay=\"0\" data-default-duration=\"0.5\" data-direction=\"1\" data-duration=\"0\" data-is-ix2-target=\"1\" data-ix2-initial-state=\"1\" data-loading=\"eager\" data-loop=\"0\" data-renderer=\"svg\" data-src=\"/documents/plus-ref.json\" data-w-id=\"06bee557-32d5-e900-ced0-1b5e21424a53\"></div>\n</div>\n</a>\n</div>",
+  "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
+ }
+}

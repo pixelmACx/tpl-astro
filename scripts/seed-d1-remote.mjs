@@ -10,6 +10,7 @@
  *
  * Live (Cloudflare-API, Token mit D1 Edit):
  *   CLOUDFLARE_API_TOKEN=… node scripts/seed-d1-remote.mjs --account-id <id>
+ * Bestehende Einträge überschreiben (z. B. für seed/bausteine.json): --on-conflict update
  * Test gegen eine lokale SQLite-Datei:
  *   node scripts/seed-d1-remote.mjs --sqlite pfad/zur/kopie.db
  */
@@ -25,6 +26,7 @@ const { values: args } = parseArgs({
 		"database-id": { type: "string" },
 		sqlite: { type: "string" },
 		seed: { type: "string", default: "seed/seed.json" },
+		"on-conflict": { type: "string", default: "skip" },
 	},
 });
 
@@ -140,7 +142,7 @@ if (!validation.valid) throw new Error(`Seed ungültig: ${validation.errors.join
 const db = new Kysely({ dialect: new RunnerDialect(run) });
 const result = await applySeed(db, seed, {
 	includeContent: true,
-	onConflict: "skip",
+	onConflict: args["on-conflict"],
 	mediaBasePath: dirname(seedPath),
 });
 console.log("Fertig. Inhalte:", JSON.stringify(result.content));

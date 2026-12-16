@@ -1,0 +1,47 @@
+---
+// Seitenkopf + Text: Überschrift und Einleitung bzw. Fließtext (Impressum, Datenschutz, Bestätigung)
+import { t, rich, has } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+const fliess = b.darstellung === "fließtext";
+---
+<section class="section">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom _21-9rem">
+<div class="content-wrapper">
+<div class="content-margin-btm _3rem">
+<h1 class="heading-h2" set:html={t(b.titel)}></h1>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section-intro">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom _15rem-btm">
+<div class="content-wrapper">
+{fliess ? (
+<div class="content-margin-btm _7-5rem"><div class="rt-leistung w-richtext" set:html={rich(b.text)}></div></div>
+) : (
+<div class={b.button_text ? "content-margin-btm _5rem-btm" : "content-margin-btm _7-5rem"}>
+<p class="p2-base-light" set:html={t(b.text)}></p>
+</div>
+)}
+{has(b.button_text) && (
+<a class="btn-medium w-inline-block" data-w-id="b3ec7cfd-7e85-4ebe-1a4c-c77e7158c04d" href={b.button_link || "/"}>
+<div class="btn-content-wrapper">
+<div class="btn-medium-text" set:html={t(b.button_text)}></div>
+<div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
+</div>
+<div class="btn-line-wrapper">
+<div class="btn-next-line green"></div>
+</div>
+</a>
+)}
+</div>
+</div>
+</div>
+</div>
+</section>

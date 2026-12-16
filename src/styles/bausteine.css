@@ -1,0 +1,15 @@
+/*
+ * Ergänzungen für die Bausteine (src/components/blocks).
+ * Webflow hat einige Raster über Element-IDs (#w-node-…) platziert; die Bausteine
+ * erzeugen dieselben Positionen über Klassen, damit sie auf jeder Seite funktionieren.
+ */
+
+/* Prozess-Schritte (Zeitleiste) */
+@media screen and (max-width: 767px) {
+	.timeline-grid > .tl-i1 { grid-area: 1 / 2 / 2 / 2; }
+	.timeline-grid > .tl-i3 { grid-area: 3 / 2 / 4 / 3; }
+}
+@media screen and (max-width: 479px) {
+	.timeline-grid > .tl-i1,
+	.timeline-grid > .tl-i3 { grid-area: span 1 / span 1 / span 1 / span 1; }
+}

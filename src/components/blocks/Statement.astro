@@ -1,0 +1,37 @@
+---
+// Statement / CTA: großes Bild mit verlinkter Aussage und Button
+import { t, img, wid } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+---
+<div>
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom _3rem-btm">
+<div class="content-wrapper">
+<div class="wrapper">
+<div class="job-stage-img"><img class="full-image" loading="lazy" {...img(b.bild, Astro.locals as any, "(max-width: 1920px) 100vw, 1920px")}/>
+<div class={b.position === "links" ? "idea-wrapper left" : "idea-wrapper"}>
+<a class="idee-kontakt w-inline-block" data-w-id={wid(b, 0, "fa76f160-d805-c071-e2ce-9cf640793362")} href={b.button_link || "/kontakt"}>
+<div>
+<h2 class="heading-h3-pangea white" set:html={t(b.titel)}></h2>
+</div>
+<div class="btn-flex">
+<div class="btn-wrapper-main">
+<div class="medium">
+<div class="btn-content-wrapper-white">
+<div class="job-btn-medium-text white" set:html={t(b.button_text)}></div>
+<div class="btn-arrow white"><img alt="" class="pfeil-svg" loading="lazy" src="/images/btn-arrow_white.svg"/></div>
+</div>
+<div class="btn-line-color white"></div>
+</div>
+</div>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>

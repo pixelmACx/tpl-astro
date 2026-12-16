@@ -1,0 +1,34 @@
+---
+/**
+ * Rendert die Abschnitte einer Seite. Jeder Bausteintyp (seed: blockTypes) hat
+ * hier seine Komponente. Neue Bausteine: Komponente anlegen und unten eintragen.
+ */
+import { Blocks, defineBlockComponents } from "emdash/ui";
+import Buehne from "./Buehne.astro";
+import Seitenkopf from "./Seitenkopf.astro";
+import Bild from "./Bild.astro";
+import Bildpaar from "./Bildpaar.astro";
+import Leistungsliste from "./Leistungsliste.astro";
+import Prozess from "./Prozess.astro";
+import Technologien from "./Technologien.astro";
+import Projekte from "./Projekte.astro";
+import Statement from "./Statement.astro";
+import Kundenlogos from "./Kundenlogos.astro";
+import Kontakt from "./Kontakt.astro";
+import "../../styles/bausteine.css";
+
+const components = defineBlockComponents<any>({
+	b_buehne: Buehne,
+	b_seitenkopf: Seitenkopf,
+	b_bild: Bild,
+	b_bildpaar: Bildpaar,
+	b_leistungsliste: Leistungsliste,
+	b_prozess: Prozess,
+	b_logos: Technologien,
+	b_projekte: Projekte,
+	b_statement: Statement,
+	b_kundenlogos: Kundenlogos,
+	b_kontakt: Kontakt,
+});
+---
+<Blocks value={Astro.props.value ?? []} components={components} />

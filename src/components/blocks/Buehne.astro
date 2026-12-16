@@ -1,0 +1,32 @@
+---
+// Bühne: Seitenanfang mit Kicker, Hauptüberschrift und Einleitung
+import { t, has } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+---
+<section class="section-stage">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom _21-15rem">
+<div class="content-wrapper flex-vertical-center">
+<div class="content-margin-btm _6rem">
+<div class="flex">
+<div class="wrapper maxw80">
+{has(b.kicker) && <h4 class="p2-base-light coral" set:html={t(b.kicker)}></h4>}
+<h1 class="heading-h1" set:html={t(b.titel)}></h1>
+</div>
+</div>
+</div>
+{has(b.text) && (
+<div class="flex karriere">
+<div class="div-block-32">
+<div class="wrapper maxw80">
+<p class="p3-large-light" set:html={t(b.text)}></p>
+</div>
+</div>
+</div>
+)}
+</div>
+</div>
+</div>
+</div>
+</section>
