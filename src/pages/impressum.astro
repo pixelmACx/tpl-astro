@@ -33,8 +33,10 @@ const cms = [
     "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
   }
 ];
+import { pageTexts } from "../lib/page-texts";
+const t = await pageTexts(Astro, "impressum", seo);
 ---
-<WebflowLayout seo={seo} wfPage="64b6f43b7d860df2917ff7cf">
+<WebflowLayout seo={t.seo} wfPage="64b6f43b7d860df2917ff7cf">
 <div class="page-wrapper">
 <Nav />
 <main class="main-wrapper">
@@ -44,7 +46,7 @@ const cms = [
 <div class="padding-top-bottom _21-9rem">
 <div class="content-wrapper">
 <div class="content-margin-btm _3rem">
-<h1 class="heading-h2">Impressum</h1>
+<h1 class="heading-h2" set:html={t.h("impressum-1")}></h1>
 </div>
 </div>
 </div>
@@ -57,9 +59,7 @@ const cms = [
 <div class="padding-top-bottom _15rem-btm">
 <div class="content-wrapper">
 <div class="content-margin-btm _7-5rem">
-<p class="p2-base-light">the peak lab. GmbH &amp; Co. KG<br/>Heiligengeiststraße 6-8<br/>26121 Oldenburg<br/>Deutschland<br/>‍<br/>
-<a href="https://www.thepeaklab.com/de" target="_blank">www.thepeaklab.com</a><br/>‍<br/>Tel.: <a href="tel:+4944168309138‍">+49 441 68 30 91 38‍</a><br/>E-Mail: <a href="mailto:hello@thepeaklab.com">hello@thepeaklab.com</a><br/>‍<br/>Handelsregister: Amtsgericht Oldenburg HRA 201424<br/>Sitz: Oldenburg<br/>‍<br/>Persönlich haftende Gesellschafterin:<br/>the peak lab. hub GmbH<br/>Sitz: Oldenburg<br/>‍<br/>Handelsregister: Amtsgericht Oldenburg HRB 202451<br/>Geschäftsführer: Sascha Derschewsky, Jens Läkamp<br/>USt-ID. DE260645702
-                  </p>
+<p class="p2-base-light" set:html={t.h("impressum-2")}></p>
 </div>
 </div>
 </div>

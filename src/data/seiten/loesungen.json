@@ -1,0 +1,434 @@
+[
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-1",
+  "bereich": "Abschnitt 2 · Überschrift · Lösungen",
+  "text": "Lösungen"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-2",
+  "bereich": "Abschnitt 2 · Hauptüberschrift · Euer Vorhaben. Unsere Lösung.",
+  "text": "Euer Vorhaben. Unsere Lösung."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-3",
+  "bereich": "Abschnitt 2 · Text · Wie wird aus einer Herausforderung ein d…",
+  "text": "Wie wird aus einer Herausforderung ein digitaler Erfolg? Durch den richtigen Plan und ein Team, das ihn umsetzt. Wir verbinden Intelligenz mit Intention, Software mit Substanz und Engineering mit Emotionen. Damit eure Lösung genau dort ankommt, wo sie gebraucht wird."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-4",
+  "bereich": "Abschnitt 2 · Überschrift · KI & Data Solutions",
+  "text": "KI & Data Solutions"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-5",
+  "bereich": "Abschnitt 2 · Text · Daten produktiv machen und mit KI Vorspr…",
+  "text": "Daten produktiv machen und mit KI Vorsprung schaffen."
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "loesungen-6",
+  "bereich": "Abschnitt 2 · Text · Bild Industrieroboter mit Pfeilen, die a…",
+  "bild": {
+   "provider": "external",
+   "id": "01C9WE55VRNBZ9EAV20CGRNH1K",
+   "src": "/images/Predictive-Maintenance.avif",
+   "alt": "Industrieroboter mit Pfeilen, die auf einen Bildschirm mit Vorhersagediagramm zeigen.",
+   "filename": "Predictive-Maintenance.avif"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-7",
+  "bereich": "Abschnitt 2 · Text · Predictive Maintenance",
+  "text": "Predictive Maintenance"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-8",
+  "bereich": "Abschnitt 2 · Überschrift · Schluss mit ungeplanten Stillständen.",
+  "text": "Schluss mit ungeplanten Stillständen."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-9",
+  "bereich": "Abschnitt 2 · Text · Wir machen eure Maschinendaten für vorau…",
+  "text": "Wir machen eure Maschinendaten für vorausschauende Wartung nutzbar, um Ausfälle zu verhindern, bevor sie entstehen. Für maximale Produktivität ohne Überraschungen."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-10",
+  "bereich": "Abschnitt 2 · Button-Text · Mehr erfahren",
+  "text": "Mehr erfahren"
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "loesungen-11",
+  "bereich": "Abschnitt 2 · Text · Bild Zentralisierte Datenbank mit Verbin…",
+  "bild": {
+   "provider": "external",
+   "id": "019C8J8DCYB83QFE3ZSHM8K9TR",
+   "src": "/images/Data-Lakehouse.avif",
+   "alt": "Zentralisierte Datenbank mit Verbindungen zu Grafik, Cloud, Dokument und Laborflasche mit Datenfluss.",
+   "filename": "Data-Lakehouse.avif"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-12",
+  "bereich": "Abschnitt 2 · Text · Data Lakehouse",
+  "text": "Data Lakehouse"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-13",
+  "bereich": "Abschnitt 2 · Überschrift · Struktur für eure Datenbasis.",
+  "text": "Struktur für eure Datenbasis."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-14",
+  "bereich": "Abschnitt 2 · Text · Wir vereinen Flexibilität und Struktur i…",
+  "text": "Wir vereinen Flexibilität und Struktur in einer skalierbaren Quelle. So schafft ihr das Fundament für echte Business-Insights und sichere Entscheidungen."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-15",
+  "bereich": "Abschnitt 2 · Button-Text · Mehr erfahren",
+  "text": "Mehr erfahren"
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "loesungen-16",
+  "bereich": "Abschnitt 2 · Text · Bild Würfelförmiges AI-Modell in der Mit…",
+  "bild": {
+   "provider": "external",
+   "id": "01HHPBA981HMCRJ1RM1ZF081GK",
+   "src": "/images/Custom-LLM.avif",
+   "alt": "Würfelförmiges AI-Modell in der Mitte, verbunden mit Symbolen für Diagramme, Wolke, Blitz und Code.",
+   "filename": "Custom-LLM.avif"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-17",
+  "bereich": "Abschnitt 2 · Text · Custom LLM",
+  "text": "Custom LLM"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-18",
+  "bereich": "Abschnitt 2 · Überschrift · Eure eigene KI – sicher, souverän und au…",
+  "text": "Eure eigene KI – sicher, souverän und auf euer Wissen trainiert."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-19",
+  "bereich": "Abschnitt 2 · Text · Wir entwickeln maßgeschneiderte Sprachmo…",
+  "text": "Wir entwickeln maßgeschneiderte Sprachmodelle auf Basis eures Fachwissens, ohne dass sensible Daten euer Unternehmen verlassen."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-20",
+  "bereich": "Abschnitt 2 · Button-Text · Mehr erfahren",
+  "text": "Mehr erfahren"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-21",
+  "bereich": "Abschnitt 2 · Überschrift · Digital Product & UX",
+  "text": "Digital Product & UX"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-22",
+  "bereich": "Abschnitt 2 · Text · Digitale Produkte menschenzentriert denk…",
+  "text": "Digitale Produkte menschenzentriert denken, gestalten und skalieren."
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "loesungen-23",
+  "bereich": "Abschnitt 2 · Text · Bild Bedienfeld für Barrierefreiheit mit…",
+  "bild": {
+   "provider": "external",
+   "id": "01A1WMB9J506BVYFT09SZPEH2P",
+   "src": "/images/Barrierefreiheit.avif",
+   "alt": "Bedienfeld für Barrierefreiheit mit Symbolen für Zoom, Kontrast, Lesbarkeit und andere Einstellungen.",
+   "filename": "Barrierefreiheit.avif"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-24",
+  "bereich": "Abschnitt 2 · Text · Barrierefreiheit",
+  "text": "Barrierefreiheit"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-25",
+  "bereich": "Abschnitt 2 · Überschrift · Teilhabe als Qualitätsstandard.",
+  "text": "Teilhabe als Qualitätsstandard."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-26",
+  "bereich": "Abschnitt 2 · Text · Wir machen eure Software für alle zugäng…",
+  "text": "Wir machen eure Software für alle zugänglich – mit enger Orientierung an den Richtlinien der WCAG/BITV und mit Fokus auf eine herausragende Usability für alle Nutzenden."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-27",
+  "bereich": "Abschnitt 2 · Button-Text · Mehr erfahren",
+  "text": "Mehr erfahren"
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "loesungen-28",
+  "bereich": "Abschnitt 2 · Text · Bild Grafik mit verbundenen Computerfens…",
+  "bild": {
+   "provider": "external",
+   "id": "010WAS4Y41T9AS6NBFM4V09T38",
+   "src": "/images/Rapid-Prototyping.avif",
+   "alt": "Grafik mit verbundenen Computerfenstern, die einen prototypischen Workflow mit Pfeilen und Symbolen zeigen.",
+   "filename": "Rapid-Prototyping.avif"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-29",
+  "bereich": "Abschnitt 2 · Text · Rapid Prototyping",
+  "text": "Rapid Prototyping"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-30",
+  "bereich": "Abschnitt 2 · Überschrift · Ideen in Rekordzeit erlebbar machen.",
+  "text": "Ideen in Rekordzeit erlebbar machen."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-31",
+  "bereich": "Abschnitt 2 · Text · Erst testen, dann bauen: Wir erstellen i…",
+  "text": "Erst testen, dann bauen: Wir erstellen interaktive Demos, damit ihr echtes Nutzerfeedback einholen könnt, bevor die Entwicklung startet."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-32",
+  "bereich": "Abschnitt 2 · Button-Text · Mehr erfahren",
+  "text": "Mehr erfahren"
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "loesungen-33",
+  "bereich": "Abschnitt 2 · Text · Bild Designsystem mit Farbpalette, Icons…",
+  "bild": {
+   "provider": "external",
+   "id": "01R7F3MG3KWB2C1Z2M0E1V7DV9",
+   "src": "/images/Designsysteme.avif",
+   "alt": "Designsystem mit Farbpalette, Icons, Typografie, Buttons und Interface-Elementen auf weißem Hintergrund.",
+   "filename": "Designsysteme.avif"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-34",
+  "bereich": "Abschnitt 2 · Text · Designsysteme",
+  "text": "Designsysteme"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-35",
+  "bereich": "Abschnitt 2 · Überschrift · Synchronisation von Gestaltung und Entwi…",
+  "text": "Synchronisation von Gestaltung und Entwicklung."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-36",
+  "bereich": "Abschnitt 2 · Text · Wir entwickeln Designsysteme, die mit eu…",
+  "text": "Wir entwickeln Designsysteme, die mit euren Anforderungen wachsen. So sichert ihr höchste Qualität über alle Plattformen hinweg bei maximaler Geschwindigkeit."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-37",
+  "bereich": "Abschnitt 2 · Button-Text · Mehr erfahren",
+  "text": "Mehr erfahren"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-38",
+  "bereich": "Abschnitt 2 · Überschrift · Service & Vertrieb",
+  "text": "Service & Vertrieb"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-39",
+  "bereich": "Abschnitt 2 · Text · Prozesse digitalisieren und Services eff…",
+  "text": "Prozesse digitalisieren und Services effizienter gestalten."
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "loesungen-40",
+  "bereich": "Abschnitt 2 · Text · Bild Diagramm einer vernetzten Benutzero…",
+  "bild": {
+   "provider": "external",
+   "id": "013KW8RB1FJ924RVM7CPNEXS8E",
+   "src": "/images/Service.avif",
+   "alt": "Diagramm einer vernetzten Benutzeroberfläche mit Verträgen, Produkten, Konfigurationen und Support symbolischen Elementen.",
+   "filename": "Service.avif"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-41",
+  "bereich": "Abschnitt 2 · Text · Service- & Vertriebsplattform",
+  "text": "Service- & Vertriebsplattform"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-42",
+  "bereich": "Abschnitt 2 · Überschrift · Digitale Beschleunigung für eure Prozess…",
+  "text": "Digitale Beschleunigung für eure Prozesse."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-43",
+  "bereich": "Abschnitt 2 · Text · Wir ersetzen langsame Abläufe durch digi…",
+  "text": "Wir ersetzen langsame Abläufe durch digitale Plattformen, die eure Teams entlasten und eure Kunden durch einfache Bedienung begeistern."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-44",
+  "bereich": "Abschnitt 2 · Button-Text · Mehr erfahren",
+  "text": "Mehr erfahren"
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "loesungen-45",
+  "bereich": "Abschnitt 2 · Text · Bild Illustration zeigt Drag-and-Drop vo…",
+  "bild": {
+   "provider": "external",
+   "id": "01Y7ERHG5VJEFH3HV4W9P913TA",
+   "src": "/images/Vertrieb.avif",
+   "alt": "Illustration zeigt Drag-and-Drop von Grafiken und Diagrammen von einem Dashboard auf ein Tablet.",
+   "filename": "Vertrieb.avif"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-46",
+  "bereich": "Abschnitt 2 · Text · Vertriebs- & Präsentationslösung",
+  "text": "Vertriebs- & Präsentationslösung"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-47",
+  "bereich": "Abschnitt 2 · Überschrift · Zeit für einen starken Auftritt.",
+  "text": "Zeit für einen starken Auftritt."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-48",
+  "bereich": "Abschnitt 2 · Text · Überzeugend bis zum Klick: Wir schaffen …",
+  "text": "Überzeugend bis zum Klick: Wir schaffen interaktive Lösungen, mit denen euer Sales-Team bei jedem Kundentermin punktet."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-49",
+  "bereich": "Abschnitt 2 · Button-Text · Mehr erfahren",
+  "text": "Mehr erfahren"
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "loesungen-50",
+  "bereich": "Abschnitt 2 · Text · Bild Kanban-Tafel mit den Spalten Offen,…",
+  "bild": {
+   "provider": "external",
+   "id": "01Z0FEAZDZ4H7794E14FSAEW5P",
+   "src": "/images/ServiceDesk.avif",
+   "alt": "Kanban-Tafel mit den Spalten Offen, In Bearbeitung, Gelöst und einem verknüpften Diagramm.",
+   "filename": "ServiceDesk.avif"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-51",
+  "bereich": "Abschnitt 2 · Text · ServiceDesk- & Supportmanagement",
+  "text": "ServiceDesk- & Supportmanagement"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-52",
+  "bereich": "Abschnitt 2 · Überschrift · Technisches Rückgrat für stabilen Betrie…",
+  "text": "Technisches Rückgrat für stabilen Betrieb."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-53",
+  "bereich": "Abschnitt 2 · Text · Wir halten euch den Rücken frei und sorg…",
+  "text": "Wir halten euch den Rücken frei und sorgen für die kontinuierliche Optimierung eurer Produkte nach dem Release."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "loesungen-54",
+  "bereich": "Abschnitt 2 · Button-Text · Mehr erfahren",
+  "text": "Mehr erfahren"
+ }
+]

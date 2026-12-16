@@ -1,0 +1,90 @@
+[
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "impressum-1",
+  "bereich": "Abschnitt 1 · Hauptüberschrift · Impressum",
+  "text": "Impressum"
+ },
+ {
+  "_type": "text_formatiert",
+  "_version": 1,
+  "_key": "impressum-2",
+  "bereich": "Abschnitt 2 · Text · the peak lab. GmbH & Co. KGHeiligengeist…",
+  "inhalt": [
+   {
+    "_type": "block",
+    "_key": "impressum-2b0",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "impressum-2l0",
+      "href": "https://www.thepeaklab.com/de",
+      "blank": true
+     },
+     {
+      "_type": "link",
+      "_key": "impressum-2l1",
+      "href": "tel:+4944168309138‍"
+     },
+     {
+      "_type": "link",
+      "_key": "impressum-2l2",
+      "href": "mailto:hello@thepeaklab.com"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "impressum-2s0",
+      "text": "the peak lab. GmbH & Co. KG\nHeiligengeiststraße 6-8\n26121 Oldenburg\nDeutschland\n‍\n ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "impressum-2s11",
+      "text": "www.thepeaklab.com",
+      "marks": [
+       "impressum-2l0"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "impressum-2s12",
+      "text": "\n‍\nTel.: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "impressum-2s16",
+      "text": "+49 441 68 30 91 38‍",
+      "marks": [
+       "impressum-2l1"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "impressum-2s17",
+      "text": "\nE-Mail: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "impressum-2s19",
+      "text": "hello@thepeaklab.com",
+      "marks": [
+       "impressum-2l2"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "impressum-2s20",
+      "text": "\n‍\nHandelsregister: Amtsgericht Oldenburg HRA 201424\nSitz: Oldenburg\n‍\nPersönlich haftende Gesellschafterin:\nthe peak lab. hub GmbH\nSitz: Oldenburg\n‍\nHandelsregister: Amtsgericht Oldenburg HRB 202451\nGeschäftsführer: Sascha Derschewsky, Jens Läkamp\nUSt-ID. DE260645702",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -61,8 +61,10 @@ const cms = [
     "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
   }
 ];
+import { pageTexts } from "../lib/page-texts";
+const t = await pageTexts(Astro, "team", seo);
 ---
-<WebflowLayout seo={seo} wfPage="64b6f43b7d860df2917ff7d5">
+<WebflowLayout seo={t.seo} wfPage="64b6f43b7d860df2917ff7d5">
 <Fragment slot="head">
 <script async="" is:inline src="https://cdn.jsdelivr.net/npm/@finsweet/attributes-cmsslider@1/cmsslider.js"></script><style is:inline>
 .w-slider-dot {
@@ -266,7 +268,7 @@ const cms = [
 </div>
 <div class="team-stage-flex">
 <div class="stage-head-wrapper">
-<h1 class="heading-h1 white">Weitsicht vom Peak.<br/>Fortschritt aus dem Lab.</h1>
+<h1 class="heading-h1 white" set:html={t.h("team-1")}></h1>
 </div>
 </div>
 </div>
@@ -280,12 +282,12 @@ const cms = [
 <div class="padding-top-bottom _15rem">
 <div class="content-wrapper">
 <div class="content-margin-btm _7-5rem">
-<p class="p3-large-light padding-r1rem">Wir sind the peak lab. Im <a href="https://www.core-oldenburg.de">CORE</a> in Oldenburg verbinden wir strategische Weitsicht mit echter Umsetzungsstärke und Experimentierfreude. Als Team sind wir groß genug für umfassende Infrastrukturen und beweglich genug, um Innovationen ohne Umwege auf die Straße zu bringen. Mit unserer Erfahrung, unserem Wissen und unserer Neugier geben wir Technologien die Richtung, die euch nach vorne bringt.<br/></p>
+<p class="p3-large-light padding-r1rem" set:html={t.h("team-2")}></p>
 </div>
 <a class="btn-medium w-inline-block" data-w-id="ead82154-14d5-e122-0f83-176b6224c5f4" href="/karriere">
 <div class="btn-wrapper-main">
 <div class="btn-content-wrapper">
-<div class="btn-medium-text">Offene Stellen</div>
+<div class="btn-medium-text" set:html={t.h("team-3")}></div>
 <div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </div>
 <div class="btn-line-green"></div>
@@ -303,8 +305,8 @@ const cms = [
 <div class="content-wrapper">
 <div class="content-margin-btm _3-5rem">
 <div class="wrapper _50">
-<h4 class="p2-base-light coral">Über uns</h4>
-<h2 class="heading-h2">Wir wollen Menschen digital begeistern. <br/>Seit 2012.</h2>
+<h4 class="p2-base-light coral" set:html={t.h("team-4")}></h4>
+<h2 class="heading-h2" set:html={t.h("team-5")}></h2>
 </div>
 </div>
 <div class="content-margin-btm">
@@ -312,38 +314,38 @@ const cms = [
 <div class="column-one width-50">
 <div class="div-block-9">
 <div class="wrapper margin-btm-9">
-<p class="p2-base-light">Sowas geht nur mit Substanz: mit nachhaltigen Strategien, starken Ideen und technologischem Fundament. Unser Team baut daraus intuitive UX-Strategien und skalierbare Software. Dabei ist unsere Expertise für künstliche Intelligenz längst zum integralen Bestandteil unserer DNA geworden.</p>
+<p class="p2-base-light" set:html={t.h("team-6")}></p>
 </div>
 <div class="flex padding-left-6rem">
 <div class="number-block">
 <div class="numbers-wrapper">
-<div class="numbers">2012</div>
+<div class="numbers" set:html={t.h("team-7")}></div>
 </div>
 <div class="div-block-10"></div>
-<div class="text-block-2">Gegründet</div>
+<div class="text-block-2" set:html={t.h("team-8")}></div>
 </div>
 <div class="number-block">
 <div class="numbers-wrapper">
-<div class="numbers">45</div>
-<div class="numbers-light">+</div>
+<div class="numbers" set:html={t.h("team-9")}></div>
+<div class="numbers-light" set:html={t.h("team-10")}></div>
 </div>
 <div class="div-block-10"></div>
-<div class="text-block-2">Mitarbeitende</div>
+<div class="text-block-2" set:html={t.h("team-11")}></div>
 </div>
 <div class="number-block">
 <div class="numbers-wrapper">
-<div class="numbers">200</div>
-<div class="numbers-light">+</div>
+<div class="numbers" set:html={t.h("team-12")}></div>
+<div class="numbers-light" set:html={t.h("team-13")}></div>
 </div>
 <div class="div-block-10"></div>
-<div class="text-block-2">Projekte</div>
+<div class="text-block-2" set:html={t.h("team-14")}></div>
 </div>
 </div>
 </div>
 </div>
 <div class="column-two width-50">
 <div class="flex end">
-<div class="image-wrapper who01"><img alt="Ein Mann sitzt auf einem Schreibtischstuhl und redet mit einem anderen Mann der vor ihm steht" class="full-image" loading="lazy" sizes="(max-width: 767px) 100vw, 550px" src="/images/team-01.jpg" srcset="/images/team-01-p-500.jpg 500w, /images/team-01-p-800.jpg 800w, /images/team-01.jpg 1120w" width="550"/></div>
+<div class="image-wrapper who01"><img class="full-image" loading="lazy" sizes="(max-width: 767px) 100vw, 550px" width="550" {...t.img("team-15")}/></div>
 </div>
 </div>
 </div>
@@ -358,13 +360,13 @@ const cms = [
 <div class="flex-horizontal gap-7rem">
 <div class="column-one width-50">
 <div class="flex v-end-start">
-<div class="image-wrapper who02"><img alt="Eine Frau sitzt lachend an ihrem Arbeitsplatz. Zwei Männer besprechen etwas an einem Monitor." class="full-image who02" loading="lazy" sizes="(max-width: 479px) 100vw, 423px" src="/images/team-02.jpg" srcset="/images/team-02-p-500.jpg 500w, /images/team-02-p-800.jpg 800w, /images/team-02-p-1080.jpg 1080w, /images/team-02.jpg 1690w" width="422.5"/></div>
+<div class="image-wrapper who02"><img class="full-image who02" loading="lazy" sizes="(max-width: 479px) 100vw, 423px" width="422.5" {...t.img("team-16")}/></div>
 </div>
 </div>
 <div class="column-one width-50">
 <div class="flex end">
 <div class="wrapper padding-top-9-5">
-<div class="image-wrapper who03"><img alt="Ein Mann sitzt alleine in einem Büro und ist in einem Video-Meeting" class="full-image who03" loading="lazy" sizes="100vw" src="/images/team-03.jpg" srcset="/images/team-03-p-500.jpg 500w, /images/team-03-p-800.jpg 800w, /images/team-03-p-1080.jpg 1080w, /images/team-03.jpg 1690w"/></div>
+<div class="image-wrapper who03"><img class="full-image who03" loading="lazy" sizes="100vw" {...t.img("team-17")}/></div>
 </div>
 </div>
 </div>
@@ -377,15 +379,13 @@ const cms = [
 <div class="main-container">
 <div class="flex space-between _7rem-gap">
 <div class="column-50flex">
-<div class="image-wrapper who01"><img alt="Zwei Männer sitzen gut gelaunt auf Holzwürfeln" class="full-image" loading="lazy" sizes="(max-width: 767px) 100vw, 550px" src="/images/team-04.jpg" srcset="/images/team-04-p-500.jpg 500w, /images/team-04-p-800.jpg 800w, /images/team-04.jpg 1120w" width="550"/></div>
+<div class="image-wrapper who01"><img class="full-image" loading="lazy" sizes="(max-width: 767px) 100vw, 550px" width="550" {...t.img("team-18")}/></div>
 </div>
 <div class="column-50flex">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3">Unsere Wurzeln</h3>
+<h3 class="heading-h3" set:html={t.h("team-19")}></h3>
 </div>
-<p class="p1-small-light">
-<a href="https://www.jenslaekamp.de/" target="_blank">Jens Läkamp</a> und <a href="https://www.linkedin.com/in/sderschewsky/" target="_blank">Sascha Derschewsky</a> haben the peak lab. 2012 in Oldenburg mit einem klaren Ziel gegründet: Herausragende Software zu entwickeln. Und das ganzheitlich – von der ersten strategischen Analyse über präzises Engineering bis hin zum langfristigen Betrieb der Systeme.
-                </p>
+<p class="p1-small-light" set:html={t.h("team-20")}></p>
 </div>
 </div>
 </div>
@@ -397,7 +397,7 @@ const cms = [
 <div class="padding-top-bottom _7rem-15rem">
 <div class="content-wrapper">
 <div class="wrapper">
-<div><img alt="Mehrere Personen sitzen an einer Schreibtischgruppe in einem Co-Working-Space" class="full-image" loading="lazy" sizes="100vw" src="/images/team-05.jpg" srcset="/images/team-05-p-500.jpg 500w, /images/team-05-p-800.jpg 800w, /images/team-05-p-1080.jpg 1080w, /images/team-05.jpg 1920w"/></div>
+<div><img class="full-image" loading="lazy" sizes="100vw" {...t.img("team-21")}/></div>
 </div>
 </div>
 </div>
@@ -411,12 +411,12 @@ const cms = [
 <div class="content-wrapper">
 <div class="content-margin-btm _3-5rem">
 <div class="wrapper _50 _3rem-btm">
-<h4 class="p2-base-light coral">Warum wir?</h4>
-<h2 class="heading-h2">Wir geben Technologie eine Richtung: <br/>nach vorne.</h2>
+<h4 class="p2-base-light coral" set:html={t.h("team-22")}></h4>
+<h2 class="heading-h2" set:html={t.h("team-23")}></h2>
 </div>
 <div class="flex end">
 <div class="wrapper _60">
-<p class="p2-base-light">Egal ob Start-up, Mittelstand oder Konzern: Mit uns wird aus eurer Idee ein digitales Produkt, das als echtes Geschäftsmodell funktioniert. Wie wir das schaffen? Mit dem intelligenten Zusammenspiel aus Strategie, UX-Design und Softwareentwicklung. Wir bauen keine Luftschlösser, sondern Software mit Substanz und KI auf Enterprise-Niveau.</p>
+<p class="p2-base-light" set:html={t.h("team-24")}></p>
 </div>
 </div>
 </div>
@@ -430,16 +430,16 @@ const cms = [
 <div class="flex-horizontal gap-7rem">
 <div class="column-one width-50">
 <div class="flex v-end-start">
-<div class="image-wrapper who06"><img alt="Vier Männer sitzen an einer Schreibtischgruppe. Eine Frau läuft an ihnen vorbei." class="full-image who06" loading="lazy" sizes="(max-width: 479px) 100vw, 423px" src="/images/team-06.jpg" srcset="/images/team-06-p-500.jpg 500w, /images/team-06-p-800.jpg 800w, /images/team-06-p-1080.jpg 1080w, /images/team-06.jpg 1690w" width="422.5"/></div>
+<div class="image-wrapper who06"><img class="full-image who06" loading="lazy" sizes="(max-width: 479px) 100vw, 423px" width="422.5" {...t.img("team-25")}/></div>
 </div>
 </div>
 <div class="column-two width-50 margin-right-7-5rem">
 <div class="flex vertical-center">
 <div class="wrapper padding-side3rem">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3">Partnerschaftlich</h3>
+<h3 class="heading-h3" set:html={t.h("team-26")}></h3>
 </div>
-<p class="p1-small-light">Wir beraten euch von Anfang an. Kompetenz, Erfahrung und ein direkter Austausch auf Augenhöhe sind unsere Schlüssel für höchste Qualität. Als eure Sparringspartner verwandeln wir vage Ideen in Konzepte mit klarer Kante und schaffen Lösungen, die technologisch wie wirtschaftlich überzeugen.</p>
+<p class="p1-small-light" set:html={t.h("team-27")}></p>
 </div>
 </div>
 </div>
@@ -455,12 +455,12 @@ const cms = [
 <div class="flex space-between _7rem-gap">
 <div class="column-50flex padding-side2rem">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3">Vielseitig</h3>
+<h3 class="heading-h3" set:html={t.h("team-28")}></h3>
 </div>
-<p class="p1-small-light">Wir sind Strategen, Designer und Engineers, die Ideen nicht nur verstehen, sondern durchdringen. Wir begleiten euch von der ersten Analyse über präzises Engineering bis zur Integration von KI. Dabei denken wir immer den entscheidenden Schritt weiter, damit eure Software auch morgen noch sicher skaliert.</p>
+<p class="p1-small-light" set:html={t.h("team-29")}></p>
 </div>
 <div class="column-50flex padding-top-2rem">
-<div class="image-wrapper who01"><img alt="Ein Mann mit verschränkten Armen steht an einem Arbeitsplatz und beobachtet einen Monitor" class="full-image" loading="lazy" sizes="(max-width: 767px) 100vw, 550px" src="/images/team-07.jpg" srcset="/images/team-07-p-500.jpg 500w, /images/team-07-p-800.jpg 800w, /images/team-07.jpg 1120w" width="550"/></div>
+<div class="image-wrapper who01"><img class="full-image" loading="lazy" sizes="(max-width: 767px) 100vw, 550px" width="550" {...t.img("team-30")}/></div>
 </div>
 </div>
 </div>
@@ -475,16 +475,16 @@ const cms = [
 <div class="flex-horizontal gap-7rem">
 <div class="column-one width-50">
 <div class="flex v-end-start">
-<div class="image-wrapper who06"><img alt="Frau sitzt im Büro am Computer und lacht." class="full-image who06" loading="lazy" sizes="(max-width: 479px) 100vw, 423px" src="/images/team-08.jpg" srcset="/images/team-08-p-500.jpg 500w, /images/team-08-p-800.jpg 800w, /images/team-08-p-1080.jpg 1080w, /images/team-08.jpg 1690w" width="422.5"/></div>
+<div class="image-wrapper who06"><img class="full-image who06" loading="lazy" sizes="(max-width: 479px) 100vw, 423px" width="422.5" {...t.img("team-31")}/></div>
 </div>
 </div>
 <div class="column-two width-50 margin-right-7-5rem">
 <div class="flex vertical-center">
 <div class="wrapper padding-side3rem">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3">Menschlich</h3>
+<h3 class="heading-h3" set:html={t.h("team-32")}></h3>
 </div>
-<p class="p1-small-light padding-right-1rem">Technologie wird von Menschen für Menschen gemacht. Wir pflegen einen ehrlichen Dialog und begegnen euch mit echter Wertschätzung. Unsere Neugier treibt uns an, ständig zu lernen und dieses Wissen direkt mit euch zu teilen. So entsteht Vertrauen, das die Basis für echte Innovation ist.</p>
+<p class="p1-small-light padding-right-1rem" set:html={t.h("team-33")}></p>
 </div>
 </div>
 </div>
@@ -500,12 +500,12 @@ const cms = [
 <div class="flex space-between _7rem-gap">
 <div class="column-50flex padding-side2rem">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3">Klar</h3>
+<h3 class="heading-h3" set:html={t.h("team-34")}></h3>
 </div>
-<p class="p1-small-light">Wachstum braucht Orientierung. Wir setzen auf agile, strukturierte Prozesse und höchste Qualitätsstandards, damit ihr euch blind auf euren Code verlassen könnt. Das gibt euch die Sicherheit, mit Profis zu arbeiten, die genau wissen, was sie tun und eure Vision ohne Umwege auf die Straße bringen.<br/></p>
+<p class="p1-small-light" set:html={t.h("team-35")}></p>
 </div>
 <div class="column-50flex">
-<div class="image-wrapper who09"><img alt="Ein Mann sitzt an einem Computer und programmiert etwas" class="full-image" loading="lazy" sizes="(max-width: 767px) 100vw, 550px" src="/images/leistung-entwicklung.jpg" srcset="/images/leistung-entwicklung-p-500.jpg 500w, /images/leistung-entwicklung.jpg 560w" width="550"/></div>
+<div class="image-wrapper who09"><img class="full-image" loading="lazy" sizes="(max-width: 767px) 100vw, 550px" width="550" {...t.img("team-36")}/></div>
 </div>
 </div>
 </div>
@@ -519,16 +519,16 @@ const cms = [
 <div class="flex-horizontal gap-7rem">
 <div class="column-one width-50">
 <div class="flex v-end-start">
-<div class="image-wrapper who06"><img alt="Eine Frau sitzt in der CORE-Sofaecke, im Hintergrund stehen Personen in der Küche" class="full-image who06" loading="lazy" sizes="(max-width: 479px) 100vw, 423px" src="/images/core-atmos_1.avif" srcset="/images/core-atmos_1core-atmos.avif 500w, /images/core-atmos_1core-atmos.avif 800w, /images/core-atmos_1.avif 1560w" width="422.5"/></div>
+<div class="image-wrapper who06"><img class="full-image who06" loading="lazy" sizes="(max-width: 479px) 100vw, 423px" width="422.5" {...t.img("team-37")}/></div>
 </div>
 </div>
 <div class="column-two width-50 margin-right-7-5rem">
 <div class="flex vertical-center">
 <div class="wrapper padding-side3rem">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3">Nachhaltig</h3>
+<h3 class="heading-h3" set:html={t.h("team-38")}></h3>
 </div>
-<p class="p1-small-light padding-right-1rem">Seit 2020 teilen wir uns Raum und Ressourcen im <a href="https://www.core-oldenburg.de">CORE</a> in Oldenburg. In diesem modernen Coworking Space finden wir die Dynamik und die Infrastruktur, die zu unserer agilen Arbeitsweise passt. Hier verbinden wir strategische Weitsicht mit echter Umsetzungsstärke und Experimentierfreude.</p>
+<p class="p1-small-light padding-right-1rem" set:html={t.h("team-39")}></p>
 </div>
 </div>
 </div>

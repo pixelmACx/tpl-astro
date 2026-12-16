@@ -64,8 +64,10 @@ const cms = [
     "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
   }
 ];
+import { pageTexts } from "../../lib/page-texts";
+const t = await pageTexts(Astro, "leistungen-ux-engineering", seo);
 ---
-<WebflowLayout seo={seo} wfPage="650d79c7a99cf98717846bf1">
+<WebflowLayout seo={t.seo} wfPage="650d79c7a99cf98717846bf1">
 <div class="page-wrapper">
 <Nav />
 <div class="main-wrapper">
@@ -77,15 +79,15 @@ const cms = [
 <div class="content-margin-btm _6rem">
 <div class="flex">
 <div class="wrapper maxw80">
-<h4 class="p2-base-light coral">UX Engineering</h4>
-<h1 class="heading-h1">Wir machen Datenströme für Menschen nutzbar.</h1>
+<h4 class="p2-base-light coral" set:html={t.h("leistungen-ux-engineering-1")}></h4>
+<h1 class="heading-h1" set:html={t.h("leistungen-ux-engineering-2")}></h1>
 </div>
 </div>
 </div>
 <div class="flex karriere">
 <div class="div-block-32">
 <div class="wrapper maxw80">
-<p class="p3-large-light">Ob Mobile App, Business-Anwendung oder KI-Interface – unsere wichtigsten Begleiter sind die User. Mit einer ganzheitlichen UX-Strategie schaffen wir für euch klare Strukturen und intuitive Wege, die Komplexität radikal zu reduzieren. Für Software, die gerne genutzt wird.</p>
+<p class="p3-large-light" set:html={t.h("leistungen-ux-engineering-3")}></p>
 </div>
 </div>
 </div>
@@ -100,7 +102,7 @@ const cms = [
 <div class="padding-top-bottom">
 <div class="content-wrapper">
 <div class="wrapper">
-<div class="img-wrapper-ref"><img alt="Draufsicht: Hände skizzieren ein App-Wireframe auf einem iPad neben einem Laptop mit geöffnetem Design-Tool" class="full-image" loading="lazy" sizes="100vw" src="/images/konzept-header.webp" srcset="/images/konzept-header-p-500.webp 500w, /images/konzept-header-p-800.webp 800w, /images/konzept-header-p-1080.webp 1080w, /images/konzept-header-p-1600.webp 1600w, /images/konzept-header.webp 1920w"/></div>
+<div class="img-wrapper-ref"><img class="full-image" loading="lazy" sizes="100vw" {...t.img("leistungen-ux-engineering-4")}/></div>
 </div>
 </div>
 </div>
@@ -114,13 +116,13 @@ const cms = [
 <div class="content-wrapper">
 <div class="content-margin-btm _6rem">
 <div class="wrapper _80">
-<h4 class="p2-base-light coral">Konzept &amp; Design</h4>
-<h2 class="heading-h2">UX- und UI-Design gehören für uns untrennbar zusammen.</h2>
+<h4 class="p2-base-light coral" set:html={t.h("leistungen-ux-engineering-5")}></h4>
+<h2 class="heading-h2" set:html={t.h("leistungen-ux-engineering-6")}></h2>
 </div>
 </div>
 <div class="content-margin-btm _10rem">
 <div class="wrapper _80">
-<p class="p2-base-light">Für ein nahtloses Zusammenspiel beider Aspekte arbeiten auch in unseren Teams Designer und Engineers eng zusammen und bringen Form und Funktion in ein userfreundliches Gleichgewicht.</p>
+<p class="p2-base-light" set:html={t.h("leistungen-ux-engineering-7")}></p>
 </div>
 </div>
 <div class="content-margin-btm padding-side _6-5rem">
@@ -129,42 +131,42 @@ const cms = [
 <div class="ux-gfx-wrapper" id="w-node-_62a1112b-b0c7-c30c-de52-6e74b3edfb7a-17846bf1">
 <div class="middle-text-wrapper">
 <div class="grx-middle-text">
-<div class="text-block-35">Produkt</div>
+<div class="text-block-35" set:html={t.h("leistungen-ux-engineering-8")}></div>
 </div>
 </div>
 <div class="gfx-ring">
 <div class="gfx-text-wrapper">
-<div class="hfx-head">UX</div>
-<div class="text-block-33">Strategische Plannung</div>
+<div class="hfx-head" set:html={t.h("leistungen-ux-engineering-9")}></div>
+<div class="text-block-33" set:html={t.h("leistungen-ux-engineering-10")}></div>
 </div>
 </div>
 <div class="gfx-ring blue">
 <div class="gfx-text-wrapper">
-<div class="hfx-head">UI</div>
-<div class="text-block-33">Visuelle Gestaltung</div>
+<div class="hfx-head" set:html={t.h("leistungen-ux-engineering-11")}></div>
+<div class="text-block-33" set:html={t.h("leistungen-ux-engineering-12")}></div>
 </div>
 </div>
 </div>
 <div id="w-node-_55b7d0ab-6811-da63-850b-916e2cec7904-17846bf1">
-<h4 class="p2-base-bold black">User Experience Design:</h4>
+<h4 class="p2-base-bold black" set:html={t.h("leistungen-ux-engineering-13")}></h4>
 <ul class="w-list-unstyled" role="list">
-<li class="ux-list">Zielgruppenanalysen</li>
-<li class="ux-list">Nutzungskontext &amp; -szenarien</li>
-<li class="ux-list">Informationsarchitektur</li>
-<li class="ux-list">Wireframing &amp; Prototyping</li>
-<li class="ux-list">Interaktionsdesign</li>
-<li class="ux-list">UX Consulting</li>
+<li class="ux-list" set:html={t.h("leistungen-ux-engineering-14")}></li>
+<li class="ux-list" set:html={t.h("leistungen-ux-engineering-15")}></li>
+<li class="ux-list" set:html={t.h("leistungen-ux-engineering-16")}></li>
+<li class="ux-list" set:html={t.h("leistungen-ux-engineering-17")}></li>
+<li class="ux-list" set:html={t.h("leistungen-ux-engineering-18")}></li>
+<li class="ux-list" set:html={t.h("leistungen-ux-engineering-19")}></li>
 </ul>
 </div>
 <div id="w-node-fafd98f8-2034-51cf-d7bf-ddbf323ad41e-17846bf1">
-<h4 class="p2-base-bold black">User Interface Design:</h4>
+<h4 class="p2-base-bold black" set:html={t.h("leistungen-ux-engineering-20")}></h4>
 <ul class="w-list-unstyled" role="list">
-<li class="ux-list blue">Farben, Formen &amp; Typografie</li>
-<li class="ux-list blue">Grafiken &amp; Bildsprache</li>
-<li class="ux-list blue">Designsysteme</li>
-<li class="ux-list blue">Motion Design</li>
-<li class="ux-list blue">UI Consulting</li>
-<li class="ux-list blue">Barrierefreiheit</li>
+<li class="ux-list blue" set:html={t.h("leistungen-ux-engineering-21")}></li>
+<li class="ux-list blue" set:html={t.h("leistungen-ux-engineering-22")}></li>
+<li class="ux-list blue" set:html={t.h("leistungen-ux-engineering-23")}></li>
+<li class="ux-list blue" set:html={t.h("leistungen-ux-engineering-24")}></li>
+<li class="ux-list blue" set:html={t.h("leistungen-ux-engineering-25")}></li>
+<li class="ux-list blue" set:html={t.h("leistungen-ux-engineering-26")}></li>
 </ul>
 </div>
 </div>
@@ -185,17 +187,17 @@ const cms = [
 <div class="padding-side _6-5rem-konzept">
 <div class="flex vertical">
 <div class="flex-leistung">
-<div class="image-wrapper-design-konzept"><img alt="Zwei Mitarbeiter im Gespräch im Büro von the peak lab" class="image-31" loading="lazy" sizes="100vw" src="/images/mittelpunkt.webp" srcset="/images/mittelpunkt-p-500.webp 500w, /images/mittelpunkt.webp 535w"/></div>
+<div class="image-wrapper-design-konzept"><img class="image-31" loading="lazy" sizes="100vw" {...t.img("leistungen-ux-engineering-27")}/></div>
 <div class="content-margin-btm">
-<h3 class="p2-base-light coral">Wie wir arbeiten</h3>
-<h2 class="heading-h2">Methoden für Menschen.</h2>
+<h3 class="p2-base-light coral" set:html={t.h("leistungen-ux-engineering-28")}></h3>
+<h2 class="heading-h2" set:html={t.h("leistungen-ux-engineering-29")}></h2>
 </div>
 </div>
 </div>
 </div>
 <div class="wrapper-text">
 <div class="wrapper _85">
-<p class="p2-base-light">Eine nutzerzentrierte Lösung ist für uns ein digitales Produkt, das nicht nur gut aussieht, sondern sich auch gut anfühlt. Basis dafür sind immer eure strategischen Ziele – und eure Daten und Informationen. Sie verwandeln wir in eine ganzheitliche User-Experience, die euer Business einzigartig macht.</p>
+<p class="p2-base-light" set:html={t.h("leistungen-ux-engineering-30")}></p>
 </div>
 </div>
 </div>
@@ -210,7 +212,7 @@ const cms = [
 <div class="wrapper _80 flex-horizontal">
 <div class="number">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">01</div>
+<div class="heading-h3 medium" set:html={t.h("leistungen-ux-engineering-31")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
@@ -218,9 +220,9 @@ const cms = [
 </div>
 <div class="text-wrapper _4rem-right">
 <div class="wrapper _2-5rem">
-<h3 class="heading-h3">Analyse &amp; Planung</h3>
+<h3 class="heading-h3" set:html={t.h("leistungen-ux-engineering-32")}></h3>
 </div>
-<p class="p1-small-light">Wir wollen eure Ziele und Zielgruppen genau verstehen. Erst dann können wir ein funktionierendes UX- &amp; UI-Design schaffen. Deshalb planen wir gewissenhaft, definieren gemeinsam die Vision eurer Anwendung und erarbeiten die UX-Strategie für den gesamten Gestaltungsprozess.</p>
+<p class="p1-small-light" set:html={t.h("leistungen-ux-engineering-33")}></p>
 </div>
 </div>
 </div>
@@ -230,7 +232,7 @@ const cms = [
 <div class="wrapper _80 flex-horizontal">
 <div class="number">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">02</div>
+<div class="heading-h3 medium" set:html={t.h("leistungen-ux-engineering-34")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
@@ -238,9 +240,9 @@ const cms = [
 </div>
 <div class="text-wrapper _4rem-right">
 <div class="wrapper _2-5rem">
-<h3 class="heading-h3">Digital Branding</h3>
+<h3 class="heading-h3" set:html={t.h("leistungen-ux-engineering-35")}></h3>
 </div>
-<p class="p1-small-light">Ganz gleich, ob eure Marke schon lange besteht oder gerade entsteht, wir transportieren sie erfolgreich in die digitale Welt. Dafür verwandeln wir eure Werte und Botschaften in visuelle Komponenten. Das Ergebnis ist ein umfassendes Digital Branding, das die Identität eures Unternehmens perfekt widerspiegelt.</p>
+<p class="p1-small-light" set:html={t.h("leistungen-ux-engineering-36")}></p>
 </div>
 </div>
 </div>
@@ -250,7 +252,7 @@ const cms = [
 <div class="wrapper _80 flex-horizontal">
 <div class="number">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">03</div>
+<div class="heading-h3 medium" set:html={t.h("leistungen-ux-engineering-37")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
@@ -258,9 +260,9 @@ const cms = [
 </div>
 <div class="text-wrapper _4rem-right">
 <div class="wrapper _2-5rem">
-<h3 class="heading-h3">User Experience Design</h3>
+<h3 class="heading-h3" set:html={t.h("leistungen-ux-engineering-38")}></h3>
 </div>
-<p class="p1-small-light">UX-Design hat die Kraft, eure Kunden langfristig zu binden. Dafür braucht es nahtlose Erlebnisse, die Komplexität in einfache Funktionen übersetzen. Um eure User und ihre Bedürfnisse genau kennenzulernen, kreieren wir Userflows und Prototypen. So gewinnen wir wertvolle Erkenntnisse, die direkt in das digitale Produkt einfließen.</p>
+<p class="p1-small-light" set:html={t.h("leistungen-ux-engineering-39")}></p>
 </div>
 </div>
 </div>
@@ -270,7 +272,7 @@ const cms = [
 <div class="wrapper _80 flex-horizontal">
 <div class="number">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">04</div>
+<div class="heading-h3 medium" set:html={t.h("leistungen-ux-engineering-40")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
@@ -278,9 +280,9 @@ const cms = [
 </div>
 <div class="text-wrapper _4rem-right">
 <div class="wrapper _2-5rem">
-<h3 class="heading-h3">User Interface Design</h3>
+<h3 class="heading-h3" set:html={t.h("leistungen-ux-engineering-41")}></h3>
 </div>
-<p class="p1-small-light">Mit der UX überzeugen wir inhaltlich, doch mit dem User Interface (UI) gewinnen wir das Herz. Dabei achten wir nicht nur auf Ästhetik, sondern auch auf eine einfache Weiterentwicklung der Anwendung. Wir optimieren die Interaktion, indem wir Blicke lenken, klare Botschaften senden und uns auf das Wesentliche konzentrieren – damit sich gute Software nicht nach Arbeit anfühlt.</p>
+<p class="p1-small-light" set:html={t.h("leistungen-ux-engineering-42")}></p>
 </div>
 </div>
 </div>
@@ -294,7 +296,7 @@ const cms = [
 <div class="padding-top-bottom">
 <div class="content-wrapper">
 <div class="wrapper">
-<div class="center-image"><img alt="Mitarbeiter mit Kopfhörer arbeitet konzentriert an zwei Bildschirmen im Büro" class="_74rem-image" loading="lazy" sizes="(max-width: 991px) 100vw, 792px" src="/images/max-design.webp" srcset="/images/max-design-p-500.webp 500w, /images/max-design-p-800.webp 800w, /images/max-design-p-1080.webp 1080w, /images/max-design.webp 1650w"/></div>
+<div class="center-image"><img class="_74rem-image" loading="lazy" sizes="(max-width: 991px) 100vw, 792px" {...t.img("leistungen-ux-engineering-43")}/></div>
 </div>
 </div>
 </div>
@@ -309,8 +311,8 @@ const cms = [
 <div class="content-margin-btm">
 <div class="wrapper">
 <div class="content-margin-btm _6rem side">
-<h4 class="p2-base-light coral">Referenzen</h4>
-<h2 class="heading-h2">Projekte, auf die <br/>wir stolz sind.</h2>
+<h4 class="p2-base-light coral" set:html={t.h("leistungen-ux-engineering-44")}></h4>
+<h2 class="heading-h2" set:html={t.h("leistungen-ux-engineering-45")}></h2>
 </div>
 </div>
 </div>
@@ -323,7 +325,7 @@ const cms = [
 <a class="btn-medium w-inline-block" data-w-id="ead82154-14d5-e122-0f83-176b6224c5f4" href="/projekte">
 <div class="btn-wrapper-main">
 <div class="btn-content-wrapper">
-<div class="btn-medium-text">Weitere Projekte</div>
+<div class="btn-medium-text" set:html={t.h("leistungen-ux-engineering-46")}></div>
 <div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </div>
 <div class="btn-line-green"></div>
@@ -341,17 +343,17 @@ const cms = [
 <div class="padding-top-bottom _3rem-btm">
 <div class="content-wrapper">
 <div class="wrapper">
-<div class="job-stage-img"><img alt="Mitarbeiterin blickt nachdenklich auf ihren Laptop-Bildschirm im Büro" class="full-image" loading="lazy" sizes="(max-width: 991px) 100vw, 922px" src="/images/laura-design.webp" srcset="/images/laura-design-p-500.webp 500w, /images/laura-design-p-800.webp 800w, /images/laura-design-p-1080.webp 1080w, /images/laura-design-p-1600.webp 1600w, /images/laura-design.webp 1920w"/>
+<div class="job-stage-img"><img class="full-image" loading="lazy" sizes="(max-width: 991px) 100vw, 922px" {...t.img("leistungen-ux-engineering-47")}/>
 <div class="idea-wrapper">
 <a class="idee-kontakt w-inline-block" data-w-id="23a99943-0a5f-3fd0-1e14-2133e6896a32" href="/kontakt">
 <div>
-<h2 class="heading-h3-pangea white">Ihr habt eine Projektidee? Dann meldet euch bei uns!</h2>
+<h2 class="heading-h3-pangea white" set:html={t.h("leistungen-ux-engineering-48")}></h2>
 </div>
 <div class="btn-flex">
 <div class="btn-wrapper-main">
 <div class="medium">
 <div class="btn-content-wrapper-white">
-<div class="job-btn-medium-text white">Schreibt uns</div>
+<div class="job-btn-medium-text white" set:html={t.h("leistungen-ux-engineering-49")}></div>
 <div class="btn-arrow white"><img alt="" class="pfeil-svg" loading="lazy" src="/images/btn-arrow_white.svg"/></div>
 </div>
 <div class="btn-line-color white"></div>

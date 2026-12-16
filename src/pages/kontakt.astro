@@ -33,8 +33,10 @@ const cms = [
     "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
   }
 ];
+import { pageTexts } from "../lib/page-texts";
+const t = await pageTexts(Astro, "kontakt", seo);
 ---
-<WebflowLayout seo={seo} wfPage="64b6f43b7d860df2917ff7d1">
+<WebflowLayout seo={t.seo} wfPage="64b6f43b7d860df2917ff7d1">
 <div class="page-wrapper">
 <Nav />
 <main class="main-wrapper">
@@ -46,15 +48,15 @@ const cms = [
 <div class="content-margin-btm _6rem">
 <div class="flex">
 <div class="wrapper maxw80">
-<h2 class="p2-base-light coral">Kontakt</h2>
-<h1 class="heading-h1">Bereit für den Aufstieg?</h1>
+<h2 class="p2-base-light coral" set:html={t.h("kontakt-1")}></h2>
+<h1 class="heading-h1" set:html={t.h("kontakt-2")}></h1>
 </div>
 </div>
 </div>
 <div class="flex karriere">
 <div class="div-block-32">
 <div class="wrapper maxw80">
-<p class="p3-large-light">Ob komplexe Cloud-Infrastruktur oder die erste KI-Strategie: Wir begleiten euch mit Weitsicht und Fortschritt. Lasst uns gemeinsam besprechen, wie wir euer Vorhaben auf den Peak bringen.</p>
+<p class="p3-large-light" set:html={t.h("kontakt-3")}></p>
 </div>
 </div>
 </div>
@@ -73,14 +75,11 @@ const cms = [
 <div class="wrapper">
 <div class="content-margin-btm _4rem">
 <div class="max-widht _40rem">
-<p class="p2-base-light">Eure Daten brauchen Relevanz? Dann erzählt uns von eurem Vorhaben. Gemeinsam realisieren wir eure Vision.<br/><br/>Schreibt uns oder ruft direkt an.<br/>Wir sind nur einen Klick oder einen Anruf entfernt.<br/></p>
+<p class="p2-base-light" set:html={t.h("kontakt-4")}></p>
 </div>
 </div>
 <div>
-<h3 class="heading-h3-bold">
-<a class="kontakt-link" href="mailto:hello@thepeaklab.com">hello@thepeaklab.com</a><br/>
-<a class="kontakt-link" href="tel:+4944168309138">+49 441 68 30 91 38</a>
-</h3>
+<h3 class="heading-h3-bold" set:html={t.h("kontakt-5")}></h3>
 </div>
 </div>
 <div class="div-block-45" id="w-node-_85a71586-f51c-87cc-a162-8d99fe12bbde-917ff7d1">
@@ -99,11 +98,11 @@ const cms = [
 <a class="card-xxlarge rose w-inline-block" href="https://www.core-oldenburg.de">
 <div class="wrapper">
 <div class="content-margin-btm _1-8-rem">
-<div class="heading-h3">Oder schaut bei <br/>uns im CORE <br/>vorbei!</div>
+<div class="heading-h3" set:html={t.h("kontakt-6")}></div>
 </div>
 </div>
 <div class="kontakt-card-wrapper">
-<p class="p1-small-light">CORE Oldenburg<br/>Heiligengeiststraße 6-8<br/>26121 Oldenburg</p>
+<p class="p1-small-light" set:html={t.h("kontakt-7")}></p>
 </div>
 </a>
 </div>
@@ -116,7 +115,7 @@ const cms = [
 <div class="main-container">
 <div class="padding-top-bottom _7rem">
 <div class="content-wrapper">
-<div class="wrapper"><img alt="Mehrere Personen sitzen an einer Schreibtischgruppe in einem Co-Working-Space" class="image-5" loading="lazy" sizes="(max-width: 1920px) 100vw, 1920px" src="/images/team-05.jpg" srcset="/images/team-05-p-500.jpg 500w, /images/team-05-p-800.jpg 800w, /images/team-05-p-1080.jpg 1080w, /images/team-05.jpg 1920w"/></div>
+<div class="wrapper"><img class="image-5" loading="lazy" sizes="(max-width: 1920px) 100vw, 1920px" {...t.img("kontakt-8")}/></div>
 </div>
 </div>
 </div>

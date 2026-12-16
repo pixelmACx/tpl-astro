@@ -61,8 +61,10 @@ const cms = [
     "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
   }
 ];
+import { pageTexts } from "../lib/page-texts";
+const t = await pageTexts(Astro, "projekte", seo);
 ---
-<WebflowLayout seo={seo} wfPage="64b6f43b7d860df2917ff7d3">
+<WebflowLayout seo={t.seo} wfPage="64b6f43b7d860df2917ff7d3">
 <div class="page-wrapper">
 <Nav />
 <div class="main-wrapper">
@@ -74,10 +76,10 @@ const cms = [
 <div class="content-margin-btm">
 <div class="wrapper ref-gap-6rem">
 <div class="content-margin-btm">
-<h1 class="heading-h1">Unsere<br/>Projekte</h1>
+<h1 class="heading-h1" set:html={t.h("projekte-1")}></h1>
 </div>
 <div class="sub-leine-wrapper _50">
-<p class="p2-base-light">Mit unseren Applikationen geben wir Antworten auf reale Business-Herausforderungen. Die Ergebnisse sind so unterschiedlich wie die Unternehmen, für die wir arbeiten: manchmal ist es eine App oder ein Prototyp, dann wieder eine KI Software und oft ein ganzheitliches, digitales Geschäftsmodell.<br/></p>
+<p class="p2-base-light" set:html={t.h("projekte-2")}></p>
 </div>
 </div>
 </div>

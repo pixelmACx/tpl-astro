@@ -64,8 +64,10 @@ const cms = [
     "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
   }
 ];
+import { pageTexts } from "../../lib/page-texts";
+const t = await pageTexts(Astro, "leistungen-beratung-strategie", seo);
 ---
-<WebflowLayout seo={seo} wfPage="650c00a7d7e78e49ce8916c4">
+<WebflowLayout seo={t.seo} wfPage="650c00a7d7e78e49ce8916c4">
 <div class="page-wrapper">
 <Nav />
 <main class="main-wrapper">
@@ -77,15 +79,15 @@ const cms = [
 <div class="content-margin-btm _6rem">
 <div class="flex">
 <div class="wrapper maxw80">
-<h4 class="p2-base-light coral">Beratung &amp; Strategie</h4>
-<h1 class="heading-h1">Wir verwandeln Anforderungen in Konzepte mit Substanz.</h1>
+<h4 class="p2-base-light coral" set:html={t.h("leistungen-beratung-strategie-1")}></h4>
+<h1 class="heading-h1" set:html={t.h("leistungen-beratung-strategie-2")}></h1>
 </div>
 </div>
 </div>
 <div class="flex karriere">
 <div class="div-block-32">
 <div class="wrapper maxw80">
-<p class="p3-large-light">Bevor wir konkret mit Entwicklung und Design beginnen, stellt sich immer die eine Frage: Welche Richtung wollen wir einschlagen? Wir beantworten sie mit individueller Beratung und einer passgenauen Strategie. Für ein technologisches Fundament, das euch schnell und innovativ zu euren Geschäftszielen führt.</p>
+<p class="p3-large-light" set:html={t.h("leistungen-beratung-strategie-3")}></p>
 </div>
 </div>
 </div>
@@ -100,7 +102,7 @@ const cms = [
 <div class="padding-top-bottom _15rem-btm">
 <div class="content-wrapper">
 <div class="wrapper">
-<div class="img-wrapper-ref"><img alt="Workshop-Situation: Ein Berater präsentiert Kollegen ein digitales Whiteboard mit Klebezetteln in einem Meetingraum" class="full-image" loading="lazy" sizes="100vw" src="/images/beratung-strategie.webp" srcset="/images/beratung-strategie-p-500.webp 500w, /images/beratung-strategie-p-800.webp 800w, /images/beratung-strategie-p-1080.webp 1080w, /images/beratung-strategie-p-1600.webp 1600w, /images/beratung-strategie.webp 1920w"/></div>
+<div class="img-wrapper-ref"><img class="full-image" loading="lazy" sizes="100vw" {...t.img("leistungen-beratung-strategie-4")}/></div>
 </div>
 </div>
 </div>
@@ -115,13 +117,13 @@ const cms = [
 <div class="content-wrapper">
 <div class="content-margin-btm _6rem">
 <div class="wrapper _60">
-<h4 class="p2-base-light coral">Digitale Strategieberatung</h4>
-<h2 class="heading-h2">Unser Weg: Klar und nutzerzentriert.</h2>
+<h4 class="p2-base-light coral" set:html={t.h("leistungen-beratung-strategie-5")}></h4>
+<h2 class="heading-h2" set:html={t.h("leistungen-beratung-strategie-6")}></h2>
 </div>
 </div>
 <div class="content-margin-btm _10rem">
 <div class="wrapper _80">
-<p class="p2-base-light">Wir lieben es, gemeinsam mit euch Visionen zu entwickeln und sie dann zum Leben zu erwecken. Die richtigen Technologien für eure Anforderungen zu finden und sie in Lösungen zu verwandeln, die zu euch und eurem Business passen. Ohne Umwege, dafür mit einem klaren Ziel: begeisterte Anwenderinnen und Anwender.<br/></p>
+<p class="p2-base-light" set:html={t.h("leistungen-beratung-strategie-7")}></p>
 </div>
 </div>
 <div class="content-margin-btm _5-5rem">
@@ -129,7 +131,7 @@ const cms = [
 <div class="wrapper _80 flex-horizontal">
 <div class="number">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">01</div>
+<div class="heading-h3 medium" set:html={t.h("leistungen-beratung-strategie-8")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
@@ -137,29 +139,9 @@ const cms = [
 </div>
 <div class="text-wrapper _4rem-right">
 <div class="wrapper _2-5rem">
-<h3 class="heading-h3">Anforderungsmanagement</h3>
+<h3 class="heading-h3" set:html={t.h("leistungen-beratung-strategie-9")}></h3>
 </div>
-<p class="p1-small-light">Nichts geht über eine gut formulierte User Story. Sie besteht meist aus nur einem Satz und ist doch essentiell für einen erfolgreichen Entwicklungsprozess. Auf Basis dieser Story verwandeln wir komplexe Visionen und grobe Konzepte in präzise Anforderungen. Treffen von Anfang an die richtigen Entscheidungen – bei Code, Technologie und Design. Wichtige Werkzeuge sind dabei Workshops, User Story Mapping oder Event Storming. Für eine Software, die eure Vision auf den Punkt bringt.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="content-margin-btm _5-5rem">
-<div class="flex end data">
-<div class="wrapper _80 flex-horizontal">
-<div class="number">
-<div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">02</div>
-<div class="line-container">
-<div class="div-block-23"></div>
-</div>
-</div>
-</div>
-<div class="text-wrapper _4rem-right">
-<div class="wrapper _2-5rem">
-<h3 class="heading-h3">Produktstrategie &amp; -entwicklung</h3>
-</div>
-<p class="p1-small-light">Die Anforderungen sind klar. Doch bevor wir mit der Umsetzung beginnen, gibt es noch einiges zu tun. Zu einer erfolgreichen Softwareentwicklung gehört immer eine maßgeschneiderte digitale Produktstrategie. Sie verknüpft eure Geschäftsziele mit aktueller Cloud-, KI- und Softwaretechnologie. Dafür analysieren wir den Markt, identifizieren Chancen und beraten euch weit über das Technische hinaus. Von der Idee bis zur Umsetzung beziehen wir euch mit ein – für Produkte, die als Geschäftsmodell funktionieren.</p>
+<p class="p1-small-light" set:html={t.h("leistungen-beratung-strategie-10")}></p>
 </div>
 </div>
 </div>
@@ -169,7 +151,7 @@ const cms = [
 <div class="wrapper _80 flex-horizontal">
 <div class="number">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">03</div>
+<div class="heading-h3 medium" set:html={t.h("leistungen-beratung-strategie-11")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
@@ -177,9 +159,9 @@ const cms = [
 </div>
 <div class="text-wrapper _4rem-right">
 <div class="wrapper _2-5rem">
-<h3 class="heading-h3">Digitalstrategie</h3>
+<h3 class="heading-h3" set:html={t.h("leistungen-beratung-strategie-12")}></h3>
 </div>
-<p class="p1-small-light">Wir wollen für euch dauerhaft gute Ergebnisse erzielen. Deshalb behandeln wir Software, Cloud, KI, Infrastruktur und Prozesse nie isoliert, sondern stimmen sie in einer umfassenden Digitalstrategie genau aufeinander ab. Mit Werkzeugen wie SWOT-Analyse und Technologie-Roadmapping kommen wir zu belastbaren Ergebnissen. In enger Zusammenarbeit erschließen wir euer volles digitales Potenzial und verwandeln es in eine zukunftssichere und skalierbare Software.</p>
+<p class="p1-small-light" set:html={t.h("leistungen-beratung-strategie-13")}></p>
 </div>
 </div>
 </div>
@@ -189,7 +171,7 @@ const cms = [
 <div class="wrapper _80 flex-horizontal">
 <div class="number">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">04</div>
+<div class="heading-h3 medium" set:html={t.h("leistungen-beratung-strategie-14")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
@@ -197,9 +179,29 @@ const cms = [
 </div>
 <div class="text-wrapper _4rem-right">
 <div class="wrapper _2-5rem">
-<h3 class="heading-h3">KI Strategie</h3>
+<h3 class="heading-h3" set:html={t.h("leistungen-beratung-strategie-15")}></h3>
 </div>
-<p class="p1-small-light">Mit unserer Erfahrung sind wir euer Wegweiser in der KI-gesteuerten Zukunft. Gerne erarbeiten wir mit euch zusammen, ob und welche Potenziale KI für euer Unternehmen hat. Auf dieser Basis entwickeln wir eine individuelle Strategie, machen eure Daten produktiv und unterstützen euch in allen Phasen – vom Bau der Infrastruktur über die Integration in eure Prozesse bis zu messbaren Ergebnissen.</p>
+<p class="p1-small-light" set:html={t.h("leistungen-beratung-strategie-16")}></p>
+</div>
+</div>
+</div>
+</div>
+<div class="content-margin-btm _5-5rem">
+<div class="flex end data">
+<div class="wrapper _80 flex-horizontal">
+<div class="number">
+<div class="number-wrapper flex-horizontal">
+<div class="heading-h3 medium" set:html={t.h("leistungen-beratung-strategie-17")}></div>
+<div class="line-container">
+<div class="div-block-23"></div>
+</div>
+</div>
+</div>
+<div class="text-wrapper _4rem-right">
+<div class="wrapper _2-5rem">
+<h3 class="heading-h3" set:html={t.h("leistungen-beratung-strategie-18")}></h3>
+</div>
+<p class="p1-small-light" set:html={t.h("leistungen-beratung-strategie-19")}></p>
 </div>
 </div>
 </div>
@@ -215,7 +217,7 @@ const cms = [
 <div class="padding-top-bottom">
 <div class="content-wrapper">
 <div class="wrapper">
-<div class="center-image"><img alt="Team im Gespräch im Büro von the peak lab, im Hintergrund das Poster „Menschen digital begeistern“" class="_74rem-image" loading="lazy" sizes="(max-width: 1650px) 100vw, 1650px" src="/images/strategie.webp" srcset="/images/strategie-p-500.webp 500w, /images/strategie-p-800.webp 800w, /images/strategie-p-1080.webp 1080w, /images/strategie.webp 1650w"/></div>
+<div class="center-image"><img class="_74rem-image" loading="lazy" sizes="(max-width: 1650px) 100vw, 1650px" {...t.img("leistungen-beratung-strategie-20")}/></div>
 </div>
 </div>
 </div>
@@ -231,8 +233,8 @@ const cms = [
 <div class="content-margin-btm">
 <div class="wrapper">
 <div class="content-margin-btm _6rem">
-<h4 class="p2-base-light coral">Referenzen</h4>
-<h2 class="heading-h2">Projekte, auf die <br/>wir stolz sind.</h2>
+<h4 class="p2-base-light coral" set:html={t.h("leistungen-beratung-strategie-21")}></h4>
+<h2 class="heading-h2" set:html={t.h("leistungen-beratung-strategie-22")}></h2>
 </div>
 </div>
 </div>
@@ -245,7 +247,7 @@ const cms = [
 <a class="btn-medium w-inline-block" data-w-id="ead82154-14d5-e122-0f83-176b6224c5f4" href="/projekte">
 <div class="btn-wrapper-main">
 <div class="btn-content-wrapper">
-<div class="btn-medium-text">Weitere Projekte</div>
+<div class="btn-medium-text" set:html={t.h("leistungen-beratung-strategie-23")}></div>
 <div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </div>
 <div class="btn-line-green"></div>
@@ -263,17 +265,17 @@ const cms = [
 <div class="padding-top-bottom _3rem-btm">
 <div class="content-wrapper">
 <div class="wrapper">
-<div class="job-stage-img"><img alt="Mitarbeiter mit Kopfhörern gestikulierend während eines Video-Calls am Schreibtisch" class="full-image" loading="lazy" sizes="(max-width: 1920px) 100vw, 1920px" src="/images/projektidee.webp" srcset="/images/projektidee-p-500.webp 500w, /images/projektidee-p-800.webp 800w, /images/projektidee-p-1080.webp 1080w, /images/projektidee-p-1600.webp 1600w, /images/projektidee.webp 1920w"/>
+<div class="job-stage-img"><img class="full-image" loading="lazy" sizes="(max-width: 1920px) 100vw, 1920px" {...t.img("leistungen-beratung-strategie-24")}/>
 <div class="idea-wrapper left">
 <a class="idee-kontakt w-inline-block" data-w-id="12611b82-b6e5-3000-0fe2-b704be152dda" href="/kontakt">
 <div>
-<h2 class="heading-h3-pangea white">Ihr habt eine Projektidee? Dann meldet euch bei uns!</h2>
+<h2 class="heading-h3-pangea white" set:html={t.h("leistungen-beratung-strategie-25")}></h2>
 </div>
 <div class="btn-flex">
 <div class="btn-wrapper-main">
 <div class="medium">
 <div class="btn-content-wrapper-white">
-<div class="job-btn-medium-text white">Schreibt uns</div>
+<div class="job-btn-medium-text white" set:html={t.h("leistungen-beratung-strategie-26")}></div>
 <div class="btn-arrow white"><img alt="" class="pfeil-svg" loading="lazy" src="/images/btn-arrow_white.svg"/></div>
 </div>
 <div class="btn-line-color white"></div>

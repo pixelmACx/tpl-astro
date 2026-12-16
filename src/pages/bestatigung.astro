@@ -11,8 +11,10 @@ const seo = {
   "twitterTitle": "Bestätigung",
   "canonical": "https://www.thepeaklab.com/bestatigung"
 };
+import { pageTexts } from "../lib/page-texts";
+const t = await pageTexts(Astro, "bestaetigung", seo);
 ---
-<WebflowLayout seo={seo} wfPage="64b9a1b59f2e1fc4b109a71e">
+<WebflowLayout seo={t.seo} wfPage="64b9a1b59f2e1fc4b109a71e">
 <div class="page-wrapper">
 <Nav />
 <div class="main-wrapper">
@@ -22,7 +24,7 @@ const seo = {
 <div class="padding-top-bottom _21-9rem">
 <div class="content-wrapper">
 <div class="content-margin-btm _3rem">
-<h2 class="heading-h2">Vielen Dank für Deine Bewerbung.</h2>
+<h2 class="heading-h2" set:html={t.h("bestaetigung-1")}></h2>
 </div>
 </div>
 </div>
@@ -35,11 +37,11 @@ const seo = {
 <div class="padding-top-bottom _15rem-btm">
 <div class="content-wrapper">
 <div class="content-margin-btm _5rem-btm">
-<p class="p2-base-light">Deine Unterlagen sind angekommen und wir melden uns bald bei Dir zurück.</p>
+<p class="p2-base-light" set:html={t.h("bestaetigung-2")}></p>
 </div>
 <a class="btn-medium w-inline-block" data-w-id="b3ec7cfd-7e85-4ebe-1a4c-c77e7158c04d" href="/karriere">
 <div class="btn-content-wrapper">
-<div class="btn-medium-text">Zurück zur Übersicht</div>
+<div class="btn-medium-text" set:html={t.h("bestaetigung-3")}></div>
 <div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </div>
 <div class="btn-line-wrapper">

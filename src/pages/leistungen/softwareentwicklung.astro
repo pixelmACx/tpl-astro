@@ -64,8 +64,10 @@ const cms = [
     "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
   }
 ];
+import { pageTexts } from "../../lib/page-texts";
+const t = await pageTexts(Astro, "leistungen-softwareentwicklung", seo);
 ---
-<WebflowLayout seo={seo} wfPage="6512c0ca247b7737d8e04481">
+<WebflowLayout seo={t.seo} wfPage="6512c0ca247b7737d8e04481">
 <div class="page-wrapper">
 <Nav />
 <main class="main-wrapper">
@@ -77,15 +79,15 @@ const cms = [
 <div class="content-margin-btm _6rem">
 <div class="flex">
 <div class="wrapper maxw80">
-<h4 class="p2-base-light coral">Softwareentwicklung &amp; Cloud</h4>
-<h1 class="heading-h1">Wir liefern die Architektur für euren Erfolg.</h1>
+<h4 class="p2-base-light coral" set:html={t.h("leistungen-softwareentwicklung-1")}></h4>
+<h1 class="heading-h1" set:html={t.h("leistungen-softwareentwicklung-2")}></h1>
 </div>
 </div>
 </div>
 <div class="flex karriere">
 <div class="div-block-32">
 <div class="wrapper maxw80">
-<p class="p3-large-light">Software muss für euch funktionieren – ohne Wenn und Aber. Deshalb gibt es bei uns keinen Technologie-Dschungel, kein Sprachen-Wirrwarr und keine schlechten Architekturen. Wir empfehlen euch Technologien, die sinnvoll sind, und entwerfen Infrastrukturen, die bereit für die Zukunft sind. Von der Web- bis zur Enterprise-Applikation liefern wir stabilen Code, der sicher skaliert. Für Softwareprodukte, die begeistern.</p>
+<p class="p3-large-light" set:html={t.h("leistungen-softwareentwicklung-3")}></p>
 </div>
 </div>
 </div>
@@ -100,7 +102,7 @@ const cms = [
 <div class="padding-top-bottom _7rem-btm">
 <div class="content-wrapper">
 <div class="wrapper">
-<div class="img-wrapper-ref"><img alt="Zwei Softwareentwickler besprechen gemeinsam Code auf einem Monitor im Büro von the peak lab, im Hintergrund eine Pinnwand mit Moodboard" class="full-image" loading="lazy" sizes="(max-width: 1920px) 100vw, 1920px" src="/images/softwareentwicklung-header.webp" srcset="/images/softwareentwicklung-header-p-500.webp 500w, /images/softwareentwicklung-header-p-800.webp 800w, /images/softwareentwicklung-header-p-1080.webp 1080w, /images/softwareentwicklung-header-p-1600.webp 1600w, /images/softwareentwicklung-header.webp 1920w"/></div>
+<div class="img-wrapper-ref"><img class="full-image" loading="lazy" sizes="(max-width: 1920px) 100vw, 1920px" {...t.img("leistungen-softwareentwicklung-4")}/></div>
 </div>
 </div>
 </div>
@@ -115,13 +117,13 @@ const cms = [
 <div class="content-wrapper">
 <div class="content-margin-btm _6rem">
 <div class="wrapper _60">
-<h4 class="p2-base-light coral">Softwareentwicklung</h4>
-<h2 class="heading-h2">Wir sind Softwareentwickler.<br/>Wir entwickeln digitale Produkte – und uns.</h2>
+<h4 class="p2-base-light coral" set:html={t.h("leistungen-softwareentwicklung-5")}></h4>
+<h2 class="heading-h2" set:html={t.h("leistungen-softwareentwicklung-6")}></h2>
 </div>
 </div>
 <div class="content-margin-btm _10rem">
 <div class="wrapper _60">
-<p class="p2-base-light">Unsere Leistungen sind so vielfältig wie unser Wissen:</p>
+<p class="p2-base-light" set:html={t.h("leistungen-softwareentwicklung-7")}></p>
 </div>
 </div>
 <div class="content-margin-btm _5-5rem">
@@ -129,7 +131,7 @@ const cms = [
 <div class="wrapper _80 flex-horizontal">
 <div class="number">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">01</div>
+<div class="heading-h3 medium" set:html={t.h("leistungen-softwareentwicklung-8")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
@@ -137,29 +139,9 @@ const cms = [
 </div>
 <div class="text-wrapper _4rem-right">
 <div class="wrapper _2-5rem">
-<h3 class="heading-h3">Mobile</h3>
+<h3 class="heading-h3" set:html={t.h("leistungen-softwareentwicklung-9")}></h3>
 </div>
-<p class="p1-small-light">Der Trend ist klar: Menschen surfen häufiger mit dem Smartphone oder Tablet als mit einem Desktop-Rechner. Deshalb gilt auch für uns Mobile First. Ob native App oder Responsive Webdesign, ob Android oder iOS – wir entwickeln mobile Erlebnisse für euch.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="content-margin-btm _5-5rem">
-<div class="flex end data">
-<div class="wrapper _80 flex-horizontal">
-<div class="number">
-<div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">02</div>
-<div class="line-container">
-<div class="div-block-23"></div>
-</div>
-</div>
-</div>
-<div class="text-wrapper _4rem-right">
-<div class="wrapper _2-5rem">
-<h3 class="heading-h3">Web</h3>
-</div>
-<p class="p1-small-light">Einfache Web-App oder komplexes Webportal mit vielen Schnittstellen? Das hängt von der Größe eures Unternehmens und euren Zielgruppen ab. Wir bieten euch die gesamte Bandbreite an Webentwicklung.</p>
+<p class="p1-small-light" set:html={t.h("leistungen-softwareentwicklung-10")}></p>
 </div>
 </div>
 </div>
@@ -169,7 +151,7 @@ const cms = [
 <div class="wrapper _80 flex-horizontal">
 <div class="number">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">03</div>
+<div class="heading-h3 medium" set:html={t.h("leistungen-softwareentwicklung-11")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
@@ -177,9 +159,9 @@ const cms = [
 </div>
 <div class="text-wrapper _4rem-right">
 <div class="wrapper _2-5rem">
-<h3 class="heading-h3">Enterprise</h3>
+<h3 class="heading-h3" set:html={t.h("leistungen-softwareentwicklung-12")}></h3>
 </div>
-<p class="p1-small-light">Wir entwickeln hochwertige, sichere und nutzerfreundliche Enterprise-Applikationen. Unternehmensanwendungen, die eure Geschäftsprozesse verbessern und die Produktivität steigern – von der Konzeption bis zur Implementierung.</p>
+<p class="p1-small-light" set:html={t.h("leistungen-softwareentwicklung-13")}></p>
 </div>
 </div>
 </div>
@@ -189,7 +171,7 @@ const cms = [
 <div class="wrapper _80 flex-horizontal">
 <div class="number">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">04</div>
+<div class="heading-h3 medium" set:html={t.h("leistungen-softwareentwicklung-14")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
@@ -197,9 +179,29 @@ const cms = [
 </div>
 <div class="text-wrapper _4rem-right">
 <div class="wrapper _2-5rem">
-<h3 class="heading-h3">Cloud</h3>
+<h3 class="heading-h3" set:html={t.h("leistungen-softwareentwicklung-15")}></h3>
 </div>
-<p class="p1-small-light">Effizienz erhöhen, Kosten senken, wettbewerbsfähig bleiben – eine gut umgesetzte Cloud-Strategie hilft euch dabei. Wir sind Experten in der Entwicklung fortschrittlicher Cloud-Anwendungen und erstellen für euch skalierbare und hochwertige Cloud-Computing-Lösungen.</p>
+<p class="p1-small-light" set:html={t.h("leistungen-softwareentwicklung-16")}></p>
+</div>
+</div>
+</div>
+</div>
+<div class="content-margin-btm _5-5rem">
+<div class="flex end data">
+<div class="wrapper _80 flex-horizontal">
+<div class="number">
+<div class="number-wrapper flex-horizontal">
+<div class="heading-h3 medium" set:html={t.h("leistungen-softwareentwicklung-17")}></div>
+<div class="line-container">
+<div class="div-block-23"></div>
+</div>
+</div>
+</div>
+<div class="text-wrapper _4rem-right">
+<div class="wrapper _2-5rem">
+<h3 class="heading-h3" set:html={t.h("leistungen-softwareentwicklung-18")}></h3>
+</div>
+<p class="p1-small-light" set:html={t.h("leistungen-softwareentwicklung-19")}></p>
 </div>
 </div>
 </div>
@@ -217,8 +219,8 @@ const cms = [
 <div class="wrapper">
 <div class="padding-side _6-5rem-mobile">
 <div class="flex-leistung">
-<div class="image-wrapper-design-konzept"><img alt="Mitarbeiter mit Brille im Gespräch während eines Meetings im Büro von the peak lab" class="image-31" loading="lazy" sizes="(max-width: 535px) 100vw, 535px" src="/images/softwareentwicklung-small.webp" srcset="/images/softwareentwicklung-small-p-500.webp 500w, /images/softwareentwicklung-small.webp 535w"/></div>
-<div class="image-wrapper _44rem-width under"><img alt="Nahaufnahme: Hände tippen Code in einem Terminal-Fenster auf einem Laptop" loading="lazy" sizes="(max-width: 1280px) 100vw, 1280px" src="/images/code-img.webp" srcset="/images/code-img-p-500.webp 500w, /images/code-img-p-800.webp 800w, /images/code-img-p-1080.webp 1080w, /images/code-img.webp 1280w"/></div>
+<div class="image-wrapper-design-konzept"><img class="image-31" loading="lazy" sizes="(max-width: 535px) 100vw, 535px" {...t.img("leistungen-softwareentwicklung-20")}/></div>
+<div class="image-wrapper _44rem-width under"><img loading="lazy" sizes="(max-width: 1280px) 100vw, 1280px" {...t.img("leistungen-softwareentwicklung-21")}/></div>
 </div>
 </div>
 </div>
@@ -235,13 +237,13 @@ const cms = [
 <div class="content-wrapper">
 <div class="content-margin-btm _6rem">
 <div class="wrapper _60">
-<h4 class="p2-base-light coral">Wie wir als Unternehmen arbeiten</h4>
-<h2 class="heading-h2">Unsere Methoden geben Technologie eine Richtung.</h2>
+<h4 class="p2-base-light coral" set:html={t.h("leistungen-softwareentwicklung-22")}></h4>
+<h2 class="heading-h2" set:html={t.h("leistungen-softwareentwicklung-23")}></h2>
 </div>
 </div>
 <div class="content-margin-btm _10rem">
 <div class="wrapper _70">
-<p class="p2-base-light">In unserer langjährigen Erfahrung haben sich bestimmte Prozesse als besonders sinnvoll herausgestellt. Vieles ist gängige Praxis und dennoch typisch the peak lab. <br/>Wir entwickeln mit unserer ganz eigenen Herangehensweise: kreativer, substanzieller, begeisterter.</p>
+<p class="p2-base-light" set:html={t.h("leistungen-softwareentwicklung-24")}></p>
 </div>
 </div>
 <div class="content-margin-btm">
@@ -255,9 +257,9 @@ const cms = [
 <div class="timeline-item">
 <div class="text-wrapper _2rem-right">
 <div class="wrapper _1-5rem">
-<h3 class="heading-h3">Architektur</h3>
+<h3 class="heading-h3" set:html={t.h("leistungen-softwareentwicklung-25")}></h3>
 </div>
-<p class="p1-small-light">Für uns ist eine gelungene Softwarearchitektur die Summe vieler guter Entscheidungen. Das Ergebnis ist eine maßgeschneiderte und zukunftssichere Anwendung. Oder kurz: das technische Betriebssystem für euren Erfolg. Individuell auf eure Bedürfnisse abgestimmt und in enger Zusammenarbeit mit euch entwickelt.</p>
+<p class="p1-small-light" set:html={t.h("leistungen-softwareentwicklung-26")}></p>
 </div>
 <div class="active-bg is-01"></div>
 </div>
@@ -274,9 +276,9 @@ const cms = [
 <div class="timeline-item">
 <div class="text-wrapper _2rem-right">
 <div class="wrapper _1-5rem">
-<h3 class="heading-h3">Data Intelligence</h3>
+<h3 class="heading-h3" set:html={t.h("leistungen-softwareentwicklung-27")}></h3>
 </div>
-<p class="p1-small-light">Daten liefern die Fakten, wir die Logik. Wir integrieren statistische Modelle und KI-Komponenten dort, wo sie komplexe Muster erkennbar machen oder Prozesse sinnvoll automatisieren. Dabei setzen wir auf validierte Ergebnisse – für intelligente Features, die eure Software nicht nur schlauer, sondern wertvoller machen.</p>
+<p class="p1-small-light" set:html={t.h("leistungen-softwareentwicklung-28")}></p>
 </div>
 <div class="active-bg is-02"></div>
 </div>
@@ -285,9 +287,9 @@ const cms = [
 <div class="timeline-item">
 <div class="text-wrapper _2rem-right">
 <div class="wrapper _1-5rem">
-<h3 class="heading-h3">User Interface Design</h3>
+<h3 class="heading-h3" set:html={t.h("leistungen-softwareentwicklung-29")}></h3>
 </div>
-<p class="p1-small-light">Gutes Design ist ein elementarer Aspekt unserer Softwareentwicklung. In enger Abstimmung mit unserem Design-Team bauen wir Benutzeroberflächen, die durch Übersichtlichkeit sowie knackige Performance begeistern. Wir legen besonderen Wert auf die Barrierefreiheit eurer digitalen Produkte.</p>
+<p class="p1-small-light" set:html={t.h("leistungen-softwareentwicklung-30")}></p>
 </div>
 <div class="active-bg is-03"></div>
 </div>
@@ -304,9 +306,9 @@ const cms = [
 <div class="timeline-item">
 <div class="text-wrapper _2rem-right">
 <div class="wrapper _1-5rem">
-<h3 class="heading-h3">State-of-the-Art Development</h3>
+<h3 class="heading-h3" set:html={t.h("leistungen-softwareentwicklung-31")}></h3>
 </div>
-<p class="p1-small-light">Wir sind Technologie-Fans und kennen deshalb die neuesten Trends. Ob bei Front- und Backend-Entwicklung oder bei Mobile. Dennoch folgen wir nicht jedem Hype, sondern bewerten sorgfältig, wie relevant neue Technologien für euer Produkt sind. Immer mit dem Ziel, robuste und zukunftssichere Anwendungen zu bauen.</p>
+<p class="p1-small-light" set:html={t.h("leistungen-softwareentwicklung-32")}></p>
 </div>
 <div class="active-bg is-04"></div>
 </div>
@@ -315,9 +317,9 @@ const cms = [
 <div class="timeline-item">
 <div class="text-wrapper _2rem-right">
 <div class="wrapper _1-5rem">
-<h3 class="heading-h3">Technologieberatung</h3>
+<h3 class="heading-h3" set:html={t.h("leistungen-softwareentwicklung-33")}></h3>
 </div>
-<p class="p1-small-light">TypeScript, NestJS, React, Swift UI – für uns ist das Alltag. Gerne teilen wir unser Wissen und beraten euch, welche Technologien oder Anbieter am besten zu eurem Unternehmen passen. Für euch ist am Ende nicht die Art der Technologie entscheidend, sondern das Ergebnis: Software, die euch nach vorne bringt.</p>
+<p class="p1-small-light" set:html={t.h("leistungen-softwareentwicklung-34")}></p>
 </div>
 <div class="active-bg is-05"></div>
 </div>
@@ -334,9 +336,9 @@ const cms = [
 <div class="timeline-item">
 <div class="text-wrapper _2rem-right">
 <div class="wrapper _1-5rem">
-<h3 class="heading-h3">Qualität und Sicherheit</h3>
+<h3 class="heading-h3" set:html={t.h("leistungen-softwareentwicklung-35")}></h3>
 </div>
-<p class="p1-small-light">Qualitätsmanagement ist unverzichtbar. Durch Code Reviews und eine hohe automatisierte Testabdeckung optimieren wir kontinuierlich eure Softwareprodukte. Dabei geht es nicht nur um Funktionalität, sondern auch um IT-Security und Datenschutz. Die Sicherheit eurer Daten hat für uns höchste Priorität.</p>
+<p class="p1-small-light" set:html={t.h("leistungen-softwareentwicklung-36")}></p>
 </div>
 <div class="active-bg is-05"></div>
 </div>
@@ -345,9 +347,9 @@ const cms = [
 <div class="timeline-item">
 <div class="text-wrapper _2rem-right">
 <div class="wrapper _1-5rem">
-<h3 class="heading-h3">Kontinuierliche Verbesserung</h3>
+<h3 class="heading-h3" set:html={t.h("leistungen-softwareentwicklung-37")}></h3>
 </div>
-<p class="p1-small-light">Software und Technikwelt verändern sich stetig. Wir bilden uns weiter, tauschen uns aus und eignen uns neue Skills an, um für eure Lösungen immer einen Schritt voraus zu sein. Denn nur wer sich weiterentwickelt, kann Technologien bauen, die nachhaltig Bestand haben.</p>
+<p class="p1-small-light" set:html={t.h("leistungen-softwareentwicklung-38")}></p>
 </div>
 <div class="active-bg is-06"></div>
 </div>
@@ -371,7 +373,7 @@ const cms = [
 <div class="padding-top-bottom _10-15rem">
 <div class="content-wrapper">
 <div class="wrapper">
-<div class="center-image"><img alt="Team im Gespräch im Büro von the peak lab, im Hintergrund das Poster „Menschen digital begeistern“" class="_74rem-image" loading="lazy" sizes="(max-width: 1650px) 100vw, 1650px" src="/images/strategie.webp" srcset="/images/strategie-p-500.webp 500w, /images/strategie-p-800.webp 800w, /images/strategie-p-1080.webp 1080w, /images/strategie.webp 1650w"/></div>
+<div class="center-image"><img class="_74rem-image" loading="lazy" sizes="(max-width: 1650px) 100vw, 1650px" {...t.img("leistungen-softwareentwicklung-39")}/></div>
 </div>
 </div>
 </div>
@@ -386,55 +388,55 @@ const cms = [
 <div class="content-wrapper">
 <div class="content-margin-btm _12-5rem">
 <div class="wrapper _70">
-<h4 class="p2-base-light coral">Softwareentwicklung, schnell und effizient</h4>
-<h2 class="heading-h2">Unser Tech-Stack besteht aus:</h2>
+<h4 class="p2-base-light coral" set:html={t.h("leistungen-softwareentwicklung-40")}></h4>
+<h2 class="heading-h2" set:html={t.h("leistungen-softwareentwicklung-41")}></h2>
 </div>
 </div>
 <div class="content-margin-btm _6-25rem">
 <div class="wrapper flex-vertical _3rem">
-<h4 class="heading-h4">Cloud &amp; Infrastruktur</h4>
+<h4 class="heading-h4" set:html={t.h("leistungen-softwareentwicklung-42")}></h4>
 <div class="div-block-25"></div>
 </div>
 <div class="grid">
-<div class="tech-stack" id="w-node-_978ef3ef-5ec5-2243-6824-f9a010b76efc-d8e04481"><img alt="AWS-Logo" class="service-logo" height="" loading="lazy" src="/images/Amazon_Web_Services_Logo.svg"/></div>
-<div class="tech-stack" id="w-node-_3fbd9e48-71e7-19c0-d92c-b9a1071e022e-d8e04481"><img alt="Microsoft-Azure-Logo" class="service-logo" height="" loading="lazy" src="/images/Microsoft_Azure_Logo.svg"/></div>
-<div class="tech-stack" id="w-node-db320e41-68e0-8e65-638e-7c18b488ab91-d8e04481"><img alt="Docker-Logo" class="service-logo" height="" loading="lazy" src="/images/blue-docker-logo.svg"/></div>
-<div class="tech-stack" id="w-node-a0ede942-1722-216f-e354-f25793cdf108-d8e04481"><img alt="Terraform-Logo" class="service-logo" height="" loading="lazy" src="/images/Terraform_coral.svg"/></div>
+<div class="tech-stack" id="w-node-_978ef3ef-5ec5-2243-6824-f9a010b76efc-d8e04481"><img class="service-logo" height="" loading="lazy" {...t.img("leistungen-softwareentwicklung-43")}/></div>
+<div class="tech-stack" id="w-node-_3fbd9e48-71e7-19c0-d92c-b9a1071e022e-d8e04481"><img class="service-logo" height="" loading="lazy" {...t.img("leistungen-softwareentwicklung-44")}/></div>
+<div class="tech-stack" id="w-node-db320e41-68e0-8e65-638e-7c18b488ab91-d8e04481"><img class="service-logo" height="" loading="lazy" {...t.img("leistungen-softwareentwicklung-45")}/></div>
+<div class="tech-stack" id="w-node-a0ede942-1722-216f-e354-f25793cdf108-d8e04481"><img class="service-logo" height="" loading="lazy" {...t.img("leistungen-softwareentwicklung-46")}/></div>
 </div>
 </div>
 <div class="content-margin-btm _6-25rem">
 <div class="wrapper flex-vertical _3rem">
-<h4 class="heading-h4">Backend</h4>
+<h4 class="heading-h4" set:html={t.h("leistungen-softwareentwicklung-47")}></h4>
 <div class="div-block-25"></div>
 </div>
 <div class="grid">
-<div class="tech-stack" id="w-node-fa2536d8-8f7a-23af-7c11-5155dcbeed22-d8e04481"><img alt="NestJS-Logo" class="service-logo" height="" loading="lazy" src="/images/nestjs-green.svg"/></div>
-<div class="tech-stack" id="w-node-fa2536d8-8f7a-23af-7c11-5155dcbeed1e-d8e04481"><img alt="TypeScript-Logo" class="service-logo" height="" loading="lazy" src="/images/typescriptlang.svg"/></div>
-<div class="tech-stack" id="w-node-fa2536d8-8f7a-23af-7c11-5155dcbeed20-d8e04481"><img alt="Java-Logo" class="service-logo" height="" loading="lazy" src="/images/java.svg"/></div>
-<div class="tech-stack" id="w-node-_399e3625-94bb-e619-cb59-c925027b1f75-d8e04481"><img alt="MongoDB-Logo" class="service-logo" height="" loading="lazy" src="/images/MongoDB-green.svg"/></div>
+<div class="tech-stack" id="w-node-fa2536d8-8f7a-23af-7c11-5155dcbeed22-d8e04481"><img class="service-logo" height="" loading="lazy" {...t.img("leistungen-softwareentwicklung-48")}/></div>
+<div class="tech-stack" id="w-node-fa2536d8-8f7a-23af-7c11-5155dcbeed1e-d8e04481"><img class="service-logo" height="" loading="lazy" {...t.img("leistungen-softwareentwicklung-49")}/></div>
+<div class="tech-stack" id="w-node-fa2536d8-8f7a-23af-7c11-5155dcbeed20-d8e04481"><img class="service-logo" height="" loading="lazy" {...t.img("leistungen-softwareentwicklung-50")}/></div>
+<div class="tech-stack" id="w-node-_399e3625-94bb-e619-cb59-c925027b1f75-d8e04481"><img class="service-logo" height="" loading="lazy" {...t.img("leistungen-softwareentwicklung-51")}/></div>
 </div>
 </div>
 <div class="content-margin-btm _6-25rem">
 <div class="wrapper flex-vertical _3rem">
-<h4 class="heading-h4">Frontend</h4>
+<h4 class="heading-h4" set:html={t.h("leistungen-softwareentwicklung-52")}></h4>
 <div class="div-block-25"></div>
 </div>
 <div class="grid">
-<div class="tech-stack" id="w-node-_72ef1fa7-5f0e-4bf9-9a15-db565501bc1f-d8e04481"><img alt="React-Logo" class="service-logo" height="" loading="lazy" src="/images/reactjs.svg"/></div>
-<div class="tech-stack" id="w-node-_72ef1fa7-5f0e-4bf9-9a15-db565501bc21-d8e04481"><img alt="Next.js-Logo" class="service-logo" height="" loading="lazy" src="/images/Nextjs.svg"/></div>
-<div class="tech-stack" id="w-node-_72ef1fa7-5f0e-4bf9-9a15-db565501bc23-d8e04481"><img alt="TypeScript-Logo" class="service-logo" height="" loading="lazy" src="/images/typescriptlang-purple.svg"/></div>
+<div class="tech-stack" id="w-node-_72ef1fa7-5f0e-4bf9-9a15-db565501bc1f-d8e04481"><img class="service-logo" height="" loading="lazy" {...t.img("leistungen-softwareentwicklung-53")}/></div>
+<div class="tech-stack" id="w-node-_72ef1fa7-5f0e-4bf9-9a15-db565501bc21-d8e04481"><img class="service-logo" height="" loading="lazy" {...t.img("leistungen-softwareentwicklung-54")}/></div>
+<div class="tech-stack" id="w-node-_72ef1fa7-5f0e-4bf9-9a15-db565501bc23-d8e04481"><img class="service-logo" height="" loading="lazy" {...t.img("leistungen-softwareentwicklung-55")}/></div>
 </div>
 </div>
 <div class="content-margin-btm _6-25rem">
 <div class="wrapper flex-vertical _3rem">
-<h4 class="heading-h4">Mobile</h4>
+<h4 class="heading-h4" set:html={t.h("leistungen-softwareentwicklung-56")}></h4>
 <div class="div-block-25"></div>
 </div>
 <div class="grid">
-<div class="tech-stack" id="w-node-_2ea53f84-05e3-d410-afb0-9eeac177a478-d8e04481"><img alt="Swift-Logo" class="service-logo" height="" loading="lazy" src="/images/Swift.svg"/></div>
-<div class="tech-stack" id="w-node-_2ea53f84-05e3-d410-afb0-9eeac177a47a-d8e04481"><img alt="SwiftUI-Logo" class="service-logo" height="" loading="lazy" src="/images/SwiftUi.svg"/></div>
-<div class="tech-stack" id="w-node-_2ea53f84-05e3-d410-afb0-9eeac177a47c-d8e04481"><img alt="Jetpack-Compose-Logo" class="logo-image-bigger" height="" loading="lazy" src="/images/jetpack.svg"/></div>
-<div class="tech-stack" id="w-node-_2ea53f84-05e3-d410-afb0-9eeac177a47e-d8e04481"><img alt="Kotlin-Logo" class="service-logo" height="" loading="lazy" src="/images/kotlin.svg"/></div>
+<div class="tech-stack" id="w-node-_2ea53f84-05e3-d410-afb0-9eeac177a478-d8e04481"><img class="service-logo" height="" loading="lazy" {...t.img("leistungen-softwareentwicklung-57")}/></div>
+<div class="tech-stack" id="w-node-_2ea53f84-05e3-d410-afb0-9eeac177a47a-d8e04481"><img class="service-logo" height="" loading="lazy" {...t.img("leistungen-softwareentwicklung-58")}/></div>
+<div class="tech-stack" id="w-node-_2ea53f84-05e3-d410-afb0-9eeac177a47c-d8e04481"><img class="logo-image-bigger" height="" loading="lazy" {...t.img("leistungen-softwareentwicklung-59")}/></div>
+<div class="tech-stack" id="w-node-_2ea53f84-05e3-d410-afb0-9eeac177a47e-d8e04481"><img class="service-logo" height="" loading="lazy" {...t.img("leistungen-softwareentwicklung-60")}/></div>
 </div>
 </div>
 </div>
@@ -450,8 +452,8 @@ const cms = [
 <div class="content-margin-btm">
 <div class="wrapper">
 <div class="content-margin-btm _6rem">
-<h4 class="p2-base-light coral">Referenzen</h4>
-<h2 class="heading-h2">Projekte, auf die <br/>wir stolz sind</h2>
+<h4 class="p2-base-light coral" set:html={t.h("leistungen-softwareentwicklung-61")}></h4>
+<h2 class="heading-h2" set:html={t.h("leistungen-softwareentwicklung-62")}></h2>
 </div>
 </div>
 </div>
@@ -464,7 +466,7 @@ const cms = [
 <a class="btn-medium w-inline-block" data-w-id="ead82154-14d5-e122-0f83-176b6224c5f4" href="/projekte">
 <div class="btn-wrapper-main">
 <div class="btn-content-wrapper">
-<div class="btn-medium-text">Weitere Projekte</div>
+<div class="btn-medium-text" set:html={t.h("leistungen-softwareentwicklung-63")}></div>
 <div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </div>
 <div class="btn-line-green"></div>
@@ -482,17 +484,17 @@ const cms = [
 <div class="padding-top-bottom _3rem-btm">
 <div class="content-wrapper">
 <div class="wrapper">
-<div class="job-stage-img"><img alt="Lächelnder Softwareentwickler von the peak lab am Arbeitsplatz im Büro" class="full-image" loading="lazy" sizes="100vw" src="/images/tech-oli.webp" srcset="/images/tech-oli-p-500.webp 500w, /images/tech-oli-p-800.webp 800w, /images/tech-oli-p-1080.webp 1080w, /images/tech-oli-p-1600.webp 1600w, /images/tech-oli.webp 1920w"/>
+<div class="job-stage-img"><img class="full-image" loading="lazy" sizes="100vw" {...t.img("leistungen-softwareentwicklung-64")}/>
 <div class="idea-wrapper">
 <a class="idee-kontakt w-inline-block" data-w-id="fa76f160-d805-c071-e2ce-9cf640793362" href="/kontakt">
 <div>
-<h2 class="heading-h3-pangea white">Ihr habt eine Projektidee? Dann meldet euch bei uns!</h2>
+<h2 class="heading-h3-pangea white" set:html={t.h("leistungen-softwareentwicklung-65")}></h2>
 </div>
 <div class="btn-flex">
 <div class="btn-wrapper-main">
 <div class="medium">
 <div class="btn-content-wrapper-white">
-<div class="job-btn-medium-text white">Schreibt uns</div>
+<div class="job-btn-medium-text white" set:html={t.h("leistungen-softwareentwicklung-66")}></div>
 <div class="btn-arrow white"><img alt="" class="pfeil-svg" loading="lazy" src="/images/btn-arrow_white.svg"/></div>
 </div>
 <div class="btn-line-color white"></div>

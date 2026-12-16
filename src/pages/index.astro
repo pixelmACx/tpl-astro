@@ -64,8 +64,10 @@ const cms = [
     "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
   }
 ];
+import { pageTexts } from "../lib/page-texts";
+const t = await pageTexts(Astro, "startseite", seo);
 ---
-<WebflowLayout seo={seo} wfPage="64b6f43b7d860df2917ff748" bodyClass="body">
+<WebflowLayout seo={t.seo} wfPage="64b6f43b7d860df2917ff748" bodyClass="body">
 <Fragment slot="head">
 <style is:inline>
   .overflow-hidden {
@@ -93,13 +95,13 @@ const cms = [
 <div class="content-margin-btm _6rem">
 <div class="flex">
 <div class="wrapper">
-<h1 class="heading-h1-stage">Technologie ist überall.<br/>Wir geben ihr eine Richtung.</h1>
+<h1 class="heading-h1-stage" set:html={t.h("startseite-1")}></h1>
 </div>
 </div>
 </div>
 <div class="flex end">
 <div class="wrapper maxw50">
-<p class="p3-large-light right">Intelligenz mit Intention.<br/>Software mit Substanz. <br/>Engineering mit Emotionen.</p>
+<p class="p3-large-light right" set:html={t.h("startseite-2")}></p>
 </div>
 </div>
 </div>
@@ -112,7 +114,7 @@ const cms = [
 <div class="start-anim-cursor-pulse" data-start-anim-cursor-pulse=""></div>
 <div class="start-anim-cursor-ring"></div>
 </div>
-<div class="start-anim-cursor-label" data-start-anim-cursor-label="">Klick - Technologie</div>
+<div class="start-anim-cursor-label" data-start-anim-cursor-label="" set:html={t.h("startseite-3")}></div>
 </div>
 <div class="anim-code-embed none w-embed w-script">
 <style is:inline>
@@ -583,12 +585,12 @@ const cms = [
 <div class="padding-top-bottom _15rem">
 <div class="content-wrapper">
 <div class="content-margin-btm _7-5rem">
-<p class="p3-large-light padding-r1rem">Daten allein sind kein Vorsprung, Technologie ist nur ein Werkzeug. Erst das intelligente Zusammenspiel aus Strategie, Daten, UX-Design und Softwareentwicklung schafft einen echten Peak – passgenau entwickelt für eure Unternehmensstruktur.<br/><br/>Wir bauen die Brücke zwischen komplexen Datenströmen und intuitiver Anwendung und verbinden intelligente Lösungen mit Erfolg, User Experience mit Begeisterung sowie Software mit Herz &amp; Verstand.</p>
+<p class="p3-large-light padding-r1rem" set:html={t.h("startseite-4")}></p>
 </div>
 <a class="btn-medium w-inline-block" data-w-id="ead82154-14d5-e122-0f83-176b6224c5f4" href="/projekte">
 <div class="btn-wrapper-main">
 <div class="btn-content-wrapper">
-<div class="btn-medium-text">Unsere Projekte</div>
+<div class="btn-medium-text" set:html={t.h("startseite-5")}></div>
 <div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </div>
 <div class="btn-line-green"></div>
@@ -604,7 +606,7 @@ const cms = [
 <div class="main-container">
 <div class="padding-top-bottom normal">
 <div class="content-wrapper hight-mobile">
-<div class="stage-img"><img alt="Abstrakte Datenpunkt-Visualisierung: leuchtende Punkte formen ein aufsteigendes Dreieck vor dunklem Sternenhimmel-Hintergrund" class="ki-image" loading="lazy" sizes="(max-width: 767px) 93vw, (max-width: 991px) 94vw, 87vw" src="/images/datascience-bg.webp" srcset="/images/datascience-bg-p-500.webp 500w, /images/datascience-bg-p-800.webp 800w, /images/datascience-bg-p-1080.webp 1080w, /images/datascience-bg-p-1600.webp 1600w, /images/datascience-bg.webp 1920w"/>
+<div class="stage-img"><img class="ki-image" loading="lazy" sizes="(max-width: 767px) 93vw, (max-width: 991px) 94vw, 87vw" {...t.img("startseite-6")}/>
 <div aria-hidden="true" class="ds-anim" data-ds-anim="" data-offset-right="9.3%" data-offset-top="-2.4%" data-scale="0.514">
 <div class="anim-code-embed none w-embed w-script">
 <style is:inline>
@@ -1038,12 +1040,12 @@ const cms = [
 <div class="stage-head-wrapper">
 <div class="div-block-76">
 <div>
-<h3 class="p2-base-light coral">Data Science &amp; KI</h3>
-<h1 class="heading-h2 white">Beyond Data: <br/>Mit klarer Strategie <br/>zur echten Transformation.</h1>
+<h3 class="p2-base-light coral" set:html={t.h("startseite-7")}></h3>
+<h1 class="heading-h2 white" set:html={t.h("startseite-8")}></h1>
 </div>
 <a class="btn-medium mobile-off w-inline-block" data-w-id="24b3f022-6374-f499-adef-61614c424471" href="/leistungen/data-intelligence-ki">
 <div class="btn-content-wrapper">
-<div class="btn-p2-text white">Mehr erfahren</div>
+<div class="btn-p2-text white" set:html={t.h("startseite-9")}></div>
 <div class="btn-arrow white"><img alt="" class="arrow-up white" loading="lazy" src="/images/btn-arrow_white.svg"/></div>
 </div>
 <div class="btn-line-wrapper">
@@ -1052,7 +1054,7 @@ const cms = [
 </a>
 <a class="btn-small mobile-on w-inline-block" href="/leistungen/data-intelligence-ki">
 <div class="btn-content-wrapper-small">
-<div class="text-block-29 white">Mehr erfahren</div>
+<div class="text-block-29 white" set:html={t.h("startseite-10")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up white" loading="lazy" src="/images/btn-arrow_white.svg"/></div>
 </div>
 <div class="btn-line-wrapper">
@@ -1075,55 +1077,55 @@ const cms = [
 <div class="sticky-center">
 <div class="content-margin-btm _8rem">
 <div class="wrapper _60">
-<h3 class="p2-base-light coral">Leistungen</h3>
-<h2 class="heading-h2"><strong>Wir konzipieren, gestalten und entwickeln Lösungen.</strong></h2>
+<h3 class="p2-base-light coral" set:html={t.h("startseite-11")}></h3>
+<h2 class="heading-h2" set:html={t.h("startseite-12")}></h2>
 </div>
 </div>
 <div class="svc" data-svc="">
 <div class="svc-aside">
 <div class="content-margin-btm _2 _2-5rem">
-<p class="p2-base-light">Für Software, technische Systeme und digitale Geschäftsmodelle und mit unserer gebündelten Expertise in Beratung, Design und Engineering. Von der ersten Idee bis zum funktionierenden Produkt. Von der komplexen Anforderung bis zum schlüsselfertigen Ergebnis. Von AI bis Zukunft.</p>
+<p class="p2-base-light" set:html={t.h("startseite-13")}></p>
 </div>
 <div class="svc-stage" data-svc-stage=""></div>
 </div>
 <div class="svc-list">
 <div class="svc-item" data-svc-item="">
-<h3 class="svc-heading"><button class="svc-trigger" type="button"><span class="svc-label"><span class="p2-base-light lightgrey">01</span><span class="p2-base-light">Beratung &amp; Strategie</span></span><span aria-hidden="true" class="svc-icon"><span class="svc-icon-line"></span><span class="svc-icon-line is-v"></span></span></button></h3>
+<h3 class="svc-heading"><button class="svc-trigger" type="button" set:html={t.h("startseite-14")}></button></h3>
 <div class="svc-panel">
-<div class="svc-panel-inner"><img alt="Drei Personen im lockeren Gespräch an einem Tisch mit Laptop im Büro von the peak lab" class="svc-panel-img" loading="lazy" sizes="(max-width: 479px) 85vw, (max-width: 767px) 78vw, 100vw" src="/images/softwareentwickler.jpg" srcset="/images/softwareentwickler-p-500.jpg 500w, /images/softwareentwickler-p-800.jpg 800w, /images/softwareentwickler.jpg 1280w"/>
-<p class="p1-small-light svc-panel-text">Unsere Konzepte sind die technologische Basis für euren Unternehmenserfolg. Dafür analysieren wir im Vorfeld detailliert eure Geschäftsprozesse und Nutzungskontexte. Und noch wichtiger: Wir hören zu.</p>
+<div class="svc-panel-inner"><img class="svc-panel-img" loading="lazy" sizes="(max-width: 479px) 85vw, (max-width: 767px) 78vw, 100vw" {...t.img("startseite-15")}/>
+<p class="p1-small-light svc-panel-text" set:html={t.h("startseite-16")}></p>
 </div>
 </div>
 </div>
 <div class="svc-item" data-svc-item="">
-<h3 class="svc-heading"><button class="svc-trigger" type="button"><span class="svc-label"><span class="p2-base-light lightgrey">02</span><span class="p2-base-light">UX Engineering</span></span><span aria-hidden="true" class="svc-icon"><span class="svc-icon-line"></span><span class="svc-icon-line is-v"></span></span></button></h3>
+<h3 class="svc-heading"><button class="svc-trigger" type="button" set:html={t.h("startseite-17")}></button></h3>
 <div class="svc-panel">
-<div class="svc-panel-inner"><img alt="Hand skizziert mit einem Stift einen App-Entwurf auf einem Tablet, daneben ein Laptop" class="svc-panel-img" loading="lazy" sizes="(max-width: 479px) 85vw, (max-width: 767px) 78vw, 100vw" src="/images/software-agentur.webp" srcset="/images/software-agentur-p-500.webp 500w, /images/software-agentur-p-800.webp 800w, /images/software-agentur-p-1080.webp 1080w, /images/software-agentur.webp 1280w"/>
-<p class="p1-small-light svc-panel-text">Bei jeder Produktentwicklung stellen wir die Bedürfnisse der Nutzer in den Mittelpunkt. So entsteht eine ganzheitliche UX-Strategie mit klarem Ziel: Komplexität reduzieren und Datenströme menschlich nutzbar machen.</p>
+<div class="svc-panel-inner"><img class="svc-panel-img" loading="lazy" sizes="(max-width: 479px) 85vw, (max-width: 767px) 78vw, 100vw" {...t.img("startseite-18")}/>
+<p class="p1-small-light svc-panel-text" set:html={t.h("startseite-19")}></p>
 </div>
 </div>
 </div>
 <div class="svc-item" data-svc-item="">
-<h3 class="svc-heading"><button class="svc-trigger" type="button"><span class="svc-label"><span class="p2-base-light lightgrey">03</span><span class="p2-base-light">Softwareentwicklung &amp; Cloud</span></span><span aria-hidden="true" class="svc-icon"><span class="svc-icon-line"></span><span class="svc-icon-line is-v"></span></span></button></h3>
+<h3 class="svc-heading"><button class="svc-trigger" type="button" set:html={t.h("startseite-20")}></button></h3>
 <div class="svc-panel">
-<div class="svc-panel-inner"><img alt="Entwickler schreibt Code auf einem Laptop mit geöffnetem Terminal" class="svc-panel-img" loading="lazy" sizes="(max-width: 479px) 85vw, (max-width: 767px) 78vw, 100vw" src="/images/softwareentwicklung-agentur.webp" srcset="/images/softwareentwicklung-agentur-p-500.webp 500w, /images/softwareentwicklung-agentur-p-800.webp 800w, /images/softwareentwicklung-agentur-p-1080.webp 1080w, /images/softwareentwicklung-agentur.webp 1280w"/>
-<p class="p1-small-light svc-panel-text">Wir bauen technische Betriebssysteme nachhaltig, anpassungsfähig und individuell. Von der Web- bis zur Enterprise-Applikation liefern wir stabilen Code, der sicher skaliert.</p>
+<div class="svc-panel-inner"><img class="svc-panel-img" loading="lazy" sizes="(max-width: 479px) 85vw, (max-width: 767px) 78vw, 100vw" {...t.img("startseite-21")}/>
+<p class="p1-small-light svc-panel-text" set:html={t.h("startseite-22")}></p>
 </div>
 </div>
 </div>
 <div class="svc-item" data-svc-item="">
-<h3 class="svc-heading"><button class="svc-trigger" type="button"><span class="svc-label"><span class="p2-base-light lightgrey">04</span><span class="p2-base-light">Data Intelligence &amp; KI</span></span><span aria-hidden="true" class="svc-icon"><span class="svc-icon-line"></span><span class="svc-icon-line is-v"></span></span></button></h3>
+<h3 class="svc-heading"><button class="svc-trigger" type="button" set:html={t.h("startseite-23")}></button></h3>
 <div class="svc-panel">
-<div class="svc-panel-inner"><img alt="Mitarbeiter mit Kopfhörern erklärt gestikulierend etwas in einem Videocall am Laptop" class="svc-panel-img" loading="lazy" sizes="(max-width: 479px) 85vw, (max-width: 767px) 78vw, 100vw" src="/images/softwareentwickler-finden.jpeg" srcset="/images/softwareentwickler-finden-p-500.jpg 500w, /images/softwareentwickler-finden-p-800.jpg 800w, /images/softwareentwickler-finden.jpeg 1280w"/>
-<p class="p1-small-light svc-panel-text">Wir machen Daten produktiv. Unsere Modelle optimieren eure Abläufe autonom und intelligent – für messbare Ergebnisse statt gut klingender Versprechen.</p>
+<div class="svc-panel-inner"><img class="svc-panel-img" loading="lazy" sizes="(max-width: 479px) 85vw, (max-width: 767px) 78vw, 100vw" {...t.img("startseite-24")}/>
+<p class="p1-small-light svc-panel-text" set:html={t.h("startseite-25")}></p>
 </div>
 </div>
 </div>
 <div class="svc-item" data-svc-item="">
-<h3 class="svc-heading"><button class="svc-trigger" type="button"><span class="svc-label"><span class="p2-base-light lightgrey">05</span><span class="p2-base-light">Test Engineering</span></span><span aria-hidden="true" class="svc-icon"><span class="svc-icon-line"></span><span class="svc-icon-line is-v"></span></span></button></h3>
+<h3 class="svc-heading"><button class="svc-trigger" type="button" set:html={t.h("startseite-26")}></button></h3>
 <div class="svc-panel">
-<div class="svc-panel-inner"><img alt="Person testet eine App auf Smartphone und Tablet am Schreibtisch" class="svc-panel-img" loading="lazy" sizes="(max-width: 479px) 85vw, (max-width: 767px) 78vw, 100vw" src="/images/softwareentwicklung-dienstleister.jpeg" srcset="/images/softwareentwicklung-dienstleister-p-500.jpg 500w, /images/softwareentwicklung-dienstleister-p-800.jpg 800w, /images/softwareentwicklung-dienstleister.jpeg 1280w"/>
-<p class="p1-small-light svc-panel-text">In unseren Entwicklungsprozessen überprüfen wir systematisch jeden Schritt. Denn nur mit lückenlosem Testing können wir funktionierende Produkte und höchste Qualitätsstandards garantieren.</p>
+<div class="svc-panel-inner"><img class="svc-panel-img" loading="lazy" sizes="(max-width: 479px) 85vw, (max-width: 767px) 78vw, 100vw" {...t.img("startseite-27")}/>
+<p class="p1-small-light svc-panel-text" set:html={t.h("startseite-28")}></p>
 </div>
 </div>
 </div>
@@ -1143,11 +1145,11 @@ const cms = [
 <div class="content-margin-btm">
 <div class="wrapper ref-gap-6rem">
 <div class="content-margin-btm">
-<h3 class="p2-base-light coral">Referenzen</h3>
-<h2 class="heading-h2">Projekte, auf die <br/>wir stolz sind.</h2>
+<h3 class="p2-base-light coral" set:html={t.h("startseite-29")}></h3>
+<h2 class="heading-h2" set:html={t.h("startseite-30")}></h2>
 </div>
 <div class="sub-leine-wrapper _50">
-<p class="p2-base-light">Mit unseren Applikationen geben wir Antworten auf reale Business-Herausforderungen. Die Ergebnisse sind so unterschiedlich wie die Unternehmen, für die wir arbeiten: manchmal ist es eine App oder ein Prototyp, dann wieder eine KI Software und oft ein ganzheitliches, digitales Geschäftsmodell.<br/></p>
+<p class="p2-base-light" set:html={t.h("startseite-31")}></p>
 </div>
 </div>
 </div>
@@ -1159,7 +1161,7 @@ const cms = [
 <div class="wrapper flex-center">
 <a class="tpl-btn-medium w-inline-block" data-w-id="32fb5333-55ce-6262-f8e6-dd0a04156eeb" href="/projekte">
 <div class="tpl-btn-content-wrapper">
-<div class="tpl-btn-medium-text">Weitere Projekte</div>
+<div class="tpl-btn-medium-text" set:html={t.h("startseite-32")}></div>
 <div class="tpl-btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </div>
 <div class="tpl-btn-line"></div>
@@ -1190,8 +1192,8 @@ const cms = [
 <div class="content-wrapper">
 <div class="content-margin-btm _6rem">
 <div class="wrapper _50">
-<h3 class="p2-base-light coral">Über uns</h3>
-<h2 class="heading-h2">Weitsicht vom <br/>Peak. Fortschritt<br/>aus dem Lab.</h2>
+<h3 class="p2-base-light coral" set:html={t.h("startseite-33")}></h3>
+<h2 class="heading-h2" set:html={t.h("startseite-34")}></h2>
 </div>
 </div>
 <div class="content-margin-btm">
@@ -1199,38 +1201,38 @@ const cms = [
 <div class="column-one width-50">
 <div class="div-block-9">
 <div class="wrapper margin-btm-9">
-<p class="p2-base-light">Wir sind the peak lab. Im <a href="https://www.core-oldenburg.de">CORE</a> in Oldenburg verbinden wir strategische Weitsicht mit echter Umsetzungsstärke und Experimentierfreude. Als Team sind wir groß genug für umfassende Infrastrukturen und beweglich genug, um Innovationen ohne Umwege auf die Straße zu bringen. Mit unserer Erfahrung, unserem Wissen und unserer Neugier geben wir Technologien die Richtung, die euch nach vorne bringt.</p>
+<p class="p2-base-light" set:html={t.h("startseite-35")}></p>
 </div>
 <div class="flex padding-left-6rem">
 <div class="number-block">
 <div class="numbers-wrapper">
-<div class="numbers">2012</div>
+<div class="numbers" set:html={t.h("startseite-36")}></div>
 </div>
 <div class="div-block-10"></div>
-<div class="text-block-2">Gegründet</div>
+<div class="text-block-2" set:html={t.h("startseite-37")}></div>
 </div>
 <div class="number-block">
 <div class="numbers-wrapper">
-<div class="numbers">45</div>
-<div class="numbers-light">+</div>
+<div class="numbers" set:html={t.h("startseite-38")}></div>
+<div class="numbers-light" set:html={t.h("startseite-39")}></div>
 </div>
 <div class="div-block-10"></div>
-<div class="text-block-2">Mitarbeitende</div>
+<div class="text-block-2" set:html={t.h("startseite-40")}></div>
 </div>
 <div class="number-block">
 <div class="numbers-wrapper">
-<div class="numbers">200</div>
-<div class="numbers-light">+</div>
+<div class="numbers" set:html={t.h("startseite-41")}></div>
+<div class="numbers-light" set:html={t.h("startseite-42")}></div>
 </div>
 <div class="div-block-10"></div>
-<div class="text-block-2">Projekte</div>
+<div class="text-block-2" set:html={t.h("startseite-43")}></div>
 </div>
 </div>
 </div>
 </div>
 <div class="column-two width-50">
 <div class="flex end">
-<div class="image-wrapper who01"><img alt="Team von the peak lab im gemeinsamen Arbeitsbereich im CORE Oldenburg" class="full-image" loading="lazy" sizes="(max-width: 767px) 93vw, (max-width: 991px) 40vw, 31vw" src="/images/app-agentur.jpeg" srcset="/images/app-agentur-p-500.jpg 500w, /images/app-agentur-p-800.jpg 800w, /images/app-agentur.jpeg 1100w" width="550"/></div>
+<div class="image-wrapper who01"><img class="full-image" loading="lazy" sizes="(max-width: 767px) 93vw, (max-width: 991px) 40vw, 31vw" width="550" {...t.img("startseite-44")}/></div>
 </div>
 </div>
 </div>
@@ -1243,20 +1245,20 @@ const cms = [
 <div class="flex-horizontal gap-7rem">
 <div class="column-one width-50">
 <div class="flex v-end-start">
-<div class="image-wrapper who02"><img alt="Mitarbeiter bei the peak lab im Gespräch an einem Stehtisch" class="full-image who02" loading="lazy" sizes="(max-width: 767px) 93vw, (max-width: 991px) 50vw, 49vw" src="/images/webentwicklung-agentur.jpeg" srcset="/images/webentwicklung-agentur-p-500.jpg 500w, /images/webentwicklung-agentur-p-800.jpg 800w, /images/webentwicklung-agentur-p-1080.jpg 1080w, /images/webentwicklung-agentur.jpeg 1690w" width="422.5"/></div>
+<div class="image-wrapper who02"><img class="full-image who02" loading="lazy" sizes="(max-width: 767px) 93vw, (max-width: 991px) 50vw, 49vw" width="422.5" {...t.img("startseite-45")}/></div>
 <div class="link-wrapper padding-left-7-5">
 <a class="btn-xxlarge rose w-inline-block" data-w-id="058da731-7ef2-9f28-a7db-dccae017938b" href="https://www.core-oldenburg.de/" target="_blank">
 <div class="wrapper">
 <div class="content-margin-btm _1-8-rem">
-<div class="heading-h3">CORE Oldenburg</div>
+<div class="heading-h3" set:html={t.h("startseite-46")}></div>
 </div>
-<p class="p2-base-light">Manchmal bauen wir nicht nur Software, sondern auch alte Warenhäuser zu Co-Working Spaces um.</p>
+<p class="p2-base-light" set:html={t.h("startseite-47")}></p>
 </div>
 <div class="div-block-11">
 <div class="btn-wrapper">
 <div class="btn-content-wrapper">
 <div class="btn-text-small-wrapper">
-<div class="btn-small-text">Mehr erfahren</div>
+<div class="btn-small-text" set:html={t.h("startseite-48")}></div>
 </div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </div>
@@ -1272,7 +1274,7 @@ const cms = [
 <div class="column-two width-50">
 <div class="flex end">
 <div class="wrapper padding-top-9-5">
-<div class="image-wrapper who03"><img alt="Mitarbeiterin von the peak lab arbeitet konzentriert an einem Laptop" class="full-image who03" loading="lazy" sizes="(max-width: 767px) 93vw, (max-width: 991px) 42vw, 49vw" src="/images/App-entwicklung-agentur.jpeg" srcset="/images/App-entwicklung-agentur-p-500.jpg 500w, /images/App-entwicklung-agentur-p-800.jpg 800w, /images/App-entwicklung-agentur-p-1080.jpg 1080w, /images/App-entwicklung-agentur.jpeg 1690w"/></div>
+<div class="image-wrapper who03"><img class="full-image who03" loading="lazy" sizes="(max-width: 767px) 93vw, (max-width: 991px) 42vw, 49vw" {...t.img("startseite-49")}/></div>
 </div>
 </div>
 </div>
@@ -1281,7 +1283,7 @@ const cms = [
 <div class="main-container">
 <div class="padding-top-bottom _7rem">
 <div class="content-wrapper">
-<div class="wrapper"><img alt="Zwei Kollegen schauen gemeinsam auf einen Laptop-Bildschirm" class="image-5" loading="lazy" sizes="(max-width: 767px) 93vw, (max-width: 991px) 94vw, 87vw" src="/images/cloud-beratung.jpeg" srcset="/images/cloud-beratung-p-500.jpg 500w, /images/cloud-beratung-p-800.jpg 800w, /images/cloud-beratung-p-1080.jpg 1080w, /images/cloud-beratung.jpeg 1920w"/></div>
+<div class="wrapper"><img class="image-5" loading="lazy" sizes="(max-width: 767px) 93vw, (max-width: 991px) 94vw, 87vw" {...t.img("startseite-50")}/></div>
 </div>
 </div>
 <div class="flex end">
@@ -1289,14 +1291,14 @@ const cms = [
 <a class="btn-xxlarge w-inline-block" data-w-id="72be30d8-a782-2631-074d-a151e0990de0" href="/karriere">
 <div class="wrapper">
 <div class="content-margin-btm _1-8-rem">
-<div class="heading-h3">Werde ein Teil von<br/>the peak lab.</div>
+<div class="heading-h3" set:html={t.h("startseite-51")}></div>
 </div>
 </div>
 <div class="div-block-11">
 <div class="btn-wrapper">
 <div class="btn-content-wrapper">
 <div class="btn-text-small-wrapper">
-<div class="btn-small-text">Offene Stellen</div>
+<div class="btn-small-text" set:html={t.h("startseite-52")}></div>
 </div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </div>

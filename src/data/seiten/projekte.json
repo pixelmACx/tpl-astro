@@ -1,0 +1,16 @@
+[
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "projekte-1",
+  "bereich": "Abschnitt 1 · Hauptüberschrift · Unsere Projekte",
+  "text": "Unsere\nProjekte"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "projekte-2",
+  "bereich": "Abschnitt 1 · Text · Mit unseren Applikationen geben wir Antw…",
+  "text": "Mit unseren Applikationen geben wir Antworten auf reale Business-Herausforderungen. Die Ergebnisse sind so unterschiedlich wie die Unternehmen, für die wir arbeiten: manchmal ist es eine App oder ein Prototyp, dann wieder eine KI Software und oft ein ganzheitliches, digitales Geschäftsmodell.\n"
+ }
+]

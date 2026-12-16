@@ -7,13 +7,16 @@
 import { EmDashBodyStart, EmDashBodyEnd } from "emdash/ui";
 import { createPublicPageContext } from "emdash/page";
 import Seo, { type SeoProps } from "../components/Seo.astro";
+import { NOINDEX, isProductionHost } from "../lib/staging";
 
 interface Props {
 	seo: SeoProps;
 	wfPage: string;
 	bodyClass?: string;
 }
-const { seo, wfPage, bodyClass } = Astro.props;
+const { seo: seoProp, wfPage, bodyClass } = Astro.props;
+// Testumgebung: nie indexieren
+const seo = isProductionHost(Astro.url.hostname) ? seoProp : { ...seoProp, robots: NOINDEX };
 const pageCtx = createPublicPageContext({
 	Astro,
 	kind: "custom",

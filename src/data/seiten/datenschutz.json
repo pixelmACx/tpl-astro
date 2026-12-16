@@ -1,0 +1,3999 @@
+[
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "datenschutz-1",
+  "bereich": "Abschnitt 1 · Hauptüberschrift · Datenschutzerklärung",
+  "text": "Datenschutzerklärung"
+ },
+ {
+  "_type": "fliesstext",
+  "_version": 1,
+  "_key": "datenschutz-2",
+  "bereich": "Abschnitt 2 · Text · Einleitung Mit der folgenden Datenschutz…",
+  "inhalt": [
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b0",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b0s0",
+      "text": "Einleitung",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b1",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b1s0",
+      "text": "Mit der folgenden Datenschutzerklärung möchten wir Sie darüber aufklären, welche Arten Ihrerpersonenbezogenen Daten (nachfolgend auch kurz als \"Daten“ bezeichnet) wir zu welchen Zweckenund in welchem Umfang verarbeiten. Die Datenschutzerklärung gilt für alle von uns durchgeführtenVerarbeitungen personenbezogener Daten, sowohl im Rahmen der Erbringung unserer Leistungenals auch insbesondere auf unseren Webseiten, in mobilen Applikationen sowie innerhalb externerOnlinepräsenzen, wie z.B. unserer Social-Media-Profile (nachfolgend zusammenfassend bezeichnetals \"Onlineangebot“).",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b2",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b2s0",
+      "text": "Stand: 5. August 2019",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b3",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b3s0",
+      "text": "Inhaltsübersicht",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b4",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b4s0",
+      "text": "Einleitung",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b5",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b5s0",
+      "text": "Verantwortlicher",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b6s0",
+      "text": "Übersicht der Verarbeitungen",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b7",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b7s0",
+      "text": "Kontakt Datenschutzbeauftragter",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b8s0",
+      "text": "Maßgebliche Rechtsgrundlagen",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b9",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b9s0",
+      "text": "Sicherheitsmaßnahmen",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b10",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b10s0",
+      "text": "Einsatz von Cookies",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b11",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b11s0",
+      "text": "Kommerzielle und geschäftliche Leistungen",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b12",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b12s0",
+      "text": "Blogs und Publikationsmedien",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b13",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b13s0",
+      "text": "Bereitstellung des Onlineangebotes und Webhosting Onlinemarketing",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b14",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b14s0",
+      "text": "Präsenzen in sozialen Netzwerken",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b15",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b15s0",
+      "text": "Plugins und eingebettete Funktionen sowie Inhalte Löschung von Daten",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b16",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b16s0",
+      "text": "Änderung und Aktualisierung der Datenschutzerklärung Rechte der betroffenen Personen",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b17",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b17s0",
+      "text": "Begriffsdefinitionen",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b18",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b18s0",
+      "text": "Datenschutzinformationen für Bewerber",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b19",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b19s0",
+      "text": "Verantwortlicher",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b20",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b20s0",
+      "text": "the peak lab. GmbH & Co. KG\nSascha Derschewsky\nHeiligengeiststraße 6-8\n26121 Oldenburg\nVertretungsberechtigte Personen: Sascha Derschewsky, Jens Läkamp\nE-Mail-Adresse: hello@thepeaklab.com\nTelefon: +49 441 68 30 91 38\n",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b21",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b21s0",
+      "text": "Kontakt Datenschutzbeauftragter",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b22",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b22s0",
+      "text": "Ingenieurbüro Derschewsky GbR\nNicolas Derschewsky\nAlpenrosenweg 4\n26127 Oldenburg\nE-Mail-Adresse: datenschutz@ib-derschewsky.de\nTelefon: +49 175 5272918",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b23",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b23s0",
+      "text": "Übersicht der Verarbeitungen",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b24",
+    "style": "h6",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b24s0",
+      "text": "Arten der verarbeiteten Daten",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b25",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b25s0",
+      "text": "Bestandsdaten (z.B. Namen, Adressen).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b26",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b26s0",
+      "text": "Inhaltsdaten (z.B. Texteingaben, Fotografien, Videos).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b27",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b27s0",
+      "text": "Kontaktdaten (z.B. E-Mail, Telefonnummern).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b28",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b28s0",
+      "text": "Meta-/Kommunikationsdaten (z.B. Geräte-Informationen, IP-Adressen).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b29",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b29s0",
+      "text": "Nutzungsdaten (z.B. besuchte Webseiten, Interesse an Inhalten, Zugriffszeiten).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b30",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b30s0",
+      "text": "Vertragsdaten (z.B. Vertragsgegenstand, Laufzeit, Kundenkategorie).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b31",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b31s0",
+      "text": "Zahlungsdaten (z.B. Bankverbindungen, Rechnungen, Zahlungshistorie).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b32",
+    "style": "h6",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b32s0",
+      "text": "Kategorien betroffener Personen",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b33",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b33s0",
+      "text": "Geschäfts- und Vertragspartner.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b34",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b34s0",
+      "text": "Interessenten.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b35",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b35s0",
+      "text": "Kommunikationspartner.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b36",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b36s0",
+      "text": "Nutzer (z.B. Webseitenbesucher, Nutzer von Onlinediensten).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b37",
+    "style": "h6",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b37s0",
+      "text": "Zwecke der Verarbeitung",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b38",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b38s0",
+      "text": "Bereitstellung unseres Onlineangebotes und Nutzerfreundlichkeit.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b39",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b39s0",
+      "text": "Besuchsaktionsauswertung.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b40",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b40s0",
+      "text": "Büro- und Organisationsverfahren.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b41",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b41s0",
+      "text": "Direktmarketing (z.B. per E-Mail oder postalisch).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b42",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b42s0",
+      "text": "Feedback (z.B. Sammeln von Feedback via Online-Formular).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b43",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b43s0",
+      "text": "Interessenbasiertes und verhaltensbezogenes Marketing.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b44",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b44s0",
+      "text": "Kontaktanfragen und Kommunikation.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b45",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b45s0",
+      "text": "Konversionsmessung (Messung der Effektivität von Marketingmaßnahmen).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b46",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b46s0",
+      "text": "Profiling (Erstellen von Nutzerprofilen).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b47",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b47s0",
+      "text": "Remarketing.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b48",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b48s0",
+      "text": "Reichweitenmessung (z.B. Zugriffsstatistiken, Erkennung wiederkehrender Besucher).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b49",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b49s0",
+      "text": "Tracking (z.B. interessens-/verhaltensbezogenes Profiling, Nutzung von Cookies).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b50",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b50s0",
+      "text": "Vertragliche Leistungen und Service.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b51",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b51s0",
+      "text": "Verwaltung und Beantwortung von Anfragen.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b52",
+    "style": "h6",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b52s0",
+      "text": "Maßgebliche Rechtsgrundlagen",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b53",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b53s0",
+      "text": "Im Folgenden teilen wir die Rechtsgrundlagen der Datenschutzgrundverordnung (DSGVO), auf deren Basis wir die personenbezogenen Daten verarbeiten, mit. Bitte beachten Sie, dass zusätzlich zu den Regelungen der DSGVO die nationalen Datenschutzvorgaben in Ihrem bzw. unserem Wohn- und Sitzland gelten können.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b54",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b54s0",
+      "text": "Einwilligung (Art. 6 Abs. 1 S. 1 lit. a DSGVO)",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b54s1",
+      "text": " - Die betroffene Person hat ihre Einwilligung in die Verarbeitung der sie betreffenden personenbezogenen Daten für einen spezifischen Zweck oder mehrere bestimmte Zwecke gegeben.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b55",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b55s0",
+      "text": "Vertragserfüllung und vorvertragliche Anfragen (Art. 6 Abs. 1 S. 1 lit. b. DSGVO) - Die Verarbeitung ist für die Erfüllung eines Vertrags, dessen Vertragspartei die betroffene Person ist, oder zur Durchführung vorvertraglicher Maßnahmen erforderlich, die auf Anfrage der betroffenen Person erfolgen.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b56",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b56s0",
+      "text": "Rechtliche Verpflichtung (Art. 6 Abs. 1 S. 1 lit. c. DSGVO)",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b56s1",
+      "text": " - Die Verarbeitung ist zur Erfüllung einer rechtlichen Verpflichtung erforderlich, der der Verantwortliche unterliegt.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b57",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b57s0",
+      "text": "Berechtigte Interessen (Art. 6 Abs. 1 S. 1 lit. f. DSGVO)",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b57s1",
+      "text": " - Die Verarbeitung ist zur Wahrung der berechtigten Interessen des Verantwortlichen oder eines Dritten erforderlich, sofern nicht die Interessen oder Grundrechte und Grundfreiheiten der betroffenen Person, die den Schutz personenbezogener Daten erfordern, überwiegen.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b58",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b58s0",
+      "text": "Nationale Datenschutzregelungen in Deutschland",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b58s1",
+      "text": ": Zusätzlich zu den Datenschutzregelungen der Datenschutz-Grundverordnung gelten nationale Regelungen zum Datenschutz in Deutschland. Hierzu gehört insbesondere das Gesetz zum Schutz vor Missbrauch personenbezogener Daten bei der Datenverarbeitung (Bundesdatenschutzgesetz – BDSG). Das BDSG enthält insbesondere Spezialregelungen zum Recht auf Auskunft, zum Recht auf Löschung, zum Widerspruchsrecht, zur Verarbeitung besonderer Kategorien personenbezogener Daten, zur Verarbeitung für andere Zwecke und zur Übermittlung sowie automatisierten Entscheidungsfindung im Einzelfall einschließlich Profiling. Des Weiteren regelt es die Datenverarbeitung für Zwecke des Beschäftigungsverhältnisses (§ 26 BDSG), insbesondere im Hinblick auf die Begründung, Durchführung oder Beendigung von Beschäftigungsverhältnissen sowie die Einwilligung von Beschäftigten. Ferner können Landesdatenschutzgesetze der einzelnen Bundesländer zur Anwendung gelangen.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b59",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b59s0",
+      "text": "Sicherheitsmaßnahmen",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b60",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b60s0",
+      "text": "Wir treffen nach Maßgabe der gesetzlichen Vorgaben unter Berücksichtigung des Stands der Technik, der Implementierungskosten und der Art, des Umfangs, der Umstände und der Zwecke der Verarbeitung sowie der unterschiedlichen Eintrittswahrscheinlichkeiten und des Ausmaßes der Bedrohung der Rechte und Freiheiten natürlicher Personen geeignete technische und organisatorische Maßnahmen, um ein dem Risiko angemessenes Schutzniveau zu gewährleisten.\nZu den Maßnahmen gehören insbesondere die Sicherung der Vertraulichkeit, Integrität und Verfügbarkeit von Daten durch Kontrolle des physischen und elektronischen Zugangs zu den Daten als auch des sie betreffenden Zugriffs, der Eingabe, der Weitergabe, der Sicherung der Verfügbarkeit und ihrer Trennung. Des Weiteren haben wir Verfahren eingerichtet, die eine Wahrnehmung von Betroffenenrechten, die Löschung von Daten und Reaktionen auf die Gefährdung der Daten gewährleisten. Ferner berücksichtigen wir den Schutz personenbezogener Daten bereits bei der Entwicklung bzw. Auswahl von Hardware, Software sowie Verfahren entsprechend dem Prinzip des Datenschutzes, durch Technikgestaltung und durch datenschutzfreundliche Voreinstellungen.\n",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b60s4",
+      "text": "SSL-Verschlüsselung (https)",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b60s5",
+      "text": ": Um Ihre via unser Online-Angebot übermittelten Daten zu schützen, nutzen wir eine SSL-Verschlüsselung. Sie erkennen derart verschlüsselte Verbindungen an dem Präfix https:// in der Adresszeile Ihres Browsers.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b61",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b61s0",
+      "text": "Einsatz von Cookies",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b62",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b62s0",
+      "text": "Als \"Cookies“ werden kleine Dateien bezeichnet, die auf Geräten der Nutzer gespeichert werden. Mittels Cookies können unterschiedliche Angaben gespeichert werden. Zu den Angaben können z.B. die Spracheinstellungen auf einer Webseite, der Loginstatus, ein Warenkorb oder die Stelle, an der ein Video geschaut wurde, gehören.\nCookies werden im Regelfall auch dann eingesetzt, wenn die Interessen eines Nutzers oder sein Verhalten (z.B. Betrachten bestimmter Inhalte, Nutzen von Funktionen etc.) auf einzelnen Webseiten in einem Nutzerprofil gespeichert werden. Solche Profile dienen dazu, den Nutzern z.B. Inhalte anzuzeigen, die ihren potentiellen Interessen entsprechen. Dieses Verfahren wird auch als \"Tracking“, d.h., Nachverfolgung der potentiellen Interessen der Nutzer bezeichnet. Zu dem Begriff der Cookies zählen wir ferner andere Technologien, die die gleichen Funktionen wie Cookies erfüllen (z.B., wenn Angaben der Nutzer anhand pseudonymer Onlinekennzeichnungen gespeichert werden, auch als \"Nutzer-IDs“ bezeichnet).\nSoweit wir Cookies oder \"Tracking“-Technologien einsetzen, informieren wir Sie gesondert in unserer Datenschutzerklärung.\n",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b63",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b63s0",
+      "text": "Hinweise zu Rechtsgrundlagen",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b63s1",
+      "text": ": Auf welcher Rechtsgrundlage wir Ihre personenbezogenen Daten mit Hilfe von Cookies verarbeiten, hängt davon ab, ob wir Sie um eine Einwilligung bitten. Falls dies zutrifft und Sie in die Nutzung von Cookies einwilligen, ist die Rechtsgrundlage der Verarbeitung Ihrer Daten die erklärte Einwilligung. Andernfalls werden die mithilfe von Cookies verarbeiteten Daten auf Grundlage unserer berechtigten Interessen (z.B. an einem betriebswirtschaftlichen Betrieb unseres Onlineangebotes und dessen Verbesserung) verarbeitet oder, wenn der Einsatz von Cookies erforderlich ist, um unsere vertraglichen Verpflichtungen zu erfüllen.\n",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b64",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b64l0",
+      "href": "http://www.aboutads.info/choices/"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b64l1",
+      "href": "http://www.youronlinechoices.com/"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b64l2",
+      "href": "http://optout.aboutads.info/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b64s0",
+      "text": "Widerruf und Widerspruch (Opt-Out)",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b64s1",
+      "text": ": Unabhängig davon, ob die Verarbeitung auf Grundlage einer Einwilligung oder gesetzlichen Erlaubnis erfolgt, haben Sie jederzeit die Möglichkeit, eine erteilte Einwilligung zu widerrufen oder der Verarbeitung Ihrer Daten durch Cookie-Technologien zu widersprechen (zusammenfassend als \"Opt-Out“ bezeichnet).\nSie können Ihren Widerspruch zunächst mittels der Einstellungen Ihres Browsers erklären, z.B., indem Sie die Nutzung von Cookies deaktivieren (wobei hierdurch auch die Funktionsfähigkeit unseres Onlineangebotes eingeschränkt werden kann).\nEin Widerspruch gegen den Einsatz von Cookies zu Zwecken des Onlinemarketings kann mittels einer Vielzahl von Diensten, vor allem im Fall des Trackings,\nüber die US-amerikanische Seite ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b64s8",
+      "text": "http://www.aboutads.info/choices/",
+      "marks": [
+       "datenschutz-rt2b64l0"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b64s9",
+      "text": "\noder die EU-Seite ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b64s11",
+      "text": "http://www.youronlinechoices.com/",
+      "marks": [
+       "datenschutz-rt2b64l1"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b64s12",
+      "text": "\noder generell auf ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b64s14",
+      "text": "http://optout.aboutads.info",
+      "marks": [
+       "datenschutz-rt2b64l2"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b64s15",
+      "text": " erklärt werden.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b65",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b65s0",
+      "text": "Verarbeitung von Cookie-Daten auf Grundlage einer Einwilligung",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b65s1",
+      "text": ": Bevor wir Daten im Rahmen der Nutzung von Cookies verarbeiten oder verarbeiten lassen, bitten wir die Nutzer um eine jederzeit widerrufbare Einwilligung. Bevor die Einwilligung nicht ausgesprochen wurde, werden allenfalls Cookies eingesetzt, die für den Betrieb unseres Onlineangebotes erforderlich sind. Deren Einsatz erfolgt auf der Grundlage unseres Interesses und des Interesses der Nutzer an der erwarteten Funktionsfähigkeit unseres Onlineangebotes.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b66",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b66s0",
+      "text": "‍",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b67",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b67s0",
+      "text": "Verarbeitete Datenarten",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b67s1",
+      "text": ": Nutzungsdaten (z.B. besuchte Webseiten, Interesse an Inhalten, Zugriffszeiten), Meta-/Kommunikationsdaten (z.B. Geräte-Informationen, IP-Adressen).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b68",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b68s0",
+      "text": "Betroffene Personen",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b68s1",
+      "text": ": Nutzer (z.B. Webseitenbesucher, Nutzer von Onlinediensten).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b69",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b69s0",
+      "text": "Rechtsgrundlagen",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b69s1",
+      "text": ": Einwilligung (Art. 6 Abs. 1 S. 1 lit. a DSGVO), Berechtigte Interessen (Art. 6 Abs. 1 S. 1 lit. f. DSGVO).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b70",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b70s0",
+      "text": "Kommerzielle und geschäftliche Leistungen",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b71",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b71s0",
+      "text": "Wir verarbeiten Daten unserer Vertrags- und Geschäftspartner, z.B. Kunden und Interessenten (zusammenfassend bezeichnet als \"Vertragspartner“) im Rahmen von vertraglichen und vergleichbaren Rechtsverhältnissen sowie damit verbundenen Maßnahmen und im Rahmen der Kommunikation mit den Vertragspartnern (oder vorvertraglich), z.B., um Anfragen zu beantworten.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b72",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b72s0",
+      "text": "Diese Daten verarbeiten wir zur Erfüllung unserer vertraglichen Pflichten, zur Sicherung unserer Rechte und zu Zwecken der mit diesen Angaben einhergehenden Verwaltungsaufgaben sowie der unternehmerischen Organisation. Die Daten der Vertragspartner geben wir im Rahmen des geltenden Rechts nur insoweit an Dritte weiter, als dies zu den vorgenannten Zwecken oder zur Erfüllung gesetzlicher Pflichten erforderlich ist oder mit Einwilligung der Vertragspartner erfolgt (z.B. an beteiligte Telekommunikations-, Transport- und sonstige Hilfsdienste sowie Subunternehmer, Banken, Steuer- und Rechtsberater, Zahlungsdienstleister oder Steuerbehörden). Über weitere Verarbeitungsformen, z.B. zu Zwecken des Marketings, werden die Vertragspartner im Rahmen dieser Datenschutzerklärung informiert.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b73",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b73s0",
+      "text": "Welche Daten für die vorgenannten Zwecke erforderlich sind, teilen wir den Vertragspartnern vor oder im Rahmen der Datenerhebung, z.B. in Onlineformularen, durch besondere Kennzeichnung (z.B. Farben) bzw. Symbole (z.B. Sternchen o.ä.), oder persönlich mit.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b74",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b74s0",
+      "text": "Wir löschen die Daten nach Ablauf gesetzlicher Gewährleistungs- und vergleichbarer Pflichten, d.h., grundsätzlich nach Ablauf von 4 Jahren, es sei denn, dass die Daten in einem Kundenkonto gespeichert werden, z.B., solange sie aus gesetzlichen Gründen der Archivierung aufbewahrt werden müssen (z.B. für Steuerzwecke im Regelfall 10 Jahre). Daten, die uns im Rahmen eines Auftrags durch den Vertragspartner offengelegt wurden, löschen wir entsprechend den Vorgaben des Auftrags, grundsätzlich nach Ende des Auftrags.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b75",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b75s0",
+      "text": "Soweit wir zur Erbringung unserer Leistungen Drittanbieter oder Plattformen einsetzen, gelten im Verhältnis zwischen den Nutzern und den Anbietern die Geschäftsbedingungen und Datenschutzhinweise der jeweiligen Drittanbieter oder Plattformen.\n",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b76",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b76s0",
+      "text": "Agenturdienstleistungen",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b76s1",
+      "text": ": Wir verarbeiten die Daten unserer Kunden im Rahmen unserer vertraglichen Leistungen, zu denen z.B. konzeptionelle und strategische Beratung, Kampagnenplanung, Software- und Designentwicklung/-beratung oder -pflege, Umsetzung von Kampagnen und Prozessen, Handling, Serveradministration, Datenanalyse/ Beratungsleistungen und Schulungsleistungen gehören können.\n",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b77",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b77s0",
+      "text": "Consulting",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b77s1",
+      "text": ": Wir verarbeiten die Daten unserer Klienten, Mandanten sowie Interessenten und anderer Auftraggeber oder Vertragspartner (einheitlich bezeichnet als \"Klienten“), um ihnen gegenüber unsere Beratungsleistungen erbringen zu können. Die verarbeiteten Daten, die Art, der Umfang, der Zweck und die Erforderlichkeit ihrer Verarbeitung bestimmen sich nach dem zugrundeliegenden Vertrags- und Klientenverhältnis.\nSofern es für unsere Vertragserfüllung, zum Schutz lebenswichtiger Interessen oder gesetzlich erforderlich ist, bzw. eine Einwilligung der Klienten vorliegt, offenbaren oder übermitteln wir die Daten der Klienten unter Beachtung der berufsrechtlichen Vorgaben an Dritte oder Beauftragte, wie z.B. Behörden, Subunternehmer oder im Bereich der IT, der Büro- oder vergleichbarer Dienstleistungen.\n",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b78",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b78s0",
+      "text": "Mobile Applikation",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b78s1",
+      "text": ": Wir verarbeiten die Daten der Nutzer unserer Apps, angemeldeter und etwaiger Testnutzer (nachfolgend einheitlich als \"Nutzer“ bezeichnet), um ihnen gegenüber unsere vertraglichen Leistungen erbringen zu können sowie auf Grundlage berechtigter Interessen, um die Sicherheit unserer App gewährleisten und sie weiterzuentwickeln zu können. Die erforderlichen Angaben sind als solche im Rahmen des Nutzungs-, Auftrags-, Bestell- bzw. vergleichbaren Vertragsschlusses gekennzeichnet und können die zur Leistungserbringung und zur etwaigen Abrechnung benötigten Angaben sowie Kontaktinformationen, um etwaige Rücksprachen halten zu können, umfassen. Soweit unsere Apps von Plattformen anderer Anbieter (z.B. App-Store von Apple oder GooglePlay) bezogen werden, gelten im Verhältnis zwischen den Nutzern und den Anbietern die Geschäftsbedingungen und Datenschutzhinweise der jeweiligen Plattformen.\n",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b79",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b79s0",
+      "text": "Technische Dienstleistungen",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b79s1",
+      "text": ": Wir verarbeiten die Daten unserer Kunden sowie Auftraggeber (nachfolgend einheitlich als \"Kunden“ bezeichnet), um ihnen die Auswahl, den Erwerb bzw. die Beauftragung der gewählten Leistungen oder Werke sowie verbundener Tätigkeiten als auch deren Bezahlung und Zustellung bzw. Ausführung oder Erbringung zu ermöglichen.\nDie erforderlichen Angaben sind als solche im Rahmen des Auftrags-, Bestell- bzw. vergleichbaren Vertragsschlusses gekennzeichnet und umfassen die zur Leistungserbringung und Abrechnung benötigten Angaben sowie Kontaktinformationen, um etwaige Rücksprachen halten zu können.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b80",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b80s0",
+      "text": "Verarbeitete Datenarten",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b80s1",
+      "text": ": Bestandsdaten (z.B. Namen, Adressen), Zahlungsdaten (z.B. Bankverbindungen, Rechnungen, Zahlungshistorie), Kontaktdaten (z.B. E-Mail, Telefonnummern), Vertragsdaten (z.B. Vertragsgegenstand, Laufzeit, Kundenkategorie).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b81",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b81s0",
+      "text": "Betroffene Personen",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b81s1",
+      "text": ": Interessenten, Geschäfts- und Vertragspartner.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b82",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b82s0",
+      "text": "Zwecke der Verarbeitung",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b82s1",
+      "text": ": Vertragliche Leistungen und Service, Kontaktanfragen und Kommunikation, Büro- und Organisationsverfahren, Verwaltung und Beantwortung von Anfragen.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b83",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b83s0",
+      "text": "Rechtsgrundlagen",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b83s1",
+      "text": ": Vertragserfüllung und vorvertragliche Anfragen (Art. 6 Abs. 1 S. 1 lit. b. DSGVO), Rechtliche Verpflichtung (Art. 6 Abs. 1 S. 1 lit. c. DSGVO), Berechtigte Interessen (Art. 6 Abs. 1 S. 1 lit. f. DSGVO).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b84",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b84s0",
+      "text": "Blogs und Publikationsmedien",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b85",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b85s0",
+      "text": "Wir nutzen Blogs oder vergleichbare Mittel der Onlinekommunikation und Publikation (nachfolgend \"Publikationsmedium“). Die Daten der Leser werden für die Zwecke des Publikationsmediums nur insoweit verarbeitet, als es für dessen Darstellung und die Kommunikation zwischen Autoren und Lesern oder aus Gründen der Sicherheit erforderlich ist. Im Übrigen verweisen wir auf die Informationen zur Verarbeitung der Besucher unseres Publikationsmediums im Rahmen dieser Datenschutzhinweise.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b86",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b86s0",
+      "text": "Bereitstellung des Onlineangebotes und Webhosting",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b87",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b87s0",
+      "text": "Um unser Onlineangebot sicher und effizient bereitstellen zu können, nehmen wir die Leistungen von einem oder mehreren Webhosting-Anbietern in Anspruch, von deren Servern (bzw. von ihnen verwalteten Servern) das Onlineangebot abgerufen werden kann. Zu diesen Zwecken können wir Infrastruktur- und Plattformdienstleistungen, Rechenkapazität, Speicherplatz und Datenbankdienste sowie Sicherheitsleistungen und technische Wartungsleistungen in Anspruch nehmen.\nZu den im Rahmen der Bereitstellung des Hostingangebotes verarbeiteten Daten können alle die Nutzer unseres Onlineangebotes betreffenden Angaben gehören, die im Rahmen der Nutzung und der Kommunikation anfallen. Hierzu gehören regelmäßig die IP-Adresse, die notwendig ist, um die Inhalte von Onlineangeboten an Browser ausliefern zu können, und alle innerhalb unseres Onlineangebotes oder von Webseiten getätigten Eingaben.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b88",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b88s0",
+      "text": "‍",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b88s1",
+      "text": "E-Mail-Versand und -Hosting",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b88s2",
+      "text": ": Die von uns in Anspruch genommenen Webhosting-Leistungen umfassen ebenfalls den Versand, den Empfang sowie die Speicherung von E-Mails. Zu diesen Zwecken werden die Adressen der Empfänger sowie Absender als auch weitere Informationen betreffend den E-Mailversand (z.B. die beteiligten Provider) sowie die Inhalte der jeweiligen E-Mails verarbeitet. Die vorgenannten Daten können ferner zu Zwecken der Erkennung von SPAM verarbeitet werden. Wir bitten darum, zu beachten, dass E-Mails im Internet grundsätzlich nicht verschlüsselt versendet werden. Im Regelfall werden E-Mails zwar auf dem Transportweg verschlüsselt, aber (sofern kein sogenanntes Ende-zu-Ende-Verschlüsselungsverfahren eingesetzt wird) nicht auf den Servern, von denen sie abgesendet und empfangen werden. Wir können daher für den Übertragungsweg der E-Mails zwischen dem Absender und dem Empfang auf unserem Server keine Verantwortung übernehmen.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b89",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b89s0",
+      "text": "‍",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b89s1",
+      "text": "Erhebung von Zugriffsdaten und Logfiles",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b89s2",
+      "text": ": Wir selbst (bzw. unser Webhostinganbieter) erheben Daten zu jedem Zugriff auf den Server (sogenannte Serverlogfiles). Zu den Serverlogfiles können die Adresse und Name der abgerufenen Webseiten und Dateien, Datum und Uhrzeit des Abrufs, übertragene Datenmengen, Meldung über erfolgreichen Abruf, Browsertyp nebst Version, das Betriebssystem des Nutzers, Referrer URL (die zuvor besuchte Seite) und im Regelfall IP-Adressen und der anfragende Provider gehören.\nDie Serverlogfiles können zum einen zu Zwecken der Sicherheit eingesetzt werden, z.B., um eine Überlastung der Server zu vermeiden (insbesondere im Fall von missbräuchlichen Angriffen, sogenannten DDoS-Attacken) und zum anderen, um die Auslastung der Server und ihre Stabilität sicherzustellen.\n",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b90",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b90s0",
+      "text": "Verarbeitete Datenarten",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b90s1",
+      "text": ": Inhaltsdaten (z.B. Texteingaben, Fotografien, Videos), Nutzungsdaten (z.B. besuchte Webseiten, Interesse an Inhalten, Zugriffszeiten), Meta-/Kommunikationsdaten (z.B. Geräte-Informationen, IP-Adressen).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b91",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b91s0",
+      "text": "Betroffene Personen",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b91s1",
+      "text": ": Nutzer (z.B. Webseitenbesucher, Nutzer von Onlinediensten).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b92",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b92s0",
+      "text": "Rechtsgrundlagen",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b92s1",
+      "text": ": Berechtigte Interessen (Art. 6 Abs. 1 S. 1 lit. f. DSGVO).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b93",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b93s0",
+      "text": "Onlinemarketing",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b94",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b94s0",
+      "text": "Wir verarbeiten personenbezogene Daten zu Zwecken des Onlinemarketings, worunter insbesondere die Darstellung von werbenden und sonstigen Inhalten (zusammenfassend als \"Inhalte“ bezeichnet) anhand potentieller Interessen der Nutzer sowie die Messung ihrer Effektivität fallen.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b95",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b95s0",
+      "text": "Zu diesen Zwecken werden sogenannte Nutzerprofile angelegt und in einer Datei (sogenannte \"Cookie“) gespeichert oder ähnliche Verfahren genutzt, mittels derer die für die Darstellung der vorgenannten Inhalte relevante Angaben zum Nutzer gespeichert werden. Zu diesen Angaben können z.B. betrachtete Inhalte, besuchte Webseiten, genutzte Onlinenetzwerke, aber auch Kommunikationspartner und technische Angaben, wie der verwendete Browser, das verwendete Computersystem sowie Angaben zu Nutzungszeiten gehören. Sofern Nutzer in die Erhebung ihrer Standortdaten eingewilligt haben, können auch diese verarbeitet werden.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b96",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b96s0",
+      "text": "Es werden ebenfalls die IP-Adressen der Nutzer gespeichert. Jedoch nutzen wir IP-Masking- Verfahren (d.h., Pseudonymisierung durch Kürzung der IP-Adresse) zum Schutz der Nutzer. Generell werden im Rahmen des Onlinemarketingverfahren keine Klardaten der Nutzer (wie z.B. E-Mail- Adressen oder Namen) gespeichert, sondern Pseudonyme. D.h., wir als auch die Anbieter der Onlinemarketingverfahren kennen nicht die tatsächlich Identität der Nutzer, sondern nur die in deren Profilen gespeicherten Angaben.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b97",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b97s0",
+      "text": "Die Angaben in den Profilen werden im Regelfall in den Cookies oder mittels ähnlicher Verfahren gespeichert. Diese Cookies können später generell auch auf anderen Webseiten die dasselbe Onlinemarketingverfahren einsetzen, ausgelesen und zu Zwecken der Darstellung von Inhalten analysiert als auch mit weiteren Daten ergänzt und auf dem Server des Onlinemarketingverfahrensanbieters gespeichert werden.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b98",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b98s0",
+      "text": "Ausnahmsweise können Klardaten den Profilen zugeordnet werden. Das ist der Fall, wenn die Nutzer z.B. Mitglieder eines sozialen Netzwerks sind, dessen Onlinemarketingverfahren wir einsetzen und das Netzwerk die Profile der Nutzer im den vorgenannten Angaben verbindet. Wir bitten darum, zu beachten, dass Nutzer mit den Anbietern zusätzliche Abreden, z.B. durch Einwilligung im Rahmen der Registrierung, treffen können.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b99",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b99s0",
+      "text": "Wir erhalten grundsätzlich nur Zugang zu zusammengefassten Informationen über den Erfolg unserer Werbeanzeigen. Jedoch können wir im Rahmen sogenannter Konversionsmessungen prüfen, welche unserer Onlinemarketingverfahren zu einer sogenannten Konversion geführt haben, d.h. z.B., zu einem Vertragsschluss mit uns. Die Konversionsmessung wird alleine zur Analyse des Erfolgs unserer Marketingmaßnahmen verwendet.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b100",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b100s0",
+      "text": "‍",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b100s1",
+      "text": "Hinweise zu Rechtsgrundlagen",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b100s2",
+      "text": ": Sofern wir die Nutzer um deren Einwilligung in den Einsatz der Drittanbieter bitten, ist die Rechtsgrundlage der Verarbeitung von Daten die Einwilligung. Ansonsten werden die Daten der Nutzer auf Grundlage unserer berechtigten Interessen (d.h. Interesse an effizienten, wirtschaftlichen und empfängerfreundlichen Leistungen) verarbeitet. Indiesem Zusammenhang möchten wir Sie auch auf die Informationen zur Verwendung von Cookies in dieser Datenschutzerklärung hinweisen.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b101",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b101s0",
+      "text": "Verarbeitete Datenarten",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b101s1",
+      "text": ": Nutzungsdaten (z.B. besuchte Webseiten, Interesse an Inhalten, Zugriffszeiten), Meta-/Kommunikationsdaten (z.B. Geräte-Informationen, IP-Adressen).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b102",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b102s0",
+      "text": "Betroffene Personen",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b102s1",
+      "text": ": Nutzer (z.B. Webseitenbesucher, Nutzer von Onlinediensten), Interessenten.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b103",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b103s0",
+      "text": "Zwecke der Verarbeitung",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b103s1",
+      "text": ": Tracking (z.B. interessens-/verhaltensbezogenes Profiling, Nutzung von Cookies), Remarketing, Besuchsaktionsauswertung, Interessenbasiertes und verhaltensbezogenes Marketing, Profiling (Erstellen von Nutzerprofilen), Konversionsmessung (Messung der Effektivität von Marketingmaßnahmen), Reichweitenmessung (z.B. Zugriffsstatistiken, Erkennung wiederkehrender Besucher).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b104",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b104s0",
+      "text": "Sicherheitsmaßnahmen",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b104s1",
+      "text": ": IP-Masking (Pseudonymisierung der IP-Adresse).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b105",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b105s0",
+      "text": "Rechtsgrundlagen",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b105s1",
+      "text": ": Einwilligung (Art. 6 Abs. 1 S. 1 lit. a DSGVO), Berechtigte Interessen(Art. 6 Abs. 1 S. 1 lit. f. DSGVO).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b106",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b106l0",
+      "href": "https://www.youronlinechoices.eu/"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b106l1",
+      "href": "https://www.youradchoices.ca/choices"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b106l2",
+      "href": "https://www.aboutads.info/choices"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b106l3",
+      "href": "http://optout.aboutads.info/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b106s0",
+      "text": "Widerspruchsmöglichkeit (Opt-Out)",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b106s1",
+      "text": ": Wir verweisen auf die Datenschutzhinweise der jeweiligen Anbieter und die zu den Anbietern angegebenen Widerspruchsmöglichkeiten (sog. \"Opt-Out\"). Sofern keine explizite Opt-Out-Möglichkeit angegeben wurde, besteht zum einen die Möglichkeit, dass Sie Cookies in den Einstellungen Ihres Browsers abschalten. Hierdurch können jedoch Funktionen unseres Onlineangebotes eingeschränkt werden. Wir empfehlen daher zusätzlich die folgenden Opt-Out-Möglichkeiten, die zusammenfassend auf jeweilige Gebiete gerichtet angeboten werden:\na) Europa: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b106s4",
+      "text": "https://www.youronlinechoices.eu\n‍",
+      "marks": [
+       "datenschutz-rt2b106l0"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b106s7",
+      "text": "b) Kanada: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b106s8",
+      "text": "https://www.youradchoices.ca/choices\n‍",
+      "marks": [
+       "datenschutz-rt2b106l1"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b106s11",
+      "text": "c) USA:",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b106s12",
+      "text": " https://www.aboutads.info/choices\n‍",
+      "marks": [
+       "datenschutz-rt2b106l2"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b106s15",
+      "text": "d) Gebietsübergreifend: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b106s16",
+      "text": "http://optout.aboutads.info",
+      "marks": [
+       "datenschutz-rt2b106l3"
+      ]
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b107",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b107s0",
+      "text": "\n",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b107s1",
+      "text": "Eingesetzte Dienste und Diensteanbieter:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b107s2",
+      "text": "\n",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b108",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b108l0",
+      "href": "https://marketingplatform.google.com/intl/de/about/analytics/"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b108l1",
+      "href": "https://policies.google.com/privacy"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b108l2",
+      "href": "https://www.privacyshield.gov/participant?id=a2zt000000001L5AAI&status=Active"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b108l3",
+      "href": "http://tools.google.com/dlpage/gaoptout?hl=de"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b108l4",
+      "href": "https://adssettings.google.com/authenticated"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b108s0",
+      "text": "Google Analytics",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b108s1",
+      "text": ": Onlinemarketing und Webanalyse; Dienstanbieter: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, Mutterunternehmen: Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA;\nWebsite:",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b108s4",
+      "text": "https://marketingplatform.google.com/intl/de/about/analytics/",
+      "marks": [
+       "datenschutz-rt2b108l0"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b108s5",
+      "text": " Datenschutzerklärung:",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b108s6",
+      "text": "https://policies.google.com/privacy",
+      "marks": [
+       "datenschutz-rt2b108l1"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b108s7",
+      "text": "\nPrivacy Shield (Gewährleistung Datenschutzniveau bei Verarbeitung von Daten in den USA):",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b108s9",
+      "text": "https://www.privacyshield.gov/participant?id=a2zt000000001L5AAI&status=Active;",
+      "marks": [
+       "datenschutz-rt2b108l2"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b108s10",
+      "text": " Widerspruchsmöglichkeit (Opt-Out): Opt-Out-Plugin: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b108s11",
+      "text": "http://tools.google.com/dlpage/gaoptout?hl=de",
+      "marks": [
+       "datenschutz-rt2b108l3"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b108s12",
+      "text": ", Einstellungen für die Darstellung von Werbeeinblendungend: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b108s13",
+      "text": "https://adssettings.google.com/authenticated.",
+      "marks": [
+       "datenschutz-rt2b108l4"
+      ]
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b109",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b109s0",
+      "text": "Präsenzen in sozialen Netzwerken",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b110",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b110s0",
+      "text": "Wir unterhalten Onlinepräsenzen innerhalb sozialer Netzwerke, um mit den dort aktiven Nutzern zu kommunizieren oder um dort Informationen über uns anzubieten.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b111",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b111s0",
+      "text": "Wir weisen darauf hin, dass dabei Daten der Nutzer außerhalb des Raumes der Europäischen Union verarbeitet werden können. Hierdurch können sich für die Nutzer Risiken ergeben, weil so z.B. die Durchsetzung der Rechte der Nutzer erschwert werden könnte. Im Hinblick auf US-Anbieter, die unter dem Privacy-Shield zertifiziert sind oder vergleichbare Garantien eines sicheren Datenschutzniveaus bieten, weisen wir darauf hin, dass sie sich damit verpflichten, die Datenschutzstandards der EU einzuhalten.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b112",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b112s0",
+      "text": "Ferner werden die Daten der Nutzer innerhalb sozialer Netzwerke im Regelfall für Marktforschungs- und Werbezwecke verarbeitet. So können z.B. anhand des Nutzungsverhaltens und sich daraus ergebender Interessen der Nutzer Nutzungsprofile erstellt werden. Die Nutzungsprofile können wiederum verwendet werden, um z.B. Werbeanzeigen innerhalb und außerhalb der Netzwerke zu schalten, die mutmaßlich den Interessen der Nutzer entsprechen. Zu diesen Zwecken werden im Regelfall Cookies auf den Rechnern der Nutzer gespeichert, in denen das Nutzungsverhalten und die Interessen der Nutzer gespeichert werden. Ferner können in den Nutzungsprofilen auch Daten unabhängig der von den Nutzern verwendeten Geräte gespeichert werden (insbesondere, wenn die Nutzer Mitglieder der jeweiligen Plattformen sind und bei diesen eingeloggt sind).",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b113",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b113s0",
+      "text": "Für eine detaillierte Darstellung der jeweiligen Verarbeitungsformen und der Widerspruchsmöglichkeiten (Opt-Out) verweisen wir auf die Datenschutzerklärungen und Angaben der Betreiber der jeweiligen Netzwerke.\nAuch im Fall von Auskunftsanfragen und der Geltendmachung von Betroffenenrechten weisen wir darauf hin, dass diese am effektivsten bei den Anbietern geltend gemacht werden können. Nur die Anbieter haben jeweils Zugriff auf die Daten der Nutzer und können direkt entsprechende Maßnahmen ergreifen und Auskünfte geben. Sollten Sie dennoch Hilfe benötigen, dann können Sie sich an uns wenden.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b114",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b114s0",
+      "text": "Verarbeitete Datenarten",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b114s1",
+      "text": ": Bestandsdaten (z.B. Namen, Adressen), Kontaktdaten (z.B. E-Mail, Telefonnummern), Inhaltsdaten (z.B. Texteingaben, Fotografien, Videos), Nutzungsdaten (z.B. besuchte Webseiten, Interesse an Inhalten, Zugriffszeiten), Meta-/Kommunikationsdaten (z.B. Geräte-Informationen, IP-Adressen).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b115",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b115s0",
+      "text": "Betroffene Personen",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b115s1",
+      "text": ": Nutzer (z.B. Webseitenbesucher, Nutzer von Onlinediensten).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b116",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b116s0",
+      "text": "Zwecke der Verarbeitung",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b116s1",
+      "text": ": Kontaktanfragen und Kommunikation, Tracking (z.B. interessens- /verhaltensbezogenes Profiling, Nutzung von Cookies), Remarketing, Reichweitenmessung (z.B. Zugriffsstatistiken, Erkennung wiederkehrender Besucher).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b117",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b117s0",
+      "text": "Rechtsgrundlagen",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b117s1",
+      "text": ": Berechtigte Interessen (Art. 6 Abs. 1 S. 1 lit. f. DSGVO).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b118",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b118s0",
+      "text": "\n",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b118s1",
+      "text": "Eingesetzte Dienste und Diensteanbieter",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b118s2",
+      "text": ":\n",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b119",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b119l0",
+      "href": "https://www.instagram.com/"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b119l1",
+      "href": "http://instagram.com/about/legal/privacy"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b119s0",
+      "text": "Instagram",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b119s1",
+      "text": " : Soziales Netzwerk; Dienstanbieter: Instagram Inc., 1601 Willow Road, Menlo Park, CA, 94025, USA; Website: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b119s2",
+      "text": "https://www.instagram.com;",
+      "marks": [
+       "datenschutz-rt2b119l0"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b119s3",
+      "text": " Datenschutzerklärung: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b119s4",
+      "text": "http://instagram.com/about/legal/privacy.",
+      "marks": [
+       "datenschutz-rt2b119l1"
+      ]
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b120",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b120l0",
+      "href": "https://www.facebook.com/"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b120l1",
+      "href": "https://www.facebook.com/about/privacy"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b120l2",
+      "href": "https://www.privacyshield.gov/participant?id=a2zt0000000GnywAAC&status=Active"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b120l3",
+      "href": "https://www.facebook.com/settings?tab=ads"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b120l4",
+      "href": "https://www.facebook.com/legal/terms/page_controller_addendum"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b120l5",
+      "href": "https://www.facebook.com/legal/terms/information_about_page_insights_data"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b120s0",
+      "text": "Facebook: Soziales Netzwerk; Dienstanbieter",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b120s1",
+      "text": ": Facebook Ireland Ltd., 4 Grand Canal Square, Grand Canal Harbour, Dublin 2, Irland, Mutterunternehmen: Facebook, 1 Hacker Way, Menlo Park, CA 94025, USA; Website: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b120s2",
+      "text": "https://www.facebook.com",
+      "marks": [
+       "datenschutz-rt2b120l0"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b120s3",
+      "text": " Datenschutzerklärung: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b120s4",
+      "text": "https://www.facebook.com/about/privacy;",
+      "marks": [
+       "datenschutz-rt2b120l1"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b120s5",
+      "text": " Privacy Shield (Gewährleistung Datenschutzniveau bei Verarbeitung von Daten in den USA): ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b120s6",
+      "text": "https://www.privacyshield.gov/participant?id=a2zt0000000GnywAAC&status=Active;",
+      "marks": [
+       "datenschutz-rt2b120l2"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b120s7",
+      "text": " Widerspruchsmöglichkeit (Opt-Out): Einstellungen für Werbeanzeigen: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b120s8",
+      "text": "https://www.facebook.com/settings?tab=ads;",
+      "marks": [
+       "datenschutz-rt2b120l3"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b120s9",
+      "text": " Zusätzliche Hinweise zum Datenschutz: Vereinbarung über gemeinsame Verarbeitung personenbezogener Daten auf Facebook-Seiten: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b120s10",
+      "text": "https://www.facebook.com/legal/terms/page_controller_addendum",
+      "marks": [
+       "datenschutz-rt2b120l4"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b120s11",
+      "text": ", Datenschutzhinweise für Facebook-Seiten: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b120s12",
+      "text": "https://www.facebook.com/legal/terms/information_about_page_insights_data.",
+      "marks": [
+       "datenschutz-rt2b120l5"
+      ]
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b121",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b121l0",
+      "href": "https://twitter.com/de/privacy"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b121l1",
+      "href": "https://twitter.com/personalization"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b121l2",
+      "href": "https://www.privacyshield.gov/participant?id=a2zt0000000TORzAAO&status=Active"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b121s0",
+      "text": "Twitter: Soziales Netzwerk; Dienstanbieter: Twitter Inc., 1355 Market Street, Suite 900, San Francisco, CA 94103, USA; Datenschutzerklärung: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b121s1",
+      "text": "https://twitter.com/de/privacy",
+      "marks": [
+       "datenschutz-rt2b121l0"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b121s2",
+      "text": ", (Einstellungen) ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b121s3",
+      "text": "https://twitter.com/personalization",
+      "marks": [
+       "datenschutz-rt2b121l1"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b121s4",
+      "text": "; Privacy Shield (Gewährleistung Datenschutzniveau bei Verarbeitung von Daten in den USA):",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b121s5",
+      "text": "https://www.privacyshield.gov/participant?id=a2zt0000000TORzAAO&status=Active.",
+      "marks": [
+       "datenschutz-rt2b121l2"
+      ]
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b122",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b122s0",
+      "text": "Plugins und eingebettete Funktionen sowie Inhalte",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b123",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b123s0",
+      "text": "Wir binden in unser Onlineangebot Funktions- und Inhaltselemente ein, die von den Servern ihrer jeweiligen Anbieter (nachfolgend bezeichnet als \"Drittanbieter”) bezogen werden. Dabei kann es sich zum Beispiel um Grafiken, Videos oder Social-Media-Schaltflächen sowie Beiträge handeln (nachfolgend einheitlich bezeichnet als \"Inhalte”).\nDie Einbindung setzt immer voraus, dass die Drittanbieter dieser Inhalte die IP-Adresse der Nutzer verarbeiten, da sie ohne die IP-Adresse die Inhalte nicht an deren Browser senden könnten. Die IP- Adresse ist damit für die Darstellung dieser Inhalte oder Funktionen erforderlich. Wir bemühen uns, nur solche Inhalte zu verwenden, deren jeweilige Anbieter die IP-Adresse lediglich zur Auslieferung der Inhalte verwenden. Drittanbieter können ferner sogenannte Pixel-Tags (unsichtbare Grafiken, auch als 'Web Beacons' bezeichnet) für statistische oder Marketingzwecke verwenden. Durch die 'Pixel-Tags' können Informationen, wie der Besucherverkehr auf den Seiten dieser Webseite, ausgewertet werden. Die pseudonymen Informationen können ferner in Cookies auf dem Gerät der Nutzer gespeichert werden und unter anderem technische Informationen zum Browser und zum Betriebssystem, zu verweisenden Webseiten, zur Besuchszeit sowie weitere Angaben zur Nutzung unseres Onlineangebotes enthalten als auch mit solchen Informationen aus anderen Quellen verbunden werden.\nHinweise zu Rechtsgrundlagen: Sofern wir die Nutzer um deren Einwilligung in den Einsatz der Drittanbieter bitten, ist die Rechtsgrundlage der Verarbeitung von Daten die Einwilligung. Ansonsten werden die Daten der Nutzer auf Grundlage unserer berechtigten Interessen (d.h. Interesse an effizienten, wirtschaftlichen und empfängerfreundlichen Leistungen) verarbeitet. In diesem Zusammenhang möchten wir Sie auch auf die Informationen zur Verwendung von Cookies in dieser Datenschutzerklärung hinweisen.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b124",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b124s0",
+      "text": "Verarbeitete Datenarten",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b124s1",
+      "text": ": Nutzungsdaten (z.B. besuchte Webseiten, Interesse an Inhalten, Zugriffszeiten), Meta-/Kommunikationsdaten (z.B. Geräte-Informationen, IP-Adressen), Kontaktdaten (z.B. E-Mail, Telefonnummern), Inhaltsdaten (z.B. Texteingaben, Fotografien, Videos).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b125",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b125s0",
+      "text": "Betroffene Personen",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b125s1",
+      "text": ": Nutzer (z.B. Webseitenbesucher, Nutzer von Onlinediensten), Kommunikationspartner.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b126",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b126s0",
+      "text": "Zwecke der Verarbeitung",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b126s1",
+      "text": ": Bereitstellung unseres Onlineangebotes und Nutzerfreundlichkeit, Vertragliche Leistungen und Service, Kontaktanfragen und Kommunikation, Direktmarketing (z.B. per E-Mail oder postalisch), Tracking (z.B. interessens- /verhaltensbezogenes Profiling, Nutzung von Cookies), Interessenbasiertes und verhaltensbezogenes Marketing, Profiling (Erstellen von Nutzerprofilen).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b127",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b127s0",
+      "text": "Rechtsgrundlagen",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b127s1",
+      "text": ": Berechtigte Interessen (Art. 6 Abs. 1 S. 1 lit. f. DSGVO), Einwilligung (Art. 6 Abs. 1 S. 1 lit. a DSGVO).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b128",
+    "style": "h6",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b128s0",
+      "text": "\nEingesetzte Dienste und Diensteanbieter:\n",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b129",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b129l0",
+      "href": "https://fonts.google.com/"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b129l1",
+      "href": "https://policies.google.com/privacy"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b129s0",
+      "text": "Google Fonts",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b129s1",
+      "text": ": Wir binden die Schriftarten (\"Google Fonts“) des Anbieters Google ein, wobei die Daten der Nutzer allein zu Zwecken der Darstellung der Schriftarten im Browser der Nutzer verwendet werden. Die Einbindung erfolgt auf Grundlage unserer berechtigten Interessen an einer technisch sicheren, wartungsfreien und effizienten Nutzung von Schriftarten, deren einheitlicher Darstellung sowie unter Berücksichtigung möglicher lizenzrechtlicher Restriktionen für deren Einbindung. Dienstanbieter: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, Mutterunternehmen: Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA; Website: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b129s2",
+      "text": "https://fonts.google.com/;",
+      "marks": [
+       "datenschutz-rt2b129l0"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b129s3",
+      "text": " Datenschutzerklärung: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b129s4",
+      "text": "https://policies.google.com/privacy;",
+      "marks": [
+       "datenschutz-rt2b129l1"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b129s5",
+      "text": " Privacy Shield (Gewährleistung Datenschutzniveau bei Verarbeitung von Daten in den USA): https://www.privacyshield.gov/participant?id=a2zt0000000TRkEAAW&status=Active.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b130",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b130l0",
+      "href": "https://vimeo.com/"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b130l1",
+      "href": "https://vimeo.com/privacy"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b130l2",
+      "href": "https://policies.google.com/privacy"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b130l3",
+      "href": "http://tools.google.com/dlpage/gaoptout?hl=de"
+     },
+     {
+      "_type": "link",
+      "_key": "datenschutz-rt2b130l4",
+      "href": "https://adssettings.google.com/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b130s0",
+      "text": "Vimeo: Vimeo - Video-Plattform; Dienstanbieter: Vimeo Inc., Attention: Legal Department, 555 West 18th Street New York, New York 10011, USA; Website: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b130s1",
+      "text": "https://vimeo.com;",
+      "marks": [
+       "datenschutz-rt2b130l0"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b130s2",
+      "text": " Datenschutzerklärung: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b130s3",
+      "text": "https://vimeo.com/privacy;",
+      "marks": [
+       "datenschutz-rt2b130l1"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b130s4",
+      "text": " Widerspruchsmöglichkeit (Opt-Out): Wir weisen darauf hin, dass Vimeo Google Analytics einsetzen kann und verweisen hierzu auf die Datenschutzerklärung (",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b130s5",
+      "text": "https://policies.google.com/privacy",
+      "marks": [
+       "datenschutz-rt2b130l2"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b130s6",
+      "text": ") sowie die Opt-Out-Möglichkeiten für Google-Analytics (",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b130s7",
+      "text": "http://tools.google.com/dlpage/gaoptout?hl=de'",
+      "marks": [
+       "datenschutz-rt2b130l3"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b130s8",
+      "text": ") oder die Einstellungen von Google für die Datennutzung zu Marketingzwecken (",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b130s9",
+      "text": "https://adssettings.google.com/",
+      "marks": [
+       "datenschutz-rt2b130l4"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b130s10",
+      "text": ")..",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b131",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b131s0",
+      "text": "Löschung von Daten",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b132",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b132s0",
+      "text": "Die von uns verarbeiteten Daten werden nach Maßgabe der gesetzlichen Vorgaben gelöscht, sobald deren zur Verarbeitung erlaubten Einwilligungen widerrufen werden oder sonstige Erlaubnisse entfallen (z.B., wenn der Zweck der Verarbeitung dieser Daten entfallen ist oder sie für den Zweck nicht erforderlich sind).Sofern die Daten nicht gelöscht werden, weil sie für andere und gesetzlich zulässige Zwecke erforderlich sind, wird deren Verarbeitung auf diese Zwecke beschränkt. D.h., die Daten werden gesperrt und nicht für andere Zwecke verarbeitet. Das gilt z.B. für Daten, die aus handels- oder steuerrechtlichen Gründen aufbewahrt werden müssen oder deren Speicherung zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen oder zum Schutz der Rechte einer anderen natürlichen oder juristischen Person erforderlich ist.\nWeitere Hinweise zu der Löschung von personenbezogenen Daten können ferner im Rahmen der einzelnen Datenschutzhinweise dieser Datenschutzerklärung erfolgen.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b133",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b133s0",
+      "text": "Änderung und Aktualisierung der Datenschutzerklärung",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b134",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b134s0",
+      "text": "Wir bitten Sie, sich regelmäßig über den Inhalt unserer Datenschutzerklärung zu informieren. Wir passen die Datenschutzerklärung an, sobald die Änderungen der von uns durchgeführten Datenverarbeitungen dies erforderlich machen. Wir informieren Sie, sobald durch die Änderungen eine Mitwirkungshandlung Ihrerseits (z.B. Einwilligung) oder eine sonstige individuelle Benachrichtigung erforderlich wird.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b135",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b135s0",
+      "text": "Rechte der betroffenen Personen",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b136",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b136s0",
+      "text": "Ihnen stehen als Betroffene nach der DSGVO verschiedene Rechte zu, die sich insbesondere aus Art. 15 bis 18 und 21 DS-GVO ergeben:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b137",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b137s0",
+      "text": "Widerspruchsrecht: Sie haben das Recht, aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit gegen die Verarbeitung der Sie betreffenden personenbezogenen Daten, die aufgrund von Art. 6 Abs. 1 lit. e oder f DSGVO erfolgt, Widerspruch einzulegen; dies gilt auch für ein auf diese Bestimmungen gestütztes Profiling. Werden die Sie betreffenden personenbezogenen Daten verarbeitet, um Direktwerbung zu betreiben, haben Sie das Recht, jederzeit Widerspruch gegen die Verarbeitung der Sie betreffenden personenbezogenen Daten zum Zwecke derartiger Werbung einzulegen; dies gilt auch für das Profiling, soweit es mit solcher Direktwerbung in Verbindung steht.",
+      "marks": [
+       "strong"
+      ]
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b138",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b138s0",
+      "text": "Widerrufsrecht bei Einwilligungen",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b138s1",
+      "text": ": Sie haben das Recht, erteilte Einwilligungen jederzeit zu widerrufen.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b139",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b139s0",
+      "text": "Auskunftsrecht",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b139s1",
+      "text": ": Sie haben das Recht, eine Bestätigung darüber zu verlangen, ob betreffende Daten verarbeitet werden und auf Auskunft über diese Daten sowie auf weitere Informationen und Kopie der Daten entsprechend den gesetzlichen Vorgaben.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b140",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b140s0",
+      "text": "Recht auf Berichtigung",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b140s1",
+      "text": ": Sie haben entsprechend den gesetzlichen Vorgaben das Recht, die Vervollständigung der Sie betreffenden Daten oder die Berichtigung der Sie betreffenden unrichtigen Daten zu verlangen.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b141",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b141s0",
+      "text": "Recht auf Löschung und Einschränkung der Verarbeitung",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b141s1",
+      "text": ": Sie haben nach Maßgabe der gesetzlichen Vorgaben das Recht, zu verlangen, dass Sie betreffende Daten unverzüglich gelöscht werden, bzw. alternativ nach Maßgabe der gesetzlichen Vorgaben eine Einschränkung der Verarbeitung der Daten zu verlangen.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b142",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b142s0",
+      "text": "Recht auf Datenübertragbarkeit",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b142s1",
+      "text": ": Sie haben das Recht, Sie betreffende Daten, die Sie uns bereitgestellt haben, nach Maßgabe der gesetzlichen Vorgaben in einem strukturierten, gängigen und maschinenlesbaren Format zu erhalten oder deren Übermittlung an einen anderen Verantwortlichen zu fordern.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b143",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b143s0",
+      "text": "Beschwerde bei Aufsichtsbehörde",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b143s1",
+      "text": ": Sie haben ferner nach Maßgabe der gesetzlichen Vorgaben das Recht, bei einer Aufsichtsbehörde, insbesondere in dem Mitgliedstaat Ihres gewöhnlichen Aufenthaltsorts, Ihres Arbeitsplatzes oder des Orts des mutmaßlichen Verstoßes, wenn Sie der Ansicht sind, dass die Verarbeitung der Sie betreffenden personenbezogenen Daten gegen die DSGVO verstößt.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b144",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b144s0",
+      "text": "Begriffsdefinitionen",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b145",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b145s0",
+      "text": "In diesem Abschnitt erhalten Sie eine Übersicht über die in dieser Datenschutzerklärung verwendeten Begrifflichkeiten. Viele der Begriffe sind dem Gesetz entnommen und vor allem im Art. 4 DSGVO definiert. Die gesetzlichen Definitionen sind verbindlich. Die nachfolgenden Erläuterungen sollen dagegen vor allem dem Verständnis dienen. Die Begriffe sind alphabetisch sortiert.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b146",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b146s0",
+      "text": "Besuchsaktionsauswertung",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b146s1",
+      "text": ": \"Besuchsaktionsauswertung” (englisch \"Conversion Tracking”) bezeichnet ein Verfahren, mit dem die Wirksamkeit von Marketingmaßnahmen festgestellt werden kann. Dazu wird im Regelfall ein Cookie auf den Geräten der Nutzer innerhalb der Webseiten, auf denen die Marketingmaßnahmen erfolgen, gespeichert und dann erneut auf der Zielwebseite abgerufen. Beispielsweise können wir so nachvollziehen, ob die von uns auf anderen Webseiten geschalteten Anzeigen erfolgreich waren).",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b147",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b147s0",
+      "text": "IP-Masking",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b147s1",
+      "text": ": Als \"IP-Masking” wird eine Methode bezeichnet, bei der das letzte Oktett, d.h., die letzten beiden Zahlen einer IP-Adresse, gelöscht wird, damit die IP-Adresse nicht mehr der eindeutigen Identifizierung einer Person dienen kann. Daher ist das IP-Masking ein Mittel zur Pseudonymisierung von Verarbeitungsverfahren, insbesondere im Onlinemarketing",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b148",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b148s0",
+      "text": "Interessenbasiertes und verhaltensbezogenes Marketing",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b148s1",
+      "text": ": Von interessens- und/oder verhaltensbezogenem Marketing spricht man, wenn potentielle Interessen von Nutzern an Anzeigen und sonstigen Inhalten möglichst genau vorbestimmt werden. Dies geschieht anhand von Angaben zu deren Vorverhalten (z.B. Aufsuchen von bestimmten Webseiten und Verweilen auf diesen, Kaufverhaltens oder Interaktion mit anderen Nutzern), die in einem sogenannten Profil gespeichert werden. Zu diesen Zwecken werden im Regelfall Cookies eingesetzt.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b149",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b149s0",
+      "text": "Konversionsmessung",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b149s1",
+      "text": ": Die Konversionsmessung ist ein Verfahren, mit dem die Wirksamkeit von Marketingmaßnahmen festgestellt werden kann. Dazu wird im Regelfall ein Cookie auf den Geräten der Nutzer innerhalb der Webseiten, auf denen die Marketingmaßnahmen erfolgen, gespeichert und dann erneut auf der Zielwebseite abgerufen. Beispielsweise können wir so nachvollziehen, ob die von uns auf anderen Webseiten geschalteten Anzeigen erfolgreich waren.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b150",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b150s0",
+      "text": "Personenbezogene Daten",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b150s1",
+      "text": ": \"Personenbezogene Daten“ sind alle Informationen, die sich auf eine identifizierte oder identifizierbare natürliche Person (im Folgenden \"betroffene Person“) beziehen; als identifizierbar wird eine natürliche Person angesehen, die direkt oder indirekt, insbesondere mittels Zuordnung zu einer Kennung wie einem Namen, zu einer Kennnummer, zu Standortdaten, zu einer Online-Kennung (z.B. Cookie) oder zu einem oder mehreren besonderen Merkmalen identifiziert werden kann, die Ausdruck der physischen, physiologischen, genetischen, psychischen, wirtschaftlichen, kulturellen oder sozialen Identität dieser natürlichen Person sind.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b151",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b151s0",
+      "text": "Profiling",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b151s1",
+      "text": ": Als \"Profiling” wird jede Art der automatisierten Verarbeitung personenbezogener Daten bezeichnet, die darin besteht, dass diese personenbezogenen Daten verwendet werden, um bestimmte persönliche Aspekte, die sich auf eine natürliche Person beziehen (je nach Art des Profilings gehören dazu Informationen betreffend das Alter, das Geschlecht, Standortdaten und Bewegungsdaten, Interaktion mit Webseiten und deren Inhalten, Einkaufsverhalten, soziale Interaktionen mit anderen Menschen) zu analysieren, zu bewerten oder, um sie vorherzusagen (z.B. die Interessen an bestimmten Inhalten oder Produkten, das Klickverhalten auf einer Webseite oder den Aufenthaltsort). Zu Zwecken des Profilings werden häufig Cookies und Web-Beacons eingesetzt.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b152",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b152s0",
+      "text": "Reichweitenmessung",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b152s1",
+      "text": ": Die Reichweitenmessung (auch als Web Analytics bezeichnet) dient der Auswertung der Besucherströme eines Onlineangebotes und kann das Verhalten oder Interessen der Besucher an bestimmten Informationen, wie z.B. Inhalten von Webseiten, umfassen. Mit Hilfe der Reichweitenanalyse können Webseiteninhaber z.B. erkennen, zu welcher Zeit Besucher ihre Webseite besuchen und für welche Inhalte sie sich interessieren. Dadurch können sie z.B. die Inhalte der Webseite besser an die Bedürfnisse ihrer Besucher anpassen. Zu Zwecken der Reichweitenanalyse werden häufig pseudonyme Cookies und Web- Beacons eingesetzt, um wiederkehrende Besucher zu erkennen und so genauere Analysen zur Nutzung eines Onlineangebotes zu erhalten.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b153",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b153s0",
+      "text": "Remarketing",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b153s1",
+      "text": ": Vom \"Remarketing“ bzw. \"Retargeting“ spricht man, wenn z.B. zu Werbezwecken vermerkt wird, für welche Produkte sich ein Nutzer auf einer Webseite interessiert hat, um den Nutzer auf anderen Webseiten an diese Produkte, z.B. in Werbeanzeigen, zu erinnern.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b154",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b154s0",
+      "text": "Tracking",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b154s1",
+      "text": ": Vom \"Tracking“ spricht man, wenn das Verhalten von Nutzern über mehrere Onlineangebote hinweg nachvollzogen werden kann. Im Regelfall werden im Hinblick auf die genutzten Onlineangebote Verhaltens- und Interessensinformationen in Cookies oder auf Servern der Anbieter der Trackingtechnologien gespeichert (sogenanntes Profiling). Diese Informationen können anschließend z.B. eingesetzt werden, um den Nutzern Werbeanzeigen anzuzeigen, die voraussichtlich deren Interessen entsprechen.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b155",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b155s0",
+      "text": "Verantwortlicher",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b155s1",
+      "text": ": Als \"Verantwortlicher“ wird die natürliche oder juristische Person, Behörde, Einrichtung oder andere Stelle, die allein oder gemeinsam mit anderen über die Zwecke und Mittel der Verarbeitung von personenbezogenen Daten entscheidet, bezeichnet.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b156",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b156s0",
+      "text": "Verarbeitung",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b156s1",
+      "text": ": \"Verarbeitung” ist jeder mit oder ohne Hilfe automatisierter Verfahren ausgeführte Vorgang oder jede solche Vorgangsreihe im Zusammenhang mit personenbezogenen Daten. Der Begriff reicht weit und umfasst praktisch jeden Umgang mit Daten, sei es das Erheben, das Auswerten, das Speichern, das Übermitteln oder das Löschen.",
+      "marks": []
+     }
+    ],
+    "listItem": "bullet",
+    "level": 1
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b157",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b157s0",
+      "text": "Datenschutzinformationen für Bewerber",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b158",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b158s0",
+      "text": "Information zum Datenschutz über unsere Verarbeitung von Mitarbeiterdaten nach Art. 13, 14 und 21 der Datenschutz-Grundverordnung (DSGVO).Liebe*r Bewerber*in,\n\nwir freuen uns über euer Interesse an unserem Unternehmen. Gemäß den Vorgaben der Art. 13, 14 und 21 der Datenschutz-Grundverordnung (DSGVO) informieren wir euch hiermit über die Verarbeitung der von euch im Rahmen des Bewerbungsprozesses übermittelten sowie ggf. von uns erhobenen personenbezogenen Daten sowie eure diesbezüglichen datenschutzrechtlichen Rechte. Um zu gewährleisten, dass ihr in vollem Umfang über die Verarbeitung eurer personenbezogenen Daten im Rahmen des Bewerbungsprozesses informiert seid, nehmt bitte nachstehende Informationen zur Kenntnis.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b159",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b159s0",
+      "text": "Verantwortliche stelle im Sinne des Datenschutzrechts",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b160",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b160s0",
+      "text": "the peak lab. GmbH & Co. KG\nSascha Derschewsky\nHeiligengeiststraße 6-8\n26121 Oldenburg\nVertretungsberechtigte Personen: Sascha Derschewsky, Jens Läkamp\nE-Mail-Adresse: hello@thepeaklab.com\nTelefon: +49 441 998726-0\n",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b161",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b161s0",
+      "text": "KONTAKTDATEN UNSERES DATENSCHUTZ-BEAUFTRAGTEN",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b162",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b162s0",
+      "text": "Ingenieurbüro Derschewsky GbR\nNicolas Derschewsky\nAlpenrosenweg 4\n26127 Oldenburg\nE-Mail-Adresse: datenschutz@ib-derschewsky.de\nTelefon: +49 175 5272918",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b163",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b163s0",
+      "text": "ZWECKE UND RECHTSGRUNDLAGEN DER VERARBEITUNG",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b164",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b164s0",
+      "text": "Wir verarbeiten Eure personenbezogenen Daten im Einklang mit den Bestimmungen der europäischen Datenschutz-Grundverordnung (DSGVO) und dem Bundesdatenschutzgesetz (BDSG), soweit dies für die Entscheidung über die Begründung eines Beschäftigungsverhältnisses mit uns erforderlich ist. Rechtsgrundlage ist dabei Art. 88 DSGVO i. V. m. § 26 BDSG für Zwecke des Beschäftigungsverhältnisses erforderlich ist.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b165",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b165s0",
+      "text": "Weiterhin können wir personenbezogene Daten von euch verarbeiten, sofern dies zur Erfüllung rechtlicher Verpflichtungen (Art. 6 Abs. 1 lit. c DSGVO) oder zur Abwehr und Geltendmachung von Rechtsansprüchen aus dem Beschäftigungsverhältnis erforderlich ist. Rechtsgrundlage ist dabei Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse ist beispielsweise eine Beweispflicht in einem Verfahren nach dem Allgemeinen Gleichbehandlungsgesetz (AGG).",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b166",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b166s0",
+      "text": "Erteilt ihr uns eine ausdrückliche Einwilligung zur Verarbeitung von personenbezogenen Daten für bestimmte Zwecke, ist die Rechtmäßigkeit dieser Verarbeitung auf Basis Ihrer Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO gegeben. Eine erteilte Einwilligung kann jederzeit mit Wirkung für die Zukunft widerrufen werden (s. Ziffer 9 dieser Datenschutzinformation).",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b167",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b167s0",
+      "text": "Kommt es zu einem Beschäftigungsverhältnis zwischen euch und uns, können wir gemäß Art. 88 DSGVO i. V. m. § 26 BDSG die bereits von euch erhaltenen personenbezogenen Daten für Zwecke des Beschäftigungsverhältnisses weiterverarbeiten, soweit dies für die Durchführung oder Beendigung des Beschäftigungsverhältnisses oder zur Ausübung bzw. Erfüllung der sich aus einem Gesetz oder einem Tarifvertrag, einer Betriebs- oder Dienstvereinbarung (Kollektivvereinbarung) ergebenden Rechte und Pflichten der Interessenvertretung der Beschäftigten erforderlich ist.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b168",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b168s0",
+      "text": "KATEGORIEN PERSONENBEZOGENER DATEN",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b169",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b169s0",
+      "text": "Wir verarbeiten nur solche Daten, die im Zusammenhang mit eurer Bewerbung stehen. Dies können allgemeine Daten zu eurer Person (Name, Anschrift, Kontaktdaten etc.), Angaben zu eurer beruflichen Qualifikation und Schulausbildung, Angaben zur beruflichen Weiterbildung sowie ggf. weitere Daten sein, die Ihr uns im Zusammenhang mit eurer Bewerbung übermittelt.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b170",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b170s0",
+      "text": "QUELLEN DER DATEN",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b171",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b171s0",
+      "text": "Wir verarbeiten personenbezogene Daten, die wir im Rahmen der Kontaktaufnahme bzw. eurer Bewerbung von euch postalisch oder per E-Mail erhalten haben.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b172",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b172s0",
+      "text": "EMPFÄNGER DER DATEN",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b173",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b173s0",
+      "text": "Wir geben eure personenbezogenen Daten innerhalb unseres Unternehmens ausschließlich an die Bereiche und Personen weiter, die diese Daten zur Erfüllung der vertraglichen und gesetzlichen Pflichten bzw. zur Umsetzung unseres berechtigten Interesses benötigen.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b174",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b174s0",
+      "text": "Die im Rahmen der Bewerbung erhobenen Daten werden per TLS-Verschlüsselung übertragen und in einer Datenbank gespeichert. Diese Datenbank wird von der Personio GmbH, welche eine Personalverwaltungs- und Bewerbermanagement-Software anbietet (https://www.personio.de/impressum/), betrieben. Personio ist in diesem Zusammenhang unser Auftragsverarbeiter nach Art. 28 DS-GVO. Die Grundlage für die Verarbeitung ist hierbei ein Vertrag zur Auftragsverarbeitung zwischen uns als verantwortliche Stelle und Personio.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b175",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b175s0",
+      "text": "Eine Datenweitergabe an Empfänger außerhalb des Unternehmens erfolgt ansonsten nur, soweit gesetzliche Bestimmungen dies erlauben oder gebieten, die Weitergabe zur Abwicklung und somit zur Erfüllung des Beschäftigungsvertrages erforderlich ist, uns eure Einwilligung vorliegt.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b176",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b176s0",
+      "text": "ÜBERMITTLUNG AN EIN DRITTLAND",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b177",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b177s0",
+      "text": "Eine Übermittlung in ein Drittland ist nicht beabsichtigt.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b178",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b178s0",
+      "text": "DAUER DER DATENSPEICHERUNG",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b179",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b179s0",
+      "text": "Wir speichern eure personenbezogenen Daten, solange dies für die Entscheidung über eure Bewerbung erforderlich ist. Eure personenbezogenen Daten bzw. Bewerbungsunterlagen werden spätestens sechs Monate nach Beendigung des Bewerbungsverfahrens (z. B. der Bekanntgabe der Absageentscheidung) gelöscht, sofern nicht eine längere Speicherung rechtlich erforderlich oder zulässig ist. Wir speichern eure personenbezogenen Daten darüber hinaus nur, soweit dies gesetzlich oder im konkreten Fall zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen für die Dauer eines Rechtsstreits erforderlich ist.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b180",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b180s0",
+      "text": "Für den Fall, dass ihr einer längeren Speicherung Ihrer personenbezogenen Daten zugestimmt habt, speichern wir diese nach Maßgabe Ihrer Einwilligungserklärung.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b181",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b181s0",
+      "text": "Kommt es im Anschluss an das Bewerbungsverfahren zu einem Beschäftigungs-, Ausbildungs- oder Praktikantenverhältnis, werden eure Daten, soweit erforderlich und zulässig, zunächst weiterhin gespeichert und anschließend in die Personalakte überführt.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b182",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b182s0",
+      "text": "Gegebenenfalls erhaltet ihr im Anschluss an das Bewerbungsverfahren eine Einladung zur Aufnahme in unseren Talentpool. Dies erlaubt uns, euch auch in Zukunft bei passenden Vakanzen bei unserer Bewerberauswahl zu berücksichtigen. Liegt uns eine entsprechende Einwilligung eurerseits vor, werden wir eure Bewerbungsdaten nach Maßgabe eurer Einwilligung bzw. ggf. zukünftigen Einwilligungen in unserem Talentpool speichern.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b183",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b183s0",
+      "text": "EURE RECHTE",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b184",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b184s0",
+      "text": "Jede betroffene Person hat das Recht auf Auskunft nach Art. 15 DSGVO, das Recht auf Berichtigung nach Art. 16 DSGVO, das Recht auf Löschung nach Art. 17 DSGVO, das Recht auf Einschränkung der Verarbeitung nach Art. 18 DSGVO, das Recht auf Mitteilung nach Art. 19 DSGVO sowie das Recht auf Datenübertragbarkeit nach Art. 20 DSGVO.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b185",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b185s0",
+      "text": "Darüber hinaus besteht ein Beschwerderecht bei einer Datenschutzaufsichtsbehörde nach Art. 77 DSGVO, wenn Ihr der Ansicht seid, dass die Verarbeitung eurer personenbezogenen Daten nicht rechtmäßig erfolgt. Das Beschwerderecht besteht unbeschadet eines anderweitigen verwaltungsrechtlichen oder gerichtlichen Rechtsbehelfs.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b186",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b186s0",
+      "text": "Sofern die Verarbeitung von Daten auf Grundlage eurer Einwilligung erfolgt, seid Ihr nach Art. 7 DSGVO berechtigt, die Einwilligung in die Verwendung eurer personenbezogenen Daten jederzeit zu widerrufen. Bitte beachtet, dass der Widerruf erst für die Zukunft wirkt. Nicht davon betroffen sind Verarbeitungen, die vor dem Widerruf erfolgt sind. Bitte beachtet zudem, dass wir bestimmte Daten für die Erfüllung gesetzlicher Vorgaben ggf. für einen bestimmten Zeitraum aufbewahren müssen (s. Ziffer 8 dieser Datenschutzinformation).",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b187",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b187s0",
+      "text": "Widerspruchsrecht",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b188",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b188s0",
+      "text": "Soweit die Verarbeitung eurer personenbezogenen Daten nach Art. 6 Abs. 1 lit. f DSGVO zur Wahrung berechtigter Interessen erfolgt, habt Ihr gemäß Art. 21 DSGVO das Recht, aus Gründen, die sich aus eurer besonderen Situation ergeben, jederzeit Widerspruch gegen die Verarbeitung dieser Daten einzulegen. Wir verarbeiten diese personenbezogenen Daten dann nicht mehr, es sei denn, wir können zwingende schutzwürdige Gründe für die Verarbeitung nachweisen. Diese müssen euren Interessen, Rechte und Freiheiten überwiegen, oder die Verarbeitung muss der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen dienen.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b189",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b189s0",
+      "text": "Zur Wahrung eurer Rechte könnt Ihr euch unter den in Ziffer 1 angegebenen Kontaktdaten an uns wenden.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b190",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b190s0",
+      "text": "ERFORDERLICHKEIT DER BEREITSTELLUNG PERSONENBEZOGENER DATEN",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b191",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b191s0",
+      "text": "Die Bereitstellung personenbezogener Daten im Rahmen von Bewerbungsprozessen erfolgt freiwillig. Wir können eine Entscheidung zur Begründung eines Beschäftigungsverhältnisses jedoch nur treffen bzw. ein Beschäftigungsverhältnis mit euch nur begründen, sofern Ihr bei der Bewerbung solche personenbezogenen Daten angebt, die für die Durchführung des Bewerbungsprozesses erforderlich sind.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b192",
+    "style": "h5",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b192s0",
+      "text": "AUTOMATISIERTE ENTSCHEIDUNGSFINDUNG",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "datenschutz-rt2b193",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "datenschutz-rt2b193s0",
+      "text": "Die Entscheidung über eure Bewerbung beruht nicht ausschließlich auf einer automatisierten Verarbeitung. Somit findet keine automatisierte Entscheidung im Einzelfall im Sinne des Art. 22 DSGVO statt.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ }
+]

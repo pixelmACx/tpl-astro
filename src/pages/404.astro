@@ -9,8 +9,10 @@ const seo = {
   "twitterTitle": "the peak lab - Page Not Found",
   "canonical": "https://www.thepeaklab.com/404"
 };
+import { pageTexts } from "../lib/page-texts";
+const t = await pageTexts(Astro, "fehlerseite", seo);
 ---
-<WebflowLayout seo={seo} wfPage="64b6f43b7d860df2917ff786">
+<WebflowLayout seo={t.seo} wfPage="64b6f43b7d860df2917ff786">
 <section class="section">
 <div class="padding-side">
 <div class="main-container-404">

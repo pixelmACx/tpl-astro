@@ -61,8 +61,10 @@ const cms = [
     "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
   }
 ];
+import { pageTexts } from "../lib/page-texts";
+const t = await pageTexts(Astro, "karriere", seo);
 ---
-<WebflowLayout seo={seo} wfPage="64b6f43b7d860df2917ff7d0">
+<WebflowLayout seo={t.seo} wfPage="64b6f43b7d860df2917ff7d0">
 <div class="job-list-code w-embed">
 <style is:inline>
 /* Customize every 1st, 2nd, & 3rd item inside your collection item */
@@ -82,14 +84,14 @@ const cms = [
 <div class="content-margin-btm _6rem">
 <div class="flex">
 <div class="wrapper maxw80">
-<h1 class="heading-h1">Wir geben Technologie<br/>eine Richtung. Und euren Talenten Relevanz.</h1>
+<h1 class="heading-h1" set:html={t.h("karriere-1")}></h1>
 </div>
 </div>
 </div>
 <div class="flex karriere">
 <div class="div-block-32">
 <div class="wrapper maxw55">
-<p class="p3-large-light">Wir hätten euch gern in unserem Team.</p>
+<p class="p3-large-light" set:html={t.h("karriere-2")}></p>
 </div>
 </div>
 <div class="wrapper">
@@ -97,7 +99,7 @@ const cms = [
 <a class="btn-medium w-inline-block" data-w-id="ead82154-14d5-e122-0f83-176b6224c5f4" href="#open-jobs">
 <div class="btn-wrapper-main">
 <div class="btn-content-wrapper">
-<div class="btn-medium-text">Offene Stellen</div>
+<div class="btn-medium-text" set:html={t.h("karriere-3")}></div>
 <div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </div>
 <div class="btn-line-green"></div>
@@ -117,7 +119,7 @@ const cms = [
 <div class="padding-top-bottom _15rem-btm">
 <div class="content-wrapper">
 <div class="wrapper">
-<div><img alt="Drei Frauen sitzen in einem Büro auf einem Sofa, zwei Personen laufen an ihnen vorbei." class="full-image" loading="lazy" sizes="(max-width: 1920px) 100vw, 1920px" src="/images/job-01.jpg" srcset="/images/job-01-p-500.jpg 500w, /images/job-01-p-800.jpg 800w, /images/job-01-p-1080.jpg 1080w, /images/job-01.jpg 1920w"/></div>
+<div><img class="full-image" loading="lazy" sizes="(max-width: 1920px) 100vw, 1920px" {...t.img("karriere-4")}/></div>
 </div>
 </div>
 </div>
@@ -134,16 +136,16 @@ const cms = [
 <div class="flex vertical-center">
 <div class="wrapper _3rembtm">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3">Was euch erwartet</h3>
+<h3 class="heading-h3" set:html={t.h("karriere-5")}></h3>
 </div>
-<p class="p1-small-light">Ständiger Austausch, kollegiales Miteinander und eine Arbeitsatmosphäre, die auf echtem Engineering-Spirit basiert. Wir glauben an Kollaboration, Kreativität und kontinuierliche Weiterentwicklung. Sie sind das Fundament unserer Philosophie.<br/> <br/>Starre Arbeitszeiten und Präsenzpflicht sind für uns Relikte von gestern. Wir lassen euch die Wahl, wann und von wo aus ihr arbeiten möchtet. Denn Spitzenleistung entsteht dort, wo ihr euch wohlfühlt und konzentriert arbeiten könnt.<br/></p>
+<p class="p1-small-light" set:html={t.h("karriere-6")}></p>
 </div>
 </div>
 </div>
 </div>
 <div class="column-one width-50-left padding-left-3-5">
 <div class="flex v-end-start">
-<div class="image-wrapper who06"><img alt="Mehrere Personen sitzen in einem Büro und arbeiten konzentriert" class="full-image who06" loading="lazy" sizes="(max-width: 479px) 100vw, 423px" src="/images/job-02.jpg" srcset="/images/job-02-p-500.jpg 500w, /images/job-02-p-800.jpg 800w, /images/job-02-p-1080.jpg 1080w, /images/job-02.jpg 1690w" width="422.5"/></div>
+<div class="image-wrapper who06"><img class="full-image who06" loading="lazy" sizes="(max-width: 479px) 100vw, 423px" width="422.5" {...t.img("karriere-7")}/></div>
 </div>
 </div>
 </div>
@@ -157,12 +159,12 @@ const cms = [
 <div class="padding-top-bottom _15rem">
 <div class="flex-vertical">
 <div class="content-margin-btm _5rem">
-<h2 class="heading-h2">Wir bilden aus – <br/>werdet Teil des Teams!</h2>
+<h2 class="heading-h2" set:html={t.h("karriere-8")}></h2>
 </div>
 <div class="scroll-text-box">
 <div class="text-2column">
-<p class="p1-small-light">Bock auf eine Ausbildung, die mehr ist als stumpfes Abarbeiten? Oder ein duales Studium, das die perfekte Mischung aus Theorie und echter Umsetzungsstärke bietet?<br/> <br/>Bei uns seid ihr von Anfang an Teil eines Teams, das Technologien entwickelt und Business nachhaltig voranbringt. Strukturen mit Weitblick? Haben wir. Flexibles Arbeiten? Klar, ihr entscheidet, von wo aus ihr Gas gebt. Teamspirit? Wird bei uns großgeschrieben – ob im Video-Call oder live im CORE.<br/></p>
-<p class="p1-small-light">Mit einem Buddy an eurer Seite, regelmäßigem Feedback und klaren Entwicklungspfaden machen wir euren Einstieg so individuell wie möglich. Bei uns zählen eure Impulse – denn wir alle tragen zur Relevanz unserer Lösungen bei.<br/> <br/>Könnt ihr euch vorstellen? Dann bewerbt euch bei uns und startet durch!<br/></p>
+<p class="p1-small-light" set:html={t.h("karriere-9")}></p>
+<p class="p1-small-light" set:html={t.h("karriere-10")}></p>
 </div>
 </div>
 </div>
@@ -176,7 +178,7 @@ const cms = [
 <div class="padding-top-bottom _15rem">
 <div class="content-wrapper">
 <div class="content-margin-btm _15rem">
-<h2 class="heading-h2">Das ist uns wichtig</h2>
+<h2 class="heading-h2" set:html={t.h("karriere-11")}></h2>
 </div>
 <div class="scroll-container _7-5rem">
 <div class="fixed-box">
@@ -190,9 +192,9 @@ const cms = [
 <div class="scroll-wrapper">
 <div class="scroll-text-box">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3">Orientierung &amp; Wachstum</h3>
+<h3 class="heading-h3" set:html={t.h("karriere-12")}></h3>
 </div>
-<p class="p1-small-light">Wir setzen auf Eigenverantwortung statt auf klassische Ansagen. Damit alle wissen, wo sie stehen, arbeiten wir mit transparenten Leveln. Wir schaffen klare Strukturen für persönliche Entfaltung und fördern fachliches Wachstum – ob durch interne Workshops oder externe Konferenzbesuche. Unser Feedback-Prozess ist darauf ausgerichtet, Stärken zu stärken, damit wir alle immer auf dem Peak bleiben.</p>
+<p class="p1-small-light" set:html={t.h("karriere-13")}></p>
 </div>
 </div>
 </div>
@@ -209,9 +211,9 @@ const cms = [
 <div class="scroll-wrapper">
 <div class="scroll-text-box">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3">Teamspirit &amp; Zusammenhalt</h3>
+<h3 class="heading-h3" set:html={t.h("karriere-14")}></h3>
 </div>
-<p class="p1-small-light">Gemeinschaft ist bei uns die Basis – online wie offline. Ob in Dailys, Weeklys und unseren Teamevents: Wir bleiben verbunden. Sommerfest und Weihnachtsfeier finden live vor Ort statt, im Frühjahr und im Herbst treffen wir uns remote. Und Zwischendurch? Gehen wir auch mal gemeinsam auf Grünkohltour.</p>
+<p class="p1-small-light" set:html={t.h("karriere-15")}></p>
 </div>
 </div>
 </div>
@@ -228,9 +230,9 @@ const cms = [
 <div class="scroll-wrapper">
 <div class="scroll-text-box">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3">Qualität &amp; Fokus</h3>
+<h3 class="heading-h3" set:html={t.h("karriere-16")}></h3>
 </div>
-<p class="p1-small-light">Um Software mit Substanz zu bauen, braucht es das beste Werkzeug. Deshalb arbeiten wir einheitlich auf hochperformanten Mac-Setups in modernen Cloud-Strukturen. Das ist für uns kein optionaler Benefit, sondern die technische Basis für Sicherheit und reibungslose Prozesse. So bleibt der Fokus ohne Umwege auf dem, was wirklich zählt: exzellentes Engineering und durchdachtes Design.</p>
+<p class="p1-small-light" set:html={t.h("karriere-17")}></p>
 </div>
 </div>
 </div>
@@ -246,16 +248,16 @@ const cms = [
 <div class="padding-top-bottom _15rem-btm">
 <div class="content-wrapper">
 <div class="wrapper">
-<div class="job-stage-img"><img alt="Eine Frau sitzt hinter einem Monitor und schau in den Raum." class="full-image" loading="lazy" sizes="(max-width: 1920px) 100vw, 1920px" src="/images/job-stage-img.jpg" srcset="/images/job-stage-img-p-500.jpg 500w, /images/job-stage-img-p-800.jpg 800w, /images/job-stage-img-p-1080.jpg 1080w, /images/job-stage-img-p-1600.jpg 1600w, /images/job-stage-img.jpg 1920w"/>
+<div class="job-stage-img"><img class="full-image" loading="lazy" sizes="(max-width: 1920px) 100vw, 1920px" {...t.img("karriere-18")}/>
 <div class="job-stage-text-wrapper">
 <div class="div-block-31">
-<h3 class="heading-h3-pangea white-cursiv">„Cultural Fit ist uns am wichtigsten, alles andere lernen wir gemeinsam.“</h3>
+<h3 class="heading-h3-pangea white-cursiv" set:html={t.h("karriere-19")}></h3>
 </div>
 <div>
 <div class="wrapper">
-<div class="p1-pangea-semi white">Christiane Kanizsai</div>
+<div class="p1-pangea-semi white" set:html={t.h("karriere-20")}></div>
 </div>
-<div class="p1-pangea-light white">People &amp; Culture</div>
+<div class="p1-pangea-light white" set:html={t.h("karriere-21")}></div>
 </div>
 </div>
 </div>
@@ -273,12 +275,12 @@ const cms = [
 <div class="flex space-between _7rem-gap">
 <div class="column-50flex">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3">Remote first!</h3>
+<h3 class="heading-h3" set:html={t.h("karriere-22")}></h3>
 </div>
-<p class="p1-small-light">Seit 2020 ist Remote Work unser Standard. Wir haben unsere Prozesse konsequent auf die digitale Zusammenarbeit ausgerichtet. Buxtehude, Berlin oder Bayern – Hauptsache, ihr passt ins Team.</p>
+<p class="p1-small-light" set:html={t.h("karriere-23")}></p>
 </div>
 <div class="column-50flex">
-<div class="image-wrapper who09"><img alt="Eine Frau sitzt mit Computer auf einem Sofa und blickt in die Kamera." class="full-image" loading="lazy" sizes="(max-width: 767px) 100vw, 550px" src="/images/remote-first.jpg" srcset="/images/remote-first-p-500.jpg 500w, /images/remote-first-p-800.jpg 800w, /images/remote-first.jpg 1120w" width="550"/></div>
+<div class="image-wrapper who09"><img class="full-image" loading="lazy" sizes="(max-width: 767px) 100vw, 550px" width="550" {...t.img("karriere-24")}/></div>
 </div>
 </div>
 </div>
@@ -293,16 +295,16 @@ const cms = [
 <div class="flex-horizontal gap-7rem">
 <div class="column-one width-50">
 <div class="flex v-end-start">
-<div class="image-wrapper who06"><img alt="Zwei Männer stehen am Tresen in einer Kaffeeküche." class="full-image who06" loading="lazy" sizes="(max-width: 479px) 100vw, 423px" src="/images/office.jpg" srcset="/images/office-p-500.jpg 500w, /images/office-p-800.jpg 800w, /images/office-p-1080.jpg 1080w, /images/office.jpg 1690w" width="422.5"/></div>
+<div class="image-wrapper who06"><img class="full-image who06" loading="lazy" sizes="(max-width: 479px) 100vw, 423px" width="422.5" {...t.img("karriere-25")}/></div>
 </div>
 </div>
 <div class="column-two width-50 margin-right-7-5rem">
 <div class="flex vertical-center">
 <div class="wrapper _3rem">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3">Doch mal Bock auf Büro?</h3>
+<h3 class="heading-h3" set:html={t.h("karriere-26")}></h3>
 </div>
-<p class="p1-small-light padding-right-1rem">Dann nutzt unsere flexiblen Arbeitsplätze im Oldenburger <a href="https://www.core-oldenburg.de">CORE</a>. Hier haben wir einen großen Bereich für unser Team geschaffen: Es gibt zweier Büros für den ruhigen Austausch oder größere Tischgruppen  – natürlich auch mit Steharbeitsplätzen.<br/><br/>Als moderner Coworking-Space hat <a href="https://www.core-oldenburg.de">CORE</a> alles, was ihr zum Arbeiten braucht: schnieke Meetingräume, Ruhezonen, Sitzecken zum Schnacken, einen Community-Table zum Mittagessen und eine Kaffeeküche. Im Erdgeschoss findet ihr eine Markthalle mit tollen Foodständen und leckerem Kaffee.</p>
+<p class="p1-small-light padding-right-1rem" set:html={t.h("karriere-27")}></p>
 </div>
 </div>
 </div>
@@ -317,7 +319,7 @@ const cms = [
 <div class="padding-top-bottom _15rem">
 <div class="content-wrapper">
 <div class="content-margin-btm _6rem">
-<h2 class="heading-h2">Was es sonst <br/>noch gibt:</h2>
+<h2 class="heading-h2" set:html={t.h("karriere-28")}></h2>
 </div>
 <div class="content-margin-btm _6-5rem-side">
 <CmsList {...cms[0]} />
@@ -333,14 +335,14 @@ const cms = [
 <div class="padding-top-bottom _15rem" id="open-jobs">
 <div class="content-wrapper">
 <div class="content-margin-btm _6rem">
-<h4 class="p2-base-light coral">Offene Stellen</h4>
-<h2 class="heading-h2">Das klingt gut für euch? </h2>
+<h4 class="p2-base-light coral" set:html={t.h("karriere-29")}></h4>
+<h2 class="heading-h2" set:html={t.h("karriere-30")}></h2>
 </div>
 <div class="content-margin-btm _12-5rem">
 <div class="flex karriere">
 <div class="grid">
 <div class="wrapper" id="w-node-f77feef0-b9aa-bd6f-1489-7c69446d07ac-917ff7d0">
-<p class="p2-base-light">Dann bewerbt euch und werdet Teil von the peak lab. Falls wir gerade niemanden suchen, bewerbt euch gern initiativ. Vielleicht wissen wir ja noch gar nicht, dass wir euch brauchen.</p>
+<p class="p2-base-light" set:html={t.h("karriere-31")}></p>
 </div>
 </div>
 </div>
@@ -359,63 +361,63 @@ const cms = [
 <div class="padding-top-bottom _15rem">
 <div class="content-wrapper">
 <div class="content-margin-btm _6rem">
-<h2 class="heading-h2">Was erwartet dich nun <br/>nach deiner Bewerbung?</h2>
+<h2 class="heading-h2" set:html={t.h("karriere-32")}></h2>
 </div>
 <div class="content-margin-btm _6-5rem-side">
 <div class="w-layout-layout quick-stack wf-layout-layout" id="w-node-f00d4f0c-4e99-9889-e8fa-83c8efa59000-917ff7d0">
 <div class="w-layout-cell" id="w-node-f00d4f0c-4e99-9889-e8fa-83c8efa59001-917ff7d0">
 <div class="bullet">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">01</div>
+<div class="heading-h3 medium" set:html={t.h("karriere-33")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
 </div>
-<p class="p1-small-light"><strong>Sichtung:</strong> Nach Eingang eurer Unterlagen nehmen wir uns Zeit, diese in Ruhe durchzusehen. Macht uns euer Profil neugierig, melden wir uns zeitnah per E-Mail bei euch, um einen Termin für ein erstes Gespräch zu vereinbaren.</p>
+<p class="p1-small-light" set:html={t.h("karriere-34")}></p>
 </div>
 </div>
 <div class="w-layout-cell" id="w-node-f00d4f0c-4e99-9889-e8fa-83c8efa59002-917ff7d0">
 <div class="bullet">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">02</div>
+<div class="heading-h3 medium" set:html={t.h("karriere-35")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
 </div>
-<p class="p1-small-light"><strong>Erstes Kennenlernen:</strong> Hier geht es um den gegenseitigen Vibe-Check. Dieses Gespräch führen wir meist in kleiner Runde: Ein Teammitglied aus eurer künftigen Unit und unsere People &amp; Culture Kollegin nehmen sich Zeit, euch kennenzulernen. Den Kanal wählen wir<strong> </strong>individuell<strong> </strong>– egal ob per Video-Call, Telefon oder bei einem persönlichen Treffen direkt bei uns im Lab.<br/></p>
+<p class="p1-small-light" set:html={t.h("karriere-36")}></p>
 </div>
 </div>
 <div class="w-layout-cell" id="w-node-_1e4664c9-2f4e-4a6b-c9f3-e507ca1b3f44-917ff7d0">
 <div class="bullet">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">03</div>
+<div class="heading-h3 medium" set:html={t.h("karriere-37")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
 </div>
-<p class="p1-small-light"><strong>Werte &amp; Vision:</strong> Im zweiten Gespräch schauen wir genauer, ob unsere Vorstellungen von Zusammenarbeit und Kultur zusammenpassen. Wir sprechen über eure Erwartungen, unsere Vision und wie wir gemeinsam wachsen können. Für uns zählt dabei eure Persönlichkeit, nicht eure Kleidung – kommt also zum Termin einfach so, wie ihr euch wohlfühlt.</p>
+<p class="p1-small-light" set:html={t.h("karriere-38")}></p>
 </div>
 </div>
 <div class="w-layout-cell" id="w-node-_51f7f35b-ed55-316a-e6ff-6186637fea74-917ff7d0">
 <div class="bullet">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">04</div>
+<div class="heading-h3 medium" set:html={t.h("karriere-39")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
 </div>
-<p class="p1-small-light"><strong>Deep Dive:</strong> Hier nehmen wir uns Zeit für einen detaillierten fachlichen Austausch. Gemeinsam mit weiteren Teammitgliedern aus eurer Unit besprechen wir eure Arbeitsweise und konkrete Projekte. Eventuell bekommt ihr im Vorfeld eine kleine Testaufgabe zugesandt, die wir in diesem Termin gemeinsam durchgehen.</p>
+<p class="p1-small-light" set:html={t.h("karriere-40")}></p>
 </div>
 </div>
 <div class="w-layout-cell" id="w-node-_9ff64986-af04-97c0-1484-a44965a6ecae-917ff7d0">
 <div class="bullet">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">05</div>
+<div class="heading-h3 medium" set:html={t.h("karriere-41")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
 </div>
-<p class="p1-small-light"><strong>Willkommen im Lab:</strong> Wenn für beide Seiten alles passt und das Bauchgefühl stimmt: Herzlich willkommen im Team!</p>
+<p class="p1-small-light" set:html={t.h("karriere-42")}></p>
 </div>
 </div>
 <div class="w-layout-cell lastcell" id="w-node-e904e0af-4ab3-74ba-0bb9-e5e300dfceac-917ff7d0"></div>

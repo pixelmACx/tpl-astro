@@ -1,0 +1,40 @@
+{
+ "_ids": {
+  "solution-content-section": [
+   "w-node-_022f1dd5-b05f-b835-8fe7-9b3c84fb2827-84fb2821",
+   "w-node-_022f1dd5-b05f-b835-8fe7-9b3c84fb282a-84fb2821"
+  ],
+  "solution-statement-section": [
+   "b5b57ee3-83e2-a136-f01a-ff676752e8cd"
+  ]
+ },
+ "btn-small-new": {
+  "green": "w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40"
+ },
+ "ref-features": {
+  "3-spalten": "",
+  "4-spalten": "w-variant-c062069a-a574-6b3f-b597-412e9206ef2f"
+ },
+ "ref-text-bild": {
+  "bild-links": "w-variant-8f4e94f2-591d-0b06-580d-d08664506c3a",
+  "bild-links-mobil-bild-oben": "w-variant-2703268c-8226-da3a-3bd1-eaceec04a045",
+  "bild-rechts": "",
+  "box-1-bild-links": "w-variant-c0cc2c31-8c9a-88ce-0d5d-6457f7a47a2d",
+  "box-1-bild-rechts": "w-variant-afc8beb3-cc8b-c7e9-099e-d67b31fbe9be",
+  "box-2-bild-links": "w-variant-d42c58b5-cc24-da7e-4d84-ed0e00620b5b"
+ },
+ "solution-content-section": {
+  "base": "",
+  "blue": "w-variant-9eb42cbc-cfe4-53b9-3578-0f5f6dfc02d6"
+ },
+ "solution-statement-section": {
+  "base": "",
+  "left-center": "w-variant-69f13d89-d956-1143-9739-a2ac7c8287a5",
+  "right-bottum": "w-variant-fb2d23db-3c07-e6d5-6d65-4d466d352689"
+ },
+ "solution-statement-section/inhalt": {
+  "base": "",
+  "left-center": "w-variant-69f13d89-d956-1143-9739-a2ac7c8287a5",
+  "right-bottum": ""
+ }
+}

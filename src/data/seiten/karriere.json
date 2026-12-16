@@ -1,0 +1,523 @@
+[
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-1",
+  "bereich": "Abschnitt 1 · Hauptüberschrift · Wir geben Technologie eine Richtung. Und…",
+  "text": "Wir geben Technologie\neine Richtung. Und euren Talenten Relevanz."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-2",
+  "bereich": "Abschnitt 1 · Text · Wir hätten euch gern in unserem Team.",
+  "text": "Wir hätten euch gern in unserem Team."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-3",
+  "bereich": "Abschnitt 1 · Button-Text · Offene Stellen",
+  "text": "Offene Stellen"
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "karriere-4",
+  "bereich": "Abschnitt 2 · Text · Bild Drei Frauen sitzen in einem Büro au…",
+  "bild": {
+   "provider": "external",
+   "id": "01CW0VCKZD5T46EVNFMVY5D1BV",
+   "src": "/images/job-01.jpg",
+   "alt": "Drei Frauen sitzen in einem Büro auf einem Sofa, zwei Personen laufen an ihnen vorbei.",
+   "filename": "job-01.jpg"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-5",
+  "bereich": "Abschnitt 3 · Überschrift · Was euch erwartet",
+  "text": "Was euch erwartet"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-6",
+  "bereich": "Abschnitt 3 · Text · Ständiger Austausch, kollegiales Miteina…",
+  "text": "Ständiger Austausch, kollegiales Miteinander und eine Arbeitsatmosphäre, die auf echtem Engineering-Spirit basiert. Wir glauben an Kollaboration, Kreativität und kontinuierliche Weiterentwicklung. Sie sind das Fundament unserer Philosophie.\n\nStarre Arbeitszeiten und Präsenzpflicht sind für uns Relikte von gestern. Wir lassen euch die Wahl, wann und von wo aus ihr arbeiten möchtet. Denn Spitzenleistung entsteht dort, wo ihr euch wohlfühlt und konzentriert arbeiten könnt.\n"
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "karriere-7",
+  "bereich": "Abschnitt 3 · Text · Bild Mehrere Personen sitzen in einem Bü…",
+  "bild": {
+   "provider": "external",
+   "id": "01EFYCAM8N98AFZ9MV7DYCCW9V",
+   "src": "/images/job-02.jpg",
+   "alt": "Mehrere Personen sitzen in einem Büro und arbeiten konzentriert",
+   "filename": "job-02.jpg"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-8",
+  "bereich": "Abschnitt 4 · Überschrift · Wir bilden aus – werdet Teil des Teams!",
+  "text": "Wir bilden aus –\nwerdet Teil des Teams!"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-9",
+  "bereich": "Abschnitt 4 · Text · Bock auf eine Ausbildung, die mehr ist a…",
+  "text": "Bock auf eine Ausbildung, die mehr ist als stumpfes Abarbeiten? Oder ein duales Studium, das die perfekte Mischung aus Theorie und echter Umsetzungsstärke bietet?\n\nBei uns seid ihr von Anfang an Teil eines Teams, das Technologien entwickelt und Business nachhaltig voranbringt. Strukturen mit Weitblick? Haben wir. Flexibles Arbeiten? Klar, ihr entscheidet, von wo aus ihr Gas gebt. Teamspirit? Wird bei uns großgeschrieben – ob im Video-Call oder live im CORE.\n"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-10",
+  "bereich": "Abschnitt 4 · Text · Mit einem Buddy an eurer Seite, regelmäß…",
+  "text": "Mit einem Buddy an eurer Seite, regelmäßigem Feedback und klaren Entwicklungspfaden machen wir euren Einstieg so individuell wie möglich. Bei uns zählen eure Impulse – denn wir alle tragen zur Relevanz unserer Lösungen bei.\n\nKönnt ihr euch vorstellen? Dann bewerbt euch bei uns und startet durch!\n"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-11",
+  "bereich": "Abschnitt 5 · Überschrift · Das ist uns wichtig",
+  "text": "Das ist uns wichtig"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-12",
+  "bereich": "Abschnitt 5 · Überschrift · Orientierung & Wachstum",
+  "text": "Orientierung & Wachstum"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-13",
+  "bereich": "Abschnitt 5 · Text · Wir setzen auf Eigenverantwortung statt …",
+  "text": "Wir setzen auf Eigenverantwortung statt auf klassische Ansagen. Damit alle wissen, wo sie stehen, arbeiten wir mit transparenten Leveln. Wir schaffen klare Strukturen für persönliche Entfaltung und fördern fachliches Wachstum – ob durch interne Workshops oder externe Konferenzbesuche. Unser Feedback-Prozess ist darauf ausgerichtet, Stärken zu stärken, damit wir alle immer auf dem Peak bleiben."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-14",
+  "bereich": "Abschnitt 5 · Überschrift · Teamspirit & Zusammenhalt",
+  "text": "Teamspirit & Zusammenhalt"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-15",
+  "bereich": "Abschnitt 5 · Text · Gemeinschaft ist bei uns die Basis – onl…",
+  "text": "Gemeinschaft ist bei uns die Basis – online wie offline. Ob in Dailys, Weeklys und unseren Teamevents: Wir bleiben verbunden. Sommerfest und Weihnachtsfeier finden live vor Ort statt, im Frühjahr und im Herbst treffen wir uns remote. Und Zwischendurch? Gehen wir auch mal gemeinsam auf Grünkohltour."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-16",
+  "bereich": "Abschnitt 5 · Überschrift · Qualität & Fokus",
+  "text": "Qualität & Fokus"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-17",
+  "bereich": "Abschnitt 5 · Text · Um Software mit Substanz zu bauen, brauc…",
+  "text": "Um Software mit Substanz zu bauen, braucht es das beste Werkzeug. Deshalb arbeiten wir einheitlich auf hochperformanten Mac-Setups in modernen Cloud-Strukturen. Das ist für uns kein optionaler Benefit, sondern die technische Basis für Sicherheit und reibungslose Prozesse. So bleibt der Fokus ohne Umwege auf dem, was wirklich zählt: exzellentes Engineering und durchdachtes Design."
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "karriere-18",
+  "bereich": "Abschnitt 6 · Text · Bild Eine Frau sitzt hinter einem Monito…",
+  "bild": {
+   "provider": "external",
+   "id": "01ZDDPZVAG9T3FNE83E8XASQE0",
+   "src": "/images/job-stage-img.jpg",
+   "alt": "Eine Frau sitzt hinter einem Monitor und schau in den Raum.",
+   "filename": "job-stage-img.jpg"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-19",
+  "bereich": "Abschnitt 6 · Überschrift · „Cultural Fit ist uns am wichtigsten, al…",
+  "text": "„Cultural Fit ist uns am wichtigsten, alles andere lernen wir gemeinsam.“"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-20",
+  "bereich": "Abschnitt 6 · Text · Christiane Kanizsai",
+  "text": "Christiane Kanizsai"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-21",
+  "bereich": "Abschnitt 6 · Text · People & Culture",
+  "text": "People & Culture"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-22",
+  "bereich": "Abschnitt 7 · Überschrift · Remote first!",
+  "text": "Remote first!"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-23",
+  "bereich": "Abschnitt 7 · Text · Seit 2020 ist Remote Work unser Standard…",
+  "text": "Seit 2020 ist Remote Work unser Standard. Wir haben unsere Prozesse konsequent auf die digitale Zusammenarbeit ausgerichtet. Buxtehude, Berlin oder Bayern – Hauptsache, ihr passt ins Team."
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "karriere-24",
+  "bereich": "Abschnitt 7 · Text · Bild Eine Frau sitzt mit Computer auf ei…",
+  "bild": {
+   "provider": "external",
+   "id": "015YPH67X90GNEZDGWRTTCZ4QW",
+   "src": "/images/remote-first.jpg",
+   "alt": "Eine Frau sitzt mit Computer auf einem Sofa und blickt in die Kamera.",
+   "filename": "remote-first.jpg"
+  }
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "karriere-25",
+  "bereich": "Abschnitt 8 · Text · Bild Zwei Männer stehen am Tresen in ein…",
+  "bild": {
+   "provider": "external",
+   "id": "01KZBMPB82QFAPHA6N0SW4HGFD",
+   "src": "/images/office.jpg",
+   "alt": "Zwei Männer stehen am Tresen in einer Kaffeeküche.",
+   "filename": "office.jpg"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-26",
+  "bereich": "Abschnitt 8 · Überschrift · Doch mal Bock auf Büro?",
+  "text": "Doch mal Bock auf Büro?"
+ },
+ {
+  "_type": "text_formatiert",
+  "_version": 1,
+  "_key": "karriere-27",
+  "bereich": "Abschnitt 8 · Text · Dann nutzt unsere flexiblen Arbeitsplätz…",
+  "inhalt": [
+   {
+    "_type": "block",
+    "_key": "karriere-27b0",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "karriere-27l0",
+      "href": "https://www.core-oldenburg.de"
+     },
+     {
+      "_type": "link",
+      "_key": "karriere-27l1",
+      "href": "https://www.core-oldenburg.de"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "karriere-27s0",
+      "text": "Dann nutzt unsere flexiblen Arbeitsplätze im Oldenburger ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "karriere-27s1",
+      "text": "CORE",
+      "marks": [
+       "karriere-27l0"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "karriere-27s2",
+      "text": ". Hier haben wir einen großen Bereich für unser Team geschaffen: Es gibt zweier Büros für den ruhigen Austausch oder größere Tischgruppen – natürlich auch mit Steharbeitsplätzen.\n\nAls moderner Coworking-Space hat ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "karriere-27s6",
+      "text": "CORE",
+      "marks": [
+       "karriere-27l1"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "karriere-27s7",
+      "text": " alles, was ihr zum Arbeiten braucht: schnieke Meetingräume, Ruhezonen, Sitzecken zum Schnacken, einen Community-Table zum Mittagessen und eine Kaffeeküche. Im Erdgeschoss findet ihr eine Markthalle mit tollen Foodständen und leckerem Kaffee.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-28",
+  "bereich": "Abschnitt 9 · Überschrift · Was es sonst noch gibt:",
+  "text": "Was es sonst\nnoch gibt:"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-29",
+  "bereich": "Abschnitt 10 · Überschrift · Offene Stellen",
+  "text": "Offene Stellen"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-30",
+  "bereich": "Abschnitt 10 · Überschrift · Das klingt gut für euch?",
+  "text": "Das klingt gut für euch?"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-31",
+  "bereich": "Abschnitt 10 · Text · Dann bewerbt euch und werdet Teil von th…",
+  "text": "Dann bewerbt euch und werdet Teil von the peak lab. Falls wir gerade niemanden suchen, bewerbt euch gern initiativ. Vielleicht wissen wir ja noch gar nicht, dass wir euch brauchen."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-32",
+  "bereich": "Abschnitt 11 · Überschrift · Was erwartet dich nun nach deiner Bewerb…",
+  "text": "Was erwartet dich nun\nnach deiner Bewerbung?"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-33",
+  "bereich": "Abschnitt 11 · Text · 01",
+  "text": "01"
+ },
+ {
+  "_type": "text_formatiert",
+  "_version": 1,
+  "_key": "karriere-34",
+  "bereich": "Abschnitt 11 · Text · Sichtung: Nach Eingang eurer Unterlagen …",
+  "inhalt": [
+   {
+    "_type": "block",
+    "_key": "karriere-34b0",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "karriere-34s0",
+      "text": "Sichtung:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "karriere-34s1",
+      "text": " Nach Eingang eurer Unterlagen nehmen wir uns Zeit, diese in Ruhe durchzusehen. Macht uns euer Profil neugierig, melden wir uns zeitnah per E-Mail bei euch, um einen Termin für ein erstes Gespräch zu vereinbaren.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-35",
+  "bereich": "Abschnitt 11 · Text · 02",
+  "text": "02"
+ },
+ {
+  "_type": "text_formatiert",
+  "_version": 1,
+  "_key": "karriere-36",
+  "bereich": "Abschnitt 11 · Text · Erstes Kennenlernen: Hier geht es um den…",
+  "inhalt": [
+   {
+    "_type": "block",
+    "_key": "karriere-36b0",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "karriere-36s0",
+      "text": "Erstes Kennenlernen:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "karriere-36s1",
+      "text": " Hier geht es um den gegenseitigen Vibe-Check. Dieses Gespräch führen wir meist in kleiner Runde: Ein Teammitglied aus eurer künftigen Unit und unsere People & Culture Kollegin nehmen sich Zeit, euch kennenzulernen. Den Kanal wählen wir",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "karriere-36s2",
+      "text": " ",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "karriere-36s3",
+      "text": "individuell",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "karriere-36s4",
+      "text": " ",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "karriere-36s5",
+      "text": "– egal ob per Video-Call, Telefon oder bei einem persönlichen Treffen direkt bei uns im Lab.\n",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-37",
+  "bereich": "Abschnitt 11 · Text · 03",
+  "text": "03"
+ },
+ {
+  "_type": "text_formatiert",
+  "_version": 1,
+  "_key": "karriere-38",
+  "bereich": "Abschnitt 11 · Text · Werte & Vision: Im zweiten Gespräch scha…",
+  "inhalt": [
+   {
+    "_type": "block",
+    "_key": "karriere-38b0",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "karriere-38s0",
+      "text": "Werte & Vision:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "karriere-38s1",
+      "text": " Im zweiten Gespräch schauen wir genauer, ob unsere Vorstellungen von Zusammenarbeit und Kultur zusammenpassen. Wir sprechen über eure Erwartungen, unsere Vision und wie wir gemeinsam wachsen können. Für uns zählt dabei eure Persönlichkeit, nicht eure Kleidung – kommt also zum Termin einfach so, wie ihr euch wohlfühlt.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-39",
+  "bereich": "Abschnitt 11 · Text · 04",
+  "text": "04"
+ },
+ {
+  "_type": "text_formatiert",
+  "_version": 1,
+  "_key": "karriere-40",
+  "bereich": "Abschnitt 11 · Text · Deep Dive: Hier nehmen wir uns Zeit für …",
+  "inhalt": [
+   {
+    "_type": "block",
+    "_key": "karriere-40b0",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "karriere-40s0",
+      "text": "Deep Dive:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "karriere-40s1",
+      "text": " Hier nehmen wir uns Zeit für einen detaillierten fachlichen Austausch. Gemeinsam mit weiteren Teammitgliedern aus eurer Unit besprechen wir eure Arbeitsweise und konkrete Projekte. Eventuell bekommt ihr im Vorfeld eine kleine Testaufgabe zugesandt, die wir in diesem Termin gemeinsam durchgehen.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "karriere-41",
+  "bereich": "Abschnitt 11 · Text · 05",
+  "text": "05"
+ },
+ {
+  "_type": "text_formatiert",
+  "_version": 1,
+  "_key": "karriere-42",
+  "bereich": "Abschnitt 11 · Text · Willkommen im Lab: Wenn für beide Seiten…",
+  "inhalt": [
+   {
+    "_type": "block",
+    "_key": "karriere-42b0",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "karriere-42s0",
+      "text": "Willkommen im Lab:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "karriere-42s1",
+      "text": " Wenn für beide Seiten alles passt und das Bauchgefühl stimmt: Herzlich willkommen im Team!",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ }
+]

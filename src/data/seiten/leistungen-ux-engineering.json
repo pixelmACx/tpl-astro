@@ -1,0 +1,369 @@
+[
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-1",
+  "bereich": "Abschnitt 1 · Überschrift · UX Engineering",
+  "text": "UX Engineering"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-2",
+  "bereich": "Abschnitt 1 · Hauptüberschrift · Wir machen Datenströme für Menschen nutz…",
+  "text": "Wir machen Datenströme für Menschen nutzbar."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-3",
+  "bereich": "Abschnitt 1 · Text · Ob Mobile App, Business-Anwendung oder K…",
+  "text": "Ob Mobile App, Business-Anwendung oder KI-Interface – unsere wichtigsten Begleiter sind die User. Mit einer ganzheitlichen UX-Strategie schaffen wir für euch klare Strukturen und intuitive Wege, die Komplexität radikal zu reduzieren. Für Software, die gerne genutzt wird."
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-4",
+  "bereich": "Abschnitt 2 · Text · Bild Draufsicht: Hände skizzieren ein Ap…",
+  "bild": {
+   "provider": "external",
+   "id": "01Q0CBSKGZRJK5N0BYG9EQB3AY",
+   "src": "/images/konzept-header.webp",
+   "alt": "Draufsicht: Hände skizzieren ein App-Wireframe auf einem iPad neben einem Laptop mit geöffnetem Design-Tool",
+   "filename": "konzept-header.webp"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-5",
+  "bereich": "Abschnitt 3 · Überschrift · Konzept & Design",
+  "text": "Konzept & Design"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-6",
+  "bereich": "Abschnitt 3 · Überschrift · UX- und UI-Design gehören für uns untren…",
+  "text": "UX- und UI-Design gehören für uns untrennbar zusammen."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-7",
+  "bereich": "Abschnitt 3 · Text · Für ein nahtloses Zusammenspiel beider A…",
+  "text": "Für ein nahtloses Zusammenspiel beider Aspekte arbeiten auch in unseren Teams Designer und Engineers eng zusammen und bringen Form und Funktion in ein userfreundliches Gleichgewicht."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-8",
+  "bereich": "Abschnitt 3 · Text · Produkt",
+  "text": "Produkt"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-9",
+  "bereich": "Abschnitt 3 · Text · UX",
+  "text": "UX"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-10",
+  "bereich": "Abschnitt 3 · Text · Strategische Plannung",
+  "text": "Strategische Plannung"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-11",
+  "bereich": "Abschnitt 3 · Text · UI",
+  "text": "UI"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-12",
+  "bereich": "Abschnitt 3 · Text · Visuelle Gestaltung",
+  "text": "Visuelle Gestaltung"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-13",
+  "bereich": "Abschnitt 3 · Überschrift · User Experience Design:",
+  "text": "User Experience Design:"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-14",
+  "bereich": "Abschnitt 3 · Listenpunkt · Zielgruppenanalysen",
+  "text": "Zielgruppenanalysen"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-15",
+  "bereich": "Abschnitt 3 · Listenpunkt · Nutzungskontext & -szenarien",
+  "text": "Nutzungskontext & -szenarien"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-16",
+  "bereich": "Abschnitt 3 · Listenpunkt · Informationsarchitektur",
+  "text": "Informationsarchitektur"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-17",
+  "bereich": "Abschnitt 3 · Listenpunkt · Wireframing & Prototyping",
+  "text": "Wireframing & Prototyping"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-18",
+  "bereich": "Abschnitt 3 · Listenpunkt · Interaktionsdesign",
+  "text": "Interaktionsdesign"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-19",
+  "bereich": "Abschnitt 3 · Listenpunkt · UX Consulting",
+  "text": "UX Consulting"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-20",
+  "bereich": "Abschnitt 3 · Überschrift · User Interface Design:",
+  "text": "User Interface Design:"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-21",
+  "bereich": "Abschnitt 3 · Listenpunkt · Farben, Formen & Typografie",
+  "text": "Farben, Formen & Typografie"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-22",
+  "bereich": "Abschnitt 3 · Listenpunkt · Grafiken & Bildsprache",
+  "text": "Grafiken & Bildsprache"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-23",
+  "bereich": "Abschnitt 3 · Listenpunkt · Designsysteme",
+  "text": "Designsysteme"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-24",
+  "bereich": "Abschnitt 3 · Listenpunkt · Motion Design",
+  "text": "Motion Design"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-25",
+  "bereich": "Abschnitt 3 · Listenpunkt · UI Consulting",
+  "text": "UI Consulting"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-26",
+  "bereich": "Abschnitt 3 · Listenpunkt · Barrierefreiheit",
+  "text": "Barrierefreiheit"
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-27",
+  "bereich": "Abschnitt 4 · Text · Bild Zwei Mitarbeiter im Gespräch im Bür…",
+  "bild": {
+   "provider": "external",
+   "id": "01R1G7FZ74EX71M601MEGS95CF",
+   "src": "/images/mittelpunkt.webp",
+   "alt": "Zwei Mitarbeiter im Gespräch im Büro von the peak lab",
+   "filename": "mittelpunkt.webp"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-28",
+  "bereich": "Abschnitt 4 · Überschrift · Wie wir arbeiten",
+  "text": "Wie wir arbeiten"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-29",
+  "bereich": "Abschnitt 4 · Überschrift · Methoden für Menschen.",
+  "text": "Methoden für Menschen."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-30",
+  "bereich": "Abschnitt 4 · Text · Eine nutzerzentrierte Lösung ist für uns…",
+  "text": "Eine nutzerzentrierte Lösung ist für uns ein digitales Produkt, das nicht nur gut aussieht, sondern sich auch gut anfühlt. Basis dafür sind immer eure strategischen Ziele – und eure Daten und Informationen. Sie verwandeln wir in eine ganzheitliche User-Experience, die euer Business einzigartig macht."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-31",
+  "bereich": "Abschnitt 4 · Text · 01",
+  "text": "01"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-32",
+  "bereich": "Abschnitt 4 · Überschrift · Analyse & Planung",
+  "text": "Analyse & Planung"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-33",
+  "bereich": "Abschnitt 4 · Text · Wir wollen eure Ziele und Zielgruppen ge…",
+  "text": "Wir wollen eure Ziele und Zielgruppen genau verstehen. Erst dann können wir ein funktionierendes UX- & UI-Design schaffen. Deshalb planen wir gewissenhaft, definieren gemeinsam die Vision eurer Anwendung und erarbeiten die UX-Strategie für den gesamten Gestaltungsprozess."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-34",
+  "bereich": "Abschnitt 4 · Text · 02",
+  "text": "02"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-35",
+  "bereich": "Abschnitt 4 · Überschrift · Digital Branding",
+  "text": "Digital Branding"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-36",
+  "bereich": "Abschnitt 4 · Text · Ganz gleich, ob eure Marke schon lange b…",
+  "text": "Ganz gleich, ob eure Marke schon lange besteht oder gerade entsteht, wir transportieren sie erfolgreich in die digitale Welt. Dafür verwandeln wir eure Werte und Botschaften in visuelle Komponenten. Das Ergebnis ist ein umfassendes Digital Branding, das die Identität eures Unternehmens perfekt widerspiegelt."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-37",
+  "bereich": "Abschnitt 4 · Text · 03",
+  "text": "03"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-38",
+  "bereich": "Abschnitt 4 · Überschrift · User Experience Design",
+  "text": "User Experience Design"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-39",
+  "bereich": "Abschnitt 4 · Text · UX-Design hat die Kraft, eure Kunden lan…",
+  "text": "UX-Design hat die Kraft, eure Kunden langfristig zu binden. Dafür braucht es nahtlose Erlebnisse, die Komplexität in einfache Funktionen übersetzen. Um eure User und ihre Bedürfnisse genau kennenzulernen, kreieren wir Userflows und Prototypen. So gewinnen wir wertvolle Erkenntnisse, die direkt in das digitale Produkt einfließen."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-40",
+  "bereich": "Abschnitt 4 · Text · 04",
+  "text": "04"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-41",
+  "bereich": "Abschnitt 4 · Überschrift · User Interface Design",
+  "text": "User Interface Design"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-42",
+  "bereich": "Abschnitt 4 · Text · Mit der UX überzeugen wir inhaltlich, do…",
+  "text": "Mit der UX überzeugen wir inhaltlich, doch mit dem User Interface (UI) gewinnen wir das Herz. Dabei achten wir nicht nur auf Ästhetik, sondern auch auf eine einfache Weiterentwicklung der Anwendung. Wir optimieren die Interaktion, indem wir Blicke lenken, klare Botschaften senden und uns auf das Wesentliche konzentrieren – damit sich gute Software nicht nach Arbeit anfühlt."
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-43",
+  "bereich": "Abschnitt 5 · Text · Bild Mitarbeiter mit Kopfhörer arbeitet …",
+  "bild": {
+   "provider": "external",
+   "id": "01CFGYXT451JY4VHVR7VF4D1CF",
+   "src": "/images/max-design.webp",
+   "alt": "Mitarbeiter mit Kopfhörer arbeitet konzentriert an zwei Bildschirmen im Büro",
+   "filename": "max-design.webp"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-44",
+  "bereich": "Abschnitt 6 · Überschrift · Referenzen",
+  "text": "Referenzen"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-45",
+  "bereich": "Abschnitt 6 · Überschrift · Projekte, auf die wir stolz sind.",
+  "text": "Projekte, auf die\nwir stolz sind."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-46",
+  "bereich": "Abschnitt 6 · Button-Text · Weitere Projekte",
+  "text": "Weitere Projekte"
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-47",
+  "bereich": "Abschnitt 7 · Text · Bild Mitarbeiterin blickt nachdenklich a…",
+  "bild": {
+   "provider": "external",
+   "id": "01ZTHA6YF9ZT2B2JSNB4JF7HK9",
+   "src": "/images/laura-design.webp",
+   "alt": "Mitarbeiterin blickt nachdenklich auf ihren Laptop-Bildschirm im Büro",
+   "filename": "laura-design.webp"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-48",
+  "bereich": "Abschnitt 7 · Überschrift · Ihr habt eine Projektidee? Dann meldet e…",
+  "text": "Ihr habt eine Projektidee? Dann meldet euch bei uns!"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "leistungen-ux-engineering-49",
+  "bereich": "Abschnitt 7 · Button-Text · Schreibt uns",
+  "text": "Schreibt uns"
+ }
+]

@@ -1,0 +1,455 @@
+[
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-1",
+  "bereich": "Abschnitt 1 · Hauptüberschrift · Weitsicht vom Peak. Fortschritt aus dem …",
+  "text": "Weitsicht vom Peak.\nFortschritt aus dem Lab."
+ },
+ {
+  "_type": "text_formatiert",
+  "_version": 1,
+  "_key": "team-2",
+  "bereich": "Abschnitt 2 · Text · Wir sind the peak lab. Im CORE in Oldenb…",
+  "inhalt": [
+   {
+    "_type": "block",
+    "_key": "team-2b0",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "team-2l0",
+      "href": "https://www.core-oldenburg.de"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "team-2s0",
+      "text": "Wir sind the peak lab. Im ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "team-2s1",
+      "text": "CORE",
+      "marks": [
+       "team-2l0"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "team-2s2",
+      "text": " in Oldenburg verbinden wir strategische Weitsicht mit echter Umsetzungsstärke und Experimentierfreude. Als Team sind wir groß genug für umfassende Infrastrukturen und beweglich genug, um Innovationen ohne Umwege auf die Straße zu bringen. Mit unserer Erfahrung, unserem Wissen und unserer Neugier geben wir Technologien die Richtung, die euch nach vorne bringt.\n",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-3",
+  "bereich": "Abschnitt 2 · Button-Text · Offene Stellen",
+  "text": "Offene Stellen"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-4",
+  "bereich": "Abschnitt 3 · Überschrift · Über uns",
+  "text": "Über uns"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-5",
+  "bereich": "Abschnitt 3 · Überschrift · Wir wollen Menschen digital begeistern. …",
+  "text": "Wir wollen Menschen digital begeistern.\nSeit 2012."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-6",
+  "bereich": "Abschnitt 3 · Text · Sowas geht nur mit Substanz: mit nachhal…",
+  "text": "Sowas geht nur mit Substanz: mit nachhaltigen Strategien, starken Ideen und technologischem Fundament. Unser Team baut daraus intuitive UX-Strategien und skalierbare Software. Dabei ist unsere Expertise für künstliche Intelligenz längst zum integralen Bestandteil unserer DNA geworden."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-7",
+  "bereich": "Abschnitt 3 · Text · 2012",
+  "text": "2012"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-8",
+  "bereich": "Abschnitt 3 · Text · Gegründet",
+  "text": "Gegründet"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-9",
+  "bereich": "Abschnitt 3 · Text · 45",
+  "text": "45"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-10",
+  "bereich": "Abschnitt 3 · Text · +",
+  "text": "+"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-11",
+  "bereich": "Abschnitt 3 · Text · Mitarbeitende",
+  "text": "Mitarbeitende"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-12",
+  "bereich": "Abschnitt 3 · Text · 200",
+  "text": "200"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-13",
+  "bereich": "Abschnitt 3 · Text · +",
+  "text": "+"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-14",
+  "bereich": "Abschnitt 3 · Text · Projekte",
+  "text": "Projekte"
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "team-15",
+  "bereich": "Abschnitt 3 · Text · Bild Ein Mann sitzt auf einem Schreibtis…",
+  "bild": {
+   "provider": "external",
+   "id": "01CTZ157RTYDW5ZMZG43GQNHQ8",
+   "src": "/images/team-01.jpg",
+   "alt": "Ein Mann sitzt auf einem Schreibtischstuhl und redet mit einem anderen Mann der vor ihm steht",
+   "filename": "team-01.jpg"
+  }
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "team-16",
+  "bereich": "Abschnitt 4 · Text · Bild Eine Frau sitzt lachend an ihrem Ar…",
+  "bild": {
+   "provider": "external",
+   "id": "01GMA9W04PAKDQ8C6KQT5F2G7X",
+   "src": "/images/team-02.jpg",
+   "alt": "Eine Frau sitzt lachend an ihrem Arbeitsplatz. Zwei Männer besprechen etwas an einem Monitor.",
+   "filename": "team-02.jpg"
+  }
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "team-17",
+  "bereich": "Abschnitt 4 · Text · Bild Ein Mann sitzt alleine in einem Bür…",
+  "bild": {
+   "provider": "external",
+   "id": "0150QR8YRYDPESKK384G2V98FB",
+   "src": "/images/team-03.jpg",
+   "alt": "Ein Mann sitzt alleine in einem Büro und ist in einem Video-Meeting",
+   "filename": "team-03.jpg"
+  }
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "team-18",
+  "bereich": "Abschnitt 5 · Text · Bild Zwei Männer sitzen gut gelaunt auf …",
+  "bild": {
+   "provider": "external",
+   "id": "010M4PNR9TBZR8QHKAYDAV5T8F",
+   "src": "/images/team-04.jpg",
+   "alt": "Zwei Männer sitzen gut gelaunt auf Holzwürfeln",
+   "filename": "team-04.jpg"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-19",
+  "bereich": "Abschnitt 5 · Überschrift · Unsere Wurzeln",
+  "text": "Unsere Wurzeln"
+ },
+ {
+  "_type": "text_formatiert",
+  "_version": 1,
+  "_key": "team-20",
+  "bereich": "Abschnitt 5 · Text · Jens Läkamp und Sascha Derschewsky haben…",
+  "inhalt": [
+   {
+    "_type": "block",
+    "_key": "team-20b0",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "team-20l0",
+      "href": "https://www.jenslaekamp.de/",
+      "blank": true
+     },
+     {
+      "_type": "link",
+      "_key": "team-20l1",
+      "href": "https://www.linkedin.com/in/sderschewsky/",
+      "blank": true
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "team-20s1",
+      "text": "Jens Läkamp",
+      "marks": [
+       "team-20l0"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "team-20s2",
+      "text": " und ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "team-20s3",
+      "text": "Sascha Derschewsky",
+      "marks": [
+       "team-20l1"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "team-20s4",
+      "text": " haben the peak lab. 2012 in Oldenburg mit einem klaren Ziel gegründet: Herausragende Software zu entwickeln. Und das ganzheitlich – von der ersten strategischen Analyse über präzises Engineering bis hin zum langfristigen Betrieb der Systeme.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "team-21",
+  "bereich": "Abschnitt 6 · Text · Bild Mehrere Personen sitzen an einer Sc…",
+  "bild": {
+   "provider": "external",
+   "id": "015S9VJSS4W5327DKN2VV34J7B",
+   "src": "/images/team-05.jpg",
+   "alt": "Mehrere Personen sitzen an einer Schreibtischgruppe in einem Co-Working-Space",
+   "filename": "team-05.jpg"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-22",
+  "bereich": "Abschnitt 7 · Überschrift · Warum wir?",
+  "text": "Warum wir?"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-23",
+  "bereich": "Abschnitt 7 · Überschrift · Wir geben Technologie eine Richtung: nac…",
+  "text": "Wir geben Technologie eine Richtung:\nnach vorne."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-24",
+  "bereich": "Abschnitt 7 · Text · Egal ob Start-up, Mittelstand oder Konze…",
+  "text": "Egal ob Start-up, Mittelstand oder Konzern: Mit uns wird aus eurer Idee ein digitales Produkt, das als echtes Geschäftsmodell funktioniert. Wie wir das schaffen? Mit dem intelligenten Zusammenspiel aus Strategie, UX-Design und Softwareentwicklung. Wir bauen keine Luftschlösser, sondern Software mit Substanz und KI auf Enterprise-Niveau."
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "team-25",
+  "bereich": "Abschnitt 8 · Text · Bild Vier Männer sitzen an einer Schreib…",
+  "bild": {
+   "provider": "external",
+   "id": "01WXEE3Y8YXX6HS1DJ0YVBB6N0",
+   "src": "/images/team-06.jpg",
+   "alt": "Vier Männer sitzen an einer Schreibtischgruppe. Eine Frau läuft an ihnen vorbei.",
+   "filename": "team-06.jpg"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-26",
+  "bereich": "Abschnitt 8 · Überschrift · Partnerschaftlich",
+  "text": "Partnerschaftlich"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-27",
+  "bereich": "Abschnitt 8 · Text · Wir beraten euch von Anfang an. Kompeten…",
+  "text": "Wir beraten euch von Anfang an. Kompetenz, Erfahrung und ein direkter Austausch auf Augenhöhe sind unsere Schlüssel für höchste Qualität. Als eure Sparringspartner verwandeln wir vage Ideen in Konzepte mit klarer Kante und schaffen Lösungen, die technologisch wie wirtschaftlich überzeugen."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-28",
+  "bereich": "Abschnitt 9 · Überschrift · Vielseitig",
+  "text": "Vielseitig"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-29",
+  "bereich": "Abschnitt 9 · Text · Wir sind Strategen, Designer und Enginee…",
+  "text": "Wir sind Strategen, Designer und Engineers, die Ideen nicht nur verstehen, sondern durchdringen. Wir begleiten euch von der ersten Analyse über präzises Engineering bis zur Integration von KI. Dabei denken wir immer den entscheidenden Schritt weiter, damit eure Software auch morgen noch sicher skaliert."
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "team-30",
+  "bereich": "Abschnitt 9 · Text · Bild Ein Mann mit verschränkten Armen st…",
+  "bild": {
+   "provider": "external",
+   "id": "01T016D6KKB81TV6P0CHEF1EYA",
+   "src": "/images/team-07.jpg",
+   "alt": "Ein Mann mit verschränkten Armen steht an einem Arbeitsplatz und beobachtet einen Monitor",
+   "filename": "team-07.jpg"
+  }
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "team-31",
+  "bereich": "Abschnitt 10 · Text · Bild Frau sitzt im Büro am Computer und …",
+  "bild": {
+   "provider": "external",
+   "id": "01JH70YC03PTHET0CAZYJWW280",
+   "src": "/images/team-08.jpg",
+   "alt": "Frau sitzt im Büro am Computer und lacht.",
+   "filename": "team-08.jpg"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-32",
+  "bereich": "Abschnitt 10 · Überschrift · Menschlich",
+  "text": "Menschlich"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-33",
+  "bereich": "Abschnitt 10 · Text · Technologie wird von Menschen für Mensch…",
+  "text": "Technologie wird von Menschen für Menschen gemacht. Wir pflegen einen ehrlichen Dialog und begegnen euch mit echter Wertschätzung. Unsere Neugier treibt uns an, ständig zu lernen und dieses Wissen direkt mit euch zu teilen. So entsteht Vertrauen, das die Basis für echte Innovation ist."
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-34",
+  "bereich": "Abschnitt 11 · Überschrift · Klar",
+  "text": "Klar"
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-35",
+  "bereich": "Abschnitt 11 · Text · Wachstum braucht Orientierung. Wir setze…",
+  "text": "Wachstum braucht Orientierung. Wir setzen auf agile, strukturierte Prozesse und höchste Qualitätsstandards, damit ihr euch blind auf euren Code verlassen könnt. Das gibt euch die Sicherheit, mit Profis zu arbeiten, die genau wissen, was sie tun und eure Vision ohne Umwege auf die Straße bringen.\n"
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "team-36",
+  "bereich": "Abschnitt 11 · Text · Bild Ein Mann sitzt an einem Computer un…",
+  "bild": {
+   "provider": "external",
+   "id": "018TM0QHFQZ4F82GZC0AEYHA44",
+   "src": "/images/leistung-entwicklung.jpg",
+   "alt": "Ein Mann sitzt an einem Computer und programmiert etwas",
+   "filename": "leistung-entwicklung.jpg"
+  }
+ },
+ {
+  "_type": "bild",
+  "_version": 1,
+  "_key": "team-37",
+  "bereich": "Abschnitt 12 · Text · Bild Eine Frau sitzt in der CORE-Sofaeck…",
+  "bild": {
+   "provider": "external",
+   "id": "017E6QP8D5GEV0TH8T5PWDHBRE",
+   "src": "/images/core-atmos_1.avif",
+   "alt": "Eine Frau sitzt in der CORE-Sofaecke, im Hintergrund stehen Personen in der Küche",
+   "filename": "core-atmos_1.avif"
+  }
+ },
+ {
+  "_type": "text",
+  "_version": 1,
+  "_key": "team-38",
+  "bereich": "Abschnitt 12 · Überschrift · Nachhaltig",
+  "text": "Nachhaltig"
+ },
+ {
+  "_type": "text_formatiert",
+  "_version": 1,
+  "_key": "team-39",
+  "bereich": "Abschnitt 12 · Text · Seit 2020 teilen wir uns Raum und Ressou…",
+  "inhalt": [
+   {
+    "_type": "block",
+    "_key": "team-39b0",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "team-39l0",
+      "href": "https://www.core-oldenburg.de"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "team-39s0",
+      "text": "Seit 2020 teilen wir uns Raum und Ressourcen im ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "team-39s1",
+      "text": "CORE",
+      "marks": [
+       "team-39l0"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "team-39s2",
+      "text": " in Oldenburg. In diesem modernen Coworking Space finden wir die Dynamik und die Infrastruktur, die zu unserer agilen Arbeitsweise passt. Hier verbinden wir strategische Weitsicht mit echter Umsetzungsstärke und Experimentierfreude.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ }
+]

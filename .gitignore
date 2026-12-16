@@ -17,3 +17,6 @@ data.db-*
 # Migration
 /tpl-2023.webflow/
 /.smoke/
+
+# macOS
+.DS_Store

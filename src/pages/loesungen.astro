@@ -33,8 +33,10 @@ const cms = [
     "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
   }
 ];
+import { pageTexts } from "../lib/page-texts";
+const t = await pageTexts(Astro, "loesungen", seo);
 ---
-<WebflowLayout seo={seo} wfPage="6a159ab6c6ea457ac147ba84">
+<WebflowLayout seo={t.seo} wfPage="6a159ab6c6ea457ac147ba84">
 <main class="page-wrapper">
 <Nav />
 <div class="main-wrapper">
@@ -46,15 +48,15 @@ const cms = [
 <div class="content-margin-btm _6rem">
 <div class="flex">
 <div class="wrapper maxw80">
-<h3 class="p2-base-light coral">Lösungen</h3>
-<h1 class="heading-h1">Euer Vorhaben. Unsere Lösung.</h1>
+<h3 class="p2-base-light coral" set:html={t.h("loesungen-1")}></h3>
+<h1 class="heading-h1" set:html={t.h("loesungen-2")}></h1>
 </div>
 </div>
 </div>
 <div class="flex karriere">
 <div class="div-block-32">
 <div class="wrapper maxw80">
-<p class="p3-large-light">Wie wird aus einer Herausforderung ein digitaler Erfolg? Durch den richtigen Plan und ein Team, das ihn umsetzt. Wir verbinden Intelligenz mit Intention, Software mit Substanz und Engineering mit Emotionen. Damit eure Lösung genau dort ankommt, wo sie gebraucht wird.</p>
+<p class="p3-large-light" set:html={t.h("loesungen-3")}></p>
 </div>
 </div>
 </div>
@@ -69,49 +71,49 @@ const cms = [
 <div class="padding-top-bottom _0-15rem-solutions">
 <div class="content-wrapper flex-vertical-center">
 <div class="solution-list-head flex-0-5rem-v">
-<h2 class="heading-h2-small">KI &amp; Data Solutions</h2>
-<p class="p2-base-light">Daten produktiv machen und mit KI Vorsprung schaffen.</p>
+<h2 class="heading-h2-small" set:html={t.h("loesungen-4")}></h2>
+<p class="p2-base-light" set:html={t.h("loesungen-5")}></p>
 </div>
 <div class="solutions-list-grid">
-<div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img alt="Industrieroboter mit Pfeilen, die auf einen Bildschirm mit Vorhersagediagramm zeigen." class="image-68" loading="lazy" src="/images/Predictive-Maintenance.avif"/></div>
+<div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img class="image-68" loading="lazy" {...t.img("loesungen-6")}/></div>
 <div class="solutions-list-text-wrapper">
 <div class="solution-list-text">
-<div class="solution-eyebrow">Predictive Maintenance</div>
-<h3 class="solution-h3">Schluss mit ungeplanten Stillständen.</h3>
-<p class="p1-small-light">Wir machen eure Maschinendaten für vorausschauende Wartung nutzbar, um Ausfälle zu verhindern, bevor sie entstehen. Für maximale Produktivität ohne Überraschungen.</p>
+<div class="solution-eyebrow" set:html={t.h("loesungen-7")}></div>
+<h3 class="solution-h3" set:html={t.h("loesungen-8")}></h3>
+<p class="p1-small-light" set:html={t.h("loesungen-9")}></p>
 </div>
 <a class="btn-small-underline w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40 w-inline-block" data-wf--btn-small-new--variant="green" href="/loesungen/predictive-maintenance">
-<div class="btn-small-text">Mehr erfahren</div>
+<div class="btn-small-text" set:html={t.h("loesungen-10")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </a>
 </div>
 </div>
 <div class="solution-spacer-8rem"></div>
 <div class="solutions-list-grid">
-<div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img alt="Zentralisierte Datenbank mit Verbindungen zu Grafik, Cloud, Dokument und Laborflasche mit Datenfluss." class="image-68" loading="lazy" src="/images/Data-Lakehouse.avif"/></div>
+<div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img class="image-68" loading="lazy" {...t.img("loesungen-11")}/></div>
 <div class="solutions-list-text-wrapper">
 <div class="solution-list-text">
-<div class="solution-eyebrow">Data Lakehouse</div>
-<h3 class="solution-h3">Struktur für eure Datenbasis.</h3>
-<p class="p1-small-light">Wir vereinen Flexibilität und Struktur in einer skalierbaren Quelle. So schafft ihr das Fundament für echte Business-Insights und sichere Entscheidungen.</p>
+<div class="solution-eyebrow" set:html={t.h("loesungen-12")}></div>
+<h3 class="solution-h3" set:html={t.h("loesungen-13")}></h3>
+<p class="p1-small-light" set:html={t.h("loesungen-14")}></p>
 </div>
 <a class="btn-small-underline w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40 w-inline-block" data-wf--btn-small-new--variant="green" href="/loesungen/data-lakehouse">
-<div class="btn-small-text">Mehr erfahren</div>
+<div class="btn-small-text" set:html={t.h("loesungen-15")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </a>
 </div>
 </div>
 <div class="solution-spacer-8rem"></div>
 <div class="solutions-list-grid">
-<div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img alt="Würfelförmiges AI-Modell in der Mitte, verbunden mit Symbolen für Diagramme, Wolke, Blitz und Code." class="image-68" loading="lazy" src="/images/Custom-LLM.avif"/></div>
+<div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img class="image-68" loading="lazy" {...t.img("loesungen-16")}/></div>
 <div class="solutions-list-text-wrapper">
 <div class="solution-list-text">
-<div class="solution-eyebrow">Custom LLM</div>
-<h3 class="solution-h3">Eure eigene KI – sicher, souverän und auf euer Wissen trainiert.</h3>
-<p class="p1-small-light">Wir entwickeln maßgeschneiderte Sprachmodelle auf Basis eures Fachwissens, ohne dass sensible Daten euer Unternehmen verlassen.</p>
+<div class="solution-eyebrow" set:html={t.h("loesungen-17")}></div>
+<h3 class="solution-h3" set:html={t.h("loesungen-18")}></h3>
+<p class="p1-small-light" set:html={t.h("loesungen-19")}></p>
 </div>
 <a class="btn-small-underline w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40 w-inline-block" data-wf--btn-small-new--variant="green" href="/loesungen/custom-llm">
-<div class="btn-small-text">Mehr erfahren</div>
+<div class="btn-small-text" set:html={t.h("loesungen-20")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </a>
 </div>
@@ -127,49 +129,49 @@ const cms = [
 <div class="padding-top-bottom _0-15rem-solutions">
 <div class="content-wrapper flex-vertical-center">
 <div class="solution-list-head flex-0-5rem-v">
-<h2 class="heading-h2-small">Digital Product &amp; UX</h2>
-<p class="p2-base-light">Digitale Produkte menschenzentriert denken, gestalten und skalieren.</p>
+<h2 class="heading-h2-small" set:html={t.h("loesungen-21")}></h2>
+<p class="p2-base-light" set:html={t.h("loesungen-22")}></p>
 </div>
 <div class="solutions-list-grid">
-<div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img alt="Bedienfeld für Barrierefreiheit mit Symbolen für Zoom, Kontrast, Lesbarkeit und andere Einstellungen." class="image-68" loading="lazy" src="/images/Barrierefreiheit.avif"/></div>
+<div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img class="image-68" loading="lazy" {...t.img("loesungen-23")}/></div>
 <div class="solutions-list-text-wrapper">
 <div class="solution-list-text">
-<div class="solution-eyebrow">Barrierefreiheit</div>
-<h3 class="solution-h3">Teilhabe als Qualitätsstandard.</h3>
-<p class="p1-small-light">Wir machen eure Software für alle zugänglich – mit enger Orientierung an den Richtlinien der WCAG/BITV und mit Fokus auf eine herausragende Usability für alle Nutzenden.</p>
+<div class="solution-eyebrow" set:html={t.h("loesungen-24")}></div>
+<h3 class="solution-h3" set:html={t.h("loesungen-25")}></h3>
+<p class="p1-small-light" set:html={t.h("loesungen-26")}></p>
 </div>
 <a class="btn-small-underline w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40 w-inline-block" data-wf--btn-small-new--variant="green" href="/loesungen/barrierefreiheit">
-<div class="btn-small-text">Mehr erfahren</div>
+<div class="btn-small-text" set:html={t.h("loesungen-27")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </a>
 </div>
 </div>
 <div class="solution-spacer-8rem"></div>
 <div class="solutions-list-grid">
-<div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img alt="Grafik mit verbundenen Computerfenstern, die einen prototypischen Workflow mit Pfeilen und Symbolen zeigen." class="image-68" loading="lazy" src="/images/Rapid-Prototyping.avif"/></div>
+<div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img class="image-68" loading="lazy" {...t.img("loesungen-28")}/></div>
 <div class="solutions-list-text-wrapper">
 <div class="solution-list-text">
-<div class="solution-eyebrow">Rapid Prototyping</div>
-<h3 class="solution-h3">Ideen in Rekordzeit erlebbar machen.</h3>
-<p class="p1-small-light">Erst testen, dann bauen: Wir erstellen interaktive Demos, damit ihr echtes Nutzerfeedback einholen könnt, bevor die Entwicklung startet.</p>
+<div class="solution-eyebrow" set:html={t.h("loesungen-29")}></div>
+<h3 class="solution-h3" set:html={t.h("loesungen-30")}></h3>
+<p class="p1-small-light" set:html={t.h("loesungen-31")}></p>
 </div>
 <a class="btn-small-underline w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40 w-inline-block" data-wf--btn-small-new--variant="green" href="/loesungen/rapid-prototyping">
-<div class="btn-small-text">Mehr erfahren</div>
+<div class="btn-small-text" set:html={t.h("loesungen-32")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </a>
 </div>
 </div>
 <div class="solution-spacer-8rem"></div>
 <div class="solutions-list-grid">
-<div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img alt="Designsystem mit Farbpalette, Icons, Typografie, Buttons und Interface-Elementen auf weißem Hintergrund." class="image-68" loading="lazy" src="/images/Designsysteme.avif"/></div>
+<div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img class="image-68" loading="lazy" {...t.img("loesungen-33")}/></div>
 <div class="solutions-list-text-wrapper">
 <div class="solution-list-text">
-<div class="solution-eyebrow">Designsysteme</div>
-<h3 class="solution-h3">Synchronisation von Gestaltung und Entwicklung.</h3>
-<p class="p1-small-light">Wir entwickeln Designsysteme, die mit euren Anforderungen wachsen. So sichert ihr höchste Qualität über alle Plattformen hinweg bei maximaler Geschwindigkeit.</p>
+<div class="solution-eyebrow" set:html={t.h("loesungen-34")}></div>
+<h3 class="solution-h3" set:html={t.h("loesungen-35")}></h3>
+<p class="p1-small-light" set:html={t.h("loesungen-36")}></p>
 </div>
 <a class="btn-small-underline w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40 w-inline-block" data-wf--btn-small-new--variant="green" href="/loesungen/designsysteme">
-<div class="btn-small-text">Mehr erfahren</div>
+<div class="btn-small-text" set:html={t.h("loesungen-37")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </a>
 </div>
@@ -185,49 +187,49 @@ const cms = [
 <div class="padding-top-bottom _0-15rem-solutions">
 <div class="content-wrapper flex-vertical-center">
 <div class="solution-list-head flex-0-5rem-v">
-<h2 class="heading-h2-small">Service &amp; Vertrieb</h2>
-<p class="p2-base-light">Prozesse digitalisieren und Services effizienter gestalten.</p>
+<h2 class="heading-h2-small" set:html={t.h("loesungen-38")}></h2>
+<p class="p2-base-light" set:html={t.h("loesungen-39")}></p>
 </div>
 <div class="solutions-list-grid">
-<div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img alt="Diagramm einer vernetzten Benutzeroberfläche mit Verträgen, Produkten, Konfigurationen und Support symbolischen Elementen." class="image-68" loading="lazy" src="/images/Service.avif"/></div>
+<div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img class="image-68" loading="lazy" {...t.img("loesungen-40")}/></div>
 <div class="solutions-list-text-wrapper">
 <div class="solution-list-text">
-<div class="solution-eyebrow">Service- &amp; Vertriebsplattform</div>
-<h3 class="solution-h3">Digitale Beschleunigung für eure Prozesse.</h3>
-<p class="p1-small-light">Wir ersetzen langsame Abläufe durch digitale Plattformen, die eure Teams entlasten und eure Kunden durch einfache Bedienung begeistern.</p>
+<div class="solution-eyebrow" set:html={t.h("loesungen-41")}></div>
+<h3 class="solution-h3" set:html={t.h("loesungen-42")}></h3>
+<p class="p1-small-light" set:html={t.h("loesungen-43")}></p>
 </div>
 <a class="btn-small-underline w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40 w-inline-block" data-wf--btn-small-new--variant="green" href="/loesungen/service-vertriebsplattformen">
-<div class="btn-small-text">Mehr erfahren</div>
+<div class="btn-small-text" set:html={t.h("loesungen-44")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </a>
 </div>
 </div>
 <div class="solution-spacer-8rem"></div>
 <div class="solutions-list-grid">
-<div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img alt="Illustration zeigt Drag-and-Drop von Grafiken und Diagrammen von einem Dashboard auf ein Tablet." class="image-68" loading="lazy" src="/images/Vertrieb.avif"/></div>
+<div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img class="image-68" loading="lazy" {...t.img("loesungen-45")}/></div>
 <div class="solutions-list-text-wrapper">
 <div class="solution-list-text">
-<div class="solution-eyebrow">Vertriebs- &amp; Präsentationslösung</div>
-<h3 class="solution-h3">Zeit für einen starken Auftritt.</h3>
-<p class="p1-small-light">Überzeugend bis zum Klick: Wir schaffen interaktive Lösungen, mit denen euer Sales-Team bei jedem Kundentermin punktet.</p>
+<div class="solution-eyebrow" set:html={t.h("loesungen-46")}></div>
+<h3 class="solution-h3" set:html={t.h("loesungen-47")}></h3>
+<p class="p1-small-light" set:html={t.h("loesungen-48")}></p>
 </div>
 <a class="btn-small-underline w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40 w-inline-block" data-wf--btn-small-new--variant="green" href="/loesungen/vertriebs-praesentationsloesung">
-<div class="btn-small-text">Mehr erfahren</div>
+<div class="btn-small-text" set:html={t.h("loesungen-49")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </a>
 </div>
 </div>
 <div class="solution-spacer-8rem"></div>
 <div class="solutions-list-grid">
-<div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img alt="Kanban-Tafel mit den Spalten Offen, In Bearbeitung, Gelöst und einem verknüpften Diagramm." class="image-68" loading="lazy" src="/images/ServiceDesk.avif"/></div>
+<div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img class="image-68" loading="lazy" {...t.img("loesungen-50")}/></div>
 <div class="solutions-list-text-wrapper">
 <div class="solution-list-text">
-<div class="solution-eyebrow">ServiceDesk- &amp; Supportmanagement</div>
-<h3 class="solution-h3">Technisches Rückgrat für stabilen Betrieb.</h3>
-<p class="p1-small-light">Wir halten euch den Rücken frei und sorgen für die kontinuierliche Optimierung eurer Produkte nach dem Release.</p>
+<div class="solution-eyebrow" set:html={t.h("loesungen-51")}></div>
+<h3 class="solution-h3" set:html={t.h("loesungen-52")}></h3>
+<p class="p1-small-light" set:html={t.h("loesungen-53")}></p>
 </div>
 <a class="btn-small-underline w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40 w-inline-block" data-wf--btn-small-new--variant="green" href="/loesungen/servicedesk-und-support-management">
-<div class="btn-small-text">Mehr erfahren</div>
+<div class="btn-small-text" set:html={t.h("loesungen-54")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </a>
 </div>
