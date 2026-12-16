@@ -83,4 +83,53 @@ export const seiten = [
 			{ _type: "b_kundenlogos" },
 		],
 	},
+	// ------------------------------------------------------------ weitere Seiten
+	{
+		collection: "pages", slug: "projekte", quelle: "projekte", datei: "src/pages/projekte.astro",
+		title: "Projekte", wf_page: "64b6f43b7d860df2917ff7d3",
+		abschnitte: (T) => [
+			{ _type: "b_projekte", darstellung: "seitenanfang", titel: T.text(1), text: T.pt(2), auswahl: "alle" },
+			{ _type: "b_kundenlogos" },
+		],
+	},
+	{
+		collection: "pages", slug: "leistungen", quelle: "leistungen", datei: "src/pages/leistungen.astro",
+		title: "Leistungen", wf_page: "64b6f43b7d860df2917ff7d2",
+		abschnitte: (T) => {
+			const labels = (a, b) => range(a, b).map((n) => T.text(n)).join("\n");
+			return [
+				{ _type: "b_buehne", kicker: T.text(1), titel: T.text(2), text: T.pt(3), abstand: "mit Abstand unten" },
+				{ _type: "b_leistung_teaser", kicker: T.text(4), titel: T.text(5), text: T.pt(6), schlagworte: labels(7, 10), button_text: T.text(11), button_link: "/leistungen/beratung-strategie", bild: T.img(12), bildseite: "rechts", bildlage: "nach oben versetzt", hintergrund: true },
+				{ _type: "b_leistung_teaser", kicker: T.text(14), titel: T.text(15), text: T.pt(16), schlagworte: labels(17, 22), button_text: T.text(23), button_link: "/leistungen/ux-engineering", bild: T.img(13), bildseite: "links", bildlage: "normal" },
+				{ _type: "b_leistung_teaser", kicker: T.text(24), titel: T.text(25), text: T.pt(26), schlagworte: labels(27, 39), button_text: T.text(40), button_link: "/leistungen/softwareentwicklung", bild: T.img(41), bildseite: "rechts", bildlage: "normal" },
+				{ _type: "b_leistung_teaser", kicker: T.text(43), titel: T.text(44), text: T.pt(45), karte_titel: T.text(46), karte_button: T.text(47), karte_link: "/leistungen/data-intelligence-ki", schlagworte: labels(48, 52), button_text: T.text(53), button_link: "/leistungen/data-intelligence-ki", bild: T.img(42), bildseite: "links", bildlage: "nach unten versetzt", hintergrund: true },
+				{ _type: "b_leistung_teaser", kicker: T.text(54), titel: T.text(55), text: T.pt(56), schlagworte: labels(57, 59), bild: T.img(60), bildseite: "rechts", bildlage: "normal" },
+				{
+					_type: "b_schritte_animiert", kicker: T.text(61), titel: T.text(62),
+					schritte: [63, 65, 67, 69].map((n, i) => ({ titel: T.text(n), text: T.text(n + 1), animation: ["Analyse", "Konzept", "Umsetzung", "Betrieb"][i] })),
+					wf_ids: "a99b6d60-6f01-4753-ddd6-ce19b04113ba, f225363b-61a3-d839-e63d-bf5a15a4b6c5, 46189a09-ca86-5441-5ded-b1148300d8a0, eff57ae1-1490-e81b-32f0-effff86d1c80",
+				},
+				{ _type: "b_kundenlogos" },
+			];
+		},
+	},
+	{
+		collection: "leistungen", slug: "ux-engineering", quelle: "leistungen-ux-engineering", datei: "src/pages/leistungen/ux-engineering.astro",
+		title: "UX Engineering", wf_page: "650d79c7a99cf98717846bf1",
+		abschnitte: (T) => [
+			{ _type: "b_buehne", kicker: T.text(1), titel: T.text(2), text: T.pt(3), abstand: "kompakt" },
+			{ _type: "b_bild", bild: T.img(4), format: "breit", abstand: "normal", uebergang: "keiner" },
+			{
+				_type: "b_ux_ringe", kicker: T.text(5), titel: T.text(6), text: T.pt(7), mitte: T.text(8),
+				ring1_titel: T.text(9), ring1_text: T.text(10), ring2_titel: T.text(11), ring2_text: T.text(12),
+				liste1_titel: T.text(13), liste1: range(14, 19).map((n) => T.text(n)).join("\n"),
+				liste2_titel: T.text(20), liste2: range(21, 26).map((n) => T.text(n)).join("\n"),
+			},
+			{ _type: "b_leistungsliste", bild: T.img(27), kicker: T.text(28), titel: T.text(29), text: T.pt(30), punkte: punkte(T, 31, 4) },
+			{ _type: "b_bild", bild: T.img(43), format: "zentriert", abstand: "normal", uebergang: "keiner" },
+			{ _type: "b_projekte", kicker: T.text(44), titel: T.text(45), auswahl: "ux-engineering", abstand: "normal", button_text: T.text(46), button_link: "/projekte" },
+			{ _type: "b_statement", bild: T.img(47), titel: T.text(48), button_text: T.text(49), button_link: "/kontakt", position: "rechts", wf_ids: "23a99943-0a5f-3fd0-1e14-2133e6896a32" },
+			{ _type: "b_kundenlogos" },
+		],
+	},
 ];

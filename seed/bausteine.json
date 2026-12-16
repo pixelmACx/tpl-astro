@@ -27,6 +27,18 @@
        "slug": "text",
        "label": "Text",
        "type": "portableText"
+      },
+      {
+       "slug": "abstand",
+       "label": "Abstand",
+       "type": "select",
+       "validation": {
+        "options": [
+         "standard",
+         "kompakt",
+         "mit Abstand unten"
+        ]
+       }
       }
      ]
     }
@@ -165,7 +177,7 @@
   {
    "slug": "b_leistungsliste",
    "label": "Punkte-Liste nummeriert",
-   "description": "Überschrift, Einleitung und nummerierte Punkte auf hellblauem Grund",
+   "description": "Überschrift, Einleitung und nummerierte Punkte. Ohne Bild auf hellblauem Grund, mit Bild steht es neben der Überschrift.",
    "icon": "list-numbers",
    "category": "Inhalt",
    "currentVersion": 1,
@@ -199,6 +211,11 @@
          "breit"
         ]
        }
+      },
+      {
+       "slug": "bild",
+       "label": "Bild neben der Überschrift (optional)",
+       "type": "image"
       },
       {
        "slug": "punkte",
@@ -360,6 +377,33 @@
        "type": "text"
       },
       {
+       "slug": "text",
+       "label": "Text (nur am Seitenanfang)",
+       "type": "portableText"
+      },
+      {
+       "slug": "darstellung",
+       "label": "Darstellung",
+       "type": "select",
+       "validation": {
+        "options": [
+         "abschnitt",
+         "seitenanfang"
+        ]
+       }
+      },
+      {
+       "slug": "abstand",
+       "label": "Abstand",
+       "type": "select",
+       "validation": {
+        "options": [
+         "groß",
+         "normal"
+        ]
+       }
+      },
+      {
        "slug": "auswahl",
        "label": "Welche Projekte",
        "type": "select",
@@ -427,6 +471,234 @@
         "options": [
          "rechts",
          "links"
+        ]
+       }
+      },
+      {
+       "slug": "wf_ids",
+       "label": "Technisch: Animations-IDs (nicht ändern)",
+       "type": "string"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_leistung_teaser",
+   "label": "Leistungs-Teaser",
+   "description": "Text mit Schlagworten und Button neben einem Bild",
+   "icon": "rows",
+   "category": "Inhalt",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "kicker",
+       "label": "Kicker (kleine Zeile über der Überschrift)",
+       "type": "text"
+      },
+      {
+       "slug": "titel",
+       "label": "Überschrift",
+       "type": "text"
+      },
+      {
+       "slug": "text",
+       "label": "Text",
+       "type": "portableText"
+      },
+      {
+       "slug": "schlagworte",
+       "label": "Schlagworte (eins pro Zeile)",
+       "type": "text"
+      },
+      {
+       "slug": "button_text",
+       "label": "Button: Text",
+       "type": "string"
+      },
+      {
+       "slug": "button_link",
+       "label": "Button: Link",
+       "type": "string"
+      },
+      {
+       "slug": "bild",
+       "label": "Bild",
+       "type": "image"
+      },
+      {
+       "slug": "bildseite",
+       "label": "Bild auf der Seite",
+       "type": "select",
+       "validation": {
+        "options": [
+         "rechts",
+         "links"
+        ]
+       }
+      },
+      {
+       "slug": "bildlage",
+       "label": "Lage des Bildes",
+       "type": "select",
+       "validation": {
+        "options": [
+         "normal",
+         "nach oben versetzt",
+         "nach unten versetzt"
+        ]
+       }
+      },
+      {
+       "slug": "hintergrund",
+       "label": "Hellblauer Hintergrund",
+       "type": "boolean"
+      },
+      {
+       "slug": "karte_titel",
+       "label": "Hinweiskarte: Text (optional)",
+       "type": "text"
+      },
+      {
+       "slug": "karte_button",
+       "label": "Hinweiskarte: Button-Text",
+       "type": "string"
+      },
+      {
+       "slug": "karte_link",
+       "label": "Hinweiskarte: Link",
+       "type": "string"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_ux_ringe",
+   "label": "Zwei Kreise",
+   "description": "Grafik aus zwei überlappenden Ringen mit je einer Liste darunter",
+   "icon": "intersect",
+   "category": "Inhalt",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "kicker",
+       "label": "Kicker (kleine Zeile über der Überschrift)",
+       "type": "text"
+      },
+      {
+       "slug": "titel",
+       "label": "Überschrift",
+       "type": "text"
+      },
+      {
+       "slug": "text",
+       "label": "Text",
+       "type": "portableText"
+      },
+      {
+       "slug": "mitte",
+       "label": "Text in der Mitte",
+       "type": "text"
+      },
+      {
+       "slug": "ring1_titel",
+       "label": "Linker Ring: Titel",
+       "type": "text"
+      },
+      {
+       "slug": "ring1_text",
+       "label": "Linker Ring: Text",
+       "type": "text"
+      },
+      {
+       "slug": "ring2_titel",
+       "label": "Rechter Ring: Titel",
+       "type": "text"
+      },
+      {
+       "slug": "ring2_text",
+       "label": "Rechter Ring: Text",
+       "type": "text"
+      },
+      {
+       "slug": "liste1_titel",
+       "label": "Linke Liste: Überschrift",
+       "type": "text"
+      },
+      {
+       "slug": "liste1",
+       "label": "Linke Liste: Punkte (einer pro Zeile)",
+       "type": "text"
+      },
+      {
+       "slug": "liste2_titel",
+       "label": "Rechte Liste: Überschrift",
+       "type": "text"
+      },
+      {
+       "slug": "liste2",
+       "label": "Rechte Liste: Punkte (einer pro Zeile)",
+       "type": "text"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_schritte_animiert",
+   "label": "So arbeiten wir",
+   "description": "Schritte mit Animation links und Text rechts",
+   "icon": "steps",
+   "category": "Inhalt",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "kicker",
+       "label": "Kicker (kleine Zeile über der Überschrift)",
+       "type": "text"
+      },
+      {
+       "slug": "titel",
+       "label": "Überschrift",
+       "type": "text"
+      },
+      {
+       "slug": "schritte",
+       "label": "Schritte",
+       "type": "repeater",
+       "validation": {
+        "subFields": [
+         {
+          "slug": "titel",
+          "label": "Titel",
+          "type": "text"
+         },
+         {
+          "slug": "text",
+          "label": "Text",
+          "type": "text"
+         },
+         {
+          "slug": "animation",
+          "label": "Animation",
+          "type": "select",
+          "options": [
+           "Analyse",
+           "Konzept",
+           "Umsetzung",
+           "Betrieb"
+          ]
+         }
         ]
        }
       },
@@ -540,6 +812,9 @@
        "b_logos",
        "b_projekte",
        "b_statement",
+       "b_leistung_teaser",
+       "b_ux_ringe",
+       "b_schritte_animiert",
        "b_kundenlogos",
        "b_kontakt"
       ],
@@ -624,6 +899,9 @@
        "b_logos",
        "b_projekte",
        "b_statement",
+       "b_leistung_teaser",
+       "b_ux_ringe",
+       "b_schritte_animiert",
        "b_kundenlogos",
        "b_kontakt"
       ],
@@ -4897,6 +5175,306 @@
      "trennlinie": true,
      "wf_page": "64b6f43b7d860df2917ff7d1"
     }
+   },
+   {
+    "id": "pages-projekte",
+    "slug": "projekte",
+    "status": "published",
+    "data": {
+     "title": "Projekte",
+     "abschnitte": [
+      {
+       "_version": 1,
+       "_key": "projekte-0020",
+       "_type": "b_projekte",
+       "darstellung": "seitenanfang",
+       "titel": "Unsere\nProjekte",
+       "text": [
+        {
+         "_type": "block",
+         "_key": "projekte-001y",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "projekte-001z",
+           "text": "Mit unseren Applikationen geben wir Antworten auf reale Business-Herausforderungen. Die Ergebnisse sind so unterschiedlich wie die Unternehmen, für die wir arbeiten: manchmal ist es eine App oder ein Prototyp, dann wieder eine KI Software und oft ein ganzheitliches, digitales Geschäftsmodell.\n",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "auswahl": "alle"
+      },
+      {
+       "_version": 1,
+       "_key": "projekte-0021",
+       "_type": "b_kundenlogos"
+      }
+     ],
+     "seo_titel": "Projekte & Case Studies: Einblick in unsere Lösungen | the peak lab",
+     "seo_beschreibung": "Echte Lösungen für eure Business-Herausforderungen. Entdeckt unsere Referenzen von KI bis Cloud.",
+     "weiter_navigation": true,
+     "trennlinie": true,
+     "wf_page": "64b6f43b7d860df2917ff7d3"
+    }
+   },
+   {
+    "id": "pages-leistungen",
+    "slug": "leistungen",
+    "status": "published",
+    "data": {
+     "title": "Leistungen",
+     "abschnitte": [
+      {
+       "_version": 1,
+       "_key": "leistungen-002e",
+       "_type": "b_buehne",
+       "kicker": "Leistungen",
+       "titel": "Technologien ändern sich. Intelligenz bleibt.",
+       "text": [
+        {
+         "_type": "block",
+         "_key": "leistungen-0022",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "leistungen-0023",
+           "text": "Wir entwickeln, was Menschen brauchen – eure Mitarbeitenden, eure Zielgruppen, eure User. Von der ersten Idee bis zum fertigen Produkt begleiten wir euch konzeptionell und technologisch in allen Phasen. Dabei folgen wir keinem Hype, sondern trauen bei Entscheidungen unserer Erfahrung und unserem Wissen. Bauen nicht nur Code, sondern denken in funktionierenden Geschäftsmodellen.\n\nOb Web, native Apps oder komplexe Cloud-Services: Wir nutzen das Potenzial von Data Intelligence, um aus euren Herausforderungen echte Wettbewerbsvorteile zu machen – und intelligente Ergebnisse, die bleiben.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "abstand": "mit Abstand unten"
+      },
+      {
+       "_version": 1,
+       "_key": "leistungen-002f",
+       "_type": "b_leistung_teaser",
+       "kicker": "01 Beratung & Strategie",
+       "titel": "Wir verwandeln Anforderungen in Konzepte mit Substanz.",
+       "text": [
+        {
+         "_type": "block",
+         "_key": "leistungen-0024",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "leistungen-0025",
+           "text": "Bevor wir mit Entwicklung und Design starten, schaffen wir das technologische Fundament für euer Wachstum. Wir analysieren eure Geschäftsprozesse und Nutzungskontexte im Detail. Das Ergebnis? Eine Strategie, die nicht nur auf dem Papier überzeugt, sondern auch als belastbare Basis für ein skalierbares und zukunftssicheres Produkt.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "schlagworte": "Anforderungsmanagement\nProduktstrategie & -entwicklung\nDigitalstrategie\nKI Strategie",
+       "button_text": "Mehr erfahren",
+       "button_link": "/leistungen/beratung-strategie",
+       "bild": {
+        "provider": "external",
+        "id": "011XFWPM8W41YP0MND89PCQGSA",
+        "src": "/images/leistung-beratung.jpg",
+        "alt": "Mehrere Personen sitzen in einem Meetingraum. Ein Mann steht und erklärt etwas.",
+        "filename": "leistung-beratung.jpg"
+       },
+       "bildseite": "rechts",
+       "bildlage": "nach oben versetzt",
+       "hintergrund": true
+      },
+      {
+       "_version": 1,
+       "_key": "leistungen-002g",
+       "_type": "b_leistung_teaser",
+       "kicker": "02 UX Engineering",
+       "titel": "Wir machen Datenströme menschlich nutzbar.",
+       "text": [
+        {
+         "_type": "block",
+         "_key": "leistungen-0026",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "leistungen-0027",
+           "text": "Gute Software fühlt sich nicht nach Arbeit an. Ob Mobile App oder komplexe Business-Anwendung – wir überführen komplizierte Anforderungen in eine intuitive UX-Strategie. Unser Ziel: Komplexität radikal reduzieren und digitale Erlebnisse schaffen, die Nutzerinnen und Nutzer wirklich gern bedienen.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "schlagworte": "UX Engineering\nWireframing\nPrototyping\nUI Design\nDigital Branding\nUsability Testing",
+       "button_text": "Mehr erfahren",
+       "button_link": "/leistungen/ux-engineering",
+       "bild": {
+        "provider": "external",
+        "id": "01C8DZTPXZQ064C0YTVSZN1T0T",
+        "src": "/images/leistung-konzept.jpg",
+        "alt": "Eine Person mit tätowiertem Arm hält ein iPad. Daneben steht ein Laptop.",
+        "filename": "leistung-konzept.jpg"
+       },
+       "bildseite": "links",
+       "bildlage": "normal"
+      },
+      {
+       "_version": 1,
+       "_key": "leistungen-002h",
+       "_type": "b_leistung_teaser",
+       "kicker": "03 Softwareentwicklung & Cloud",
+       "titel": "Wir liefern die Architektur für euren Erfolg.",
+       "text": [
+        {
+         "_type": "block",
+         "_key": "leistungen-0028",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "leistungen-0029",
+           "text": "Die wichtigste Aufgabe von Software? Sie muss funktionieren. Wir liefern stabilen Code, der sicher skaliert und euer Business nachhaltig trägt. Dabei setzen wir auf Technologien, die heute sinnvoll sind und morgen noch laufen – von Web- bis Enterprise-Applikationen, immer sicher in der Cloud.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "schlagworte": "Android apps\niOS Apps\nWeb Apps\nWebseiten\nTypescript\nReact\nNext.JS\nEnterprise\nNestjs\nSpring\nCloud\nAWS\nMicrosoft Azure",
+       "button_text": "Mehr erfahren",
+       "button_link": "/leistungen/softwareentwicklung",
+       "bild": {
+        "provider": "external",
+        "id": "018TM0QHFQZ4F82GZC0AEYHA44",
+        "src": "/images/leistung-entwicklung.jpg",
+        "alt": "Ein Mann sitzt an einem Computer und programmiert etwas",
+        "filename": "leistung-entwicklung.jpg"
+       },
+       "bildseite": "rechts",
+       "bildlage": "normal"
+      },
+      {
+       "_version": 1,
+       "_key": "leistungen-002i",
+       "_type": "b_leistung_teaser",
+       "kicker": "04 Data Intelligence & KI",
+       "titel": "Wir verleihen Daten Intelligenz – mit Verstand.",
+       "text": [
+        {
+         "_type": "block",
+         "_key": "leistungen-002a",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "leistungen-002b",
+           "text": "KI ist bei uns kein Trend-Thema, sondern täglich genutztes Werkzeug. Unsere Modelle optimieren eure Abläufe autonom und intelligent. Wir liefern messbare Ergebnisse und echte Transformation statt vager Versprechen – damit eure Daten endlich das tun, was sie am besten können: Mehrwert schaffen.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "karte_titel": "Ist KI auch was für dein Unternehmen?",
+       "karte_button": "Mehr erfahren",
+       "karte_link": "/leistungen/data-intelligence-ki",
+       "schlagworte": "Künstliche Intelligenz\nPredictive Analytics\nMachine Learning\nData-Mining\nAnomaly Detection",
+       "button_text": "Mehr erfahren",
+       "button_link": "/leistungen/data-intelligence-ki",
+       "bild": {
+        "provider": "external",
+        "id": "019YYC95N1T4HEGYSFR7RTYHT4",
+        "src": "/images/leistung-data.jpg",
+        "alt": "Ein Mann sitzt gestikulierend vor einem Computer",
+        "filename": "leistung-data.jpg"
+       },
+       "bildseite": "links",
+       "bildlage": "nach unten versetzt",
+       "hintergrund": true
+      },
+      {
+       "_version": 1,
+       "_key": "leistungen-002j",
+       "_type": "b_leistung_teaser",
+       "kicker": "05 Test Engineering",
+       "titel": "Wir vertrauen nur dem, was wir selbst getestet haben.",
+       "text": [
+        {
+         "_type": "block",
+         "_key": "leistungen-002c",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "leistungen-002d",
+           "text": "Qualität ist bei uns kein nachträglicher Check, sondern Teil der DNA. Mit lückenlosem Testing und Code-Reviews garantieren wir höchste Standards für eure Lösung. Damit ihr und eure Kunden sich blind auf die Software verlassen können.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "schlagworte": "Testgetriebene Entwicklung\nAutomatisierte Tests (Cypress/PLAYWRIGHT)\nTestmanagement & Dokumentation (TestMO)",
+       "bild": {
+        "provider": "external",
+        "id": "01JH84RP24GF3Y2VJTC9KF89DR",
+        "src": "/images/leistung-testing.jpg",
+        "alt": "Ein Mann testet eine Software auf einem iPad und einem iPhone",
+        "filename": "leistung-testing.jpg"
+       },
+       "bildseite": "rechts",
+       "bildlage": "normal"
+      },
+      {
+       "_version": 1,
+       "_key": "leistungen-002k",
+       "_type": "b_schritte_animiert",
+       "kicker": "Wie wir arbeiten",
+       "titel": "Intelligenz hat bei uns Methode.",
+       "schritte": [
+        {
+         "_key": "leistungen-002l",
+         "titel": "Verstehen",
+         "text": "Wir hören zu, damit aus eurer Idee ein Konzept mit klarer Kante wird. Gemeinsam legen wir sinnvolle Ziele fest und entwickeln Strategien, die exakt in eure Prozesse greifen. Dabei immer im Fokus: eure User.",
+         "animation": "Analyse"
+        },
+        {
+         "_key": "leistungen-002m",
+         "titel": "Gestalten",
+         "text": "Wir brennen für optimale User Experience. Deshalb hinterfragen wir kontinuierlich und iterieren hart am Nutzerbedürfnis. Nur so reduzieren wir Komplexität und sichern die Qualität, die uns ausmacht.",
+         "animation": "Konzept"
+        },
+        {
+         "_key": "leistungen-002n",
+         "titel": "Umsetzen",
+         "text": "Egal ob Mobile, Web oder Enterprise: Wir bauen eure Lösung so, dass sie performant und flexibel bleibt. Wir binden euch direkt in unsere Sprints ein – für volle Transparenz und Software, die euer Business wirklich voranbringt.",
+         "animation": "Umsetzung"
+        },
+        {
+         "_key": "leistungen-002o",
+         "titel": "Verbessern",
+         "text": "Stillstand ist nicht unser Ding. Wir optimieren zeitnah, testen unter Realbedingungen und nutzen Datenintelligenz, um herauszufinden, was wirklich funktioniert. So bleibt eure Lösung immer einen Schritt voraus.",
+         "animation": "Betrieb"
+        }
+       ],
+       "wf_ids": "a99b6d60-6f01-4753-ddd6-ce19b04113ba, f225363b-61a3-d839-e63d-bf5a15a4b6c5, 46189a09-ca86-5441-5ded-b1148300d8a0, eff57ae1-1490-e81b-32f0-effff86d1c80"
+      },
+      {
+       "_version": 1,
+       "_key": "leistungen-002p",
+       "_type": "b_kundenlogos"
+      }
+     ],
+     "seo_titel": "Digitale Leistungen: Von Strategie bis Software & KI | the peak lab",
+     "seo_beschreibung": "Von der Idee zum Produkt. Wir begleiten euch mit Beratung, UX, Software & KI in allen Phasen.",
+     "weiter_navigation": true,
+     "trennlinie": true,
+     "wf_page": "64b6f43b7d860df2917ff7d2"
+    }
    }
   ],
   "leistungen": [
@@ -5446,6 +6024,192 @@
      "weiter_navigation": true,
      "trennlinie": true,
      "wf_page": "6512c0ca247b7737d8e04481"
+    }
+   },
+   {
+    "id": "leistungen-ux-engineering",
+    "slug": "ux-engineering",
+    "status": "published",
+    "data": {
+     "title": "UX Engineering",
+     "abschnitte": [
+      {
+       "_version": 1,
+       "_key": "ux-engineering-002w",
+       "_type": "b_buehne",
+       "kicker": "UX Engineering",
+       "titel": "Wir machen Datenströme für Menschen nutzbar.",
+       "text": [
+        {
+         "_type": "block",
+         "_key": "leistungen-ux-engineering-002q",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "leistungen-ux-engineering-002r",
+           "text": "Ob Mobile App, Business-Anwendung oder KI-Interface – unsere wichtigsten Begleiter sind die User. Mit einer ganzheitlichen UX-Strategie schaffen wir für euch klare Strukturen und intuitive Wege, die Komplexität radikal zu reduzieren. Für Software, die gerne genutzt wird.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "abstand": "kompakt"
+      },
+      {
+       "_version": 1,
+       "_key": "ux-engineering-002x",
+       "_type": "b_bild",
+       "bild": {
+        "provider": "external",
+        "id": "01Q0CBSKGZRJK5N0BYG9EQB3AY",
+        "src": "/images/konzept-header.webp",
+        "alt": "Draufsicht: Hände skizzieren ein App-Wireframe auf einem iPad neben einem Laptop mit geöffnetem Design-Tool",
+        "filename": "konzept-header.webp"
+       },
+       "format": "breit",
+       "abstand": "normal",
+       "uebergang": "keiner"
+      },
+      {
+       "_version": 1,
+       "_key": "ux-engineering-002y",
+       "_type": "b_ux_ringe",
+       "kicker": "Konzept & Design",
+       "titel": "UX- und UI-Design gehören für uns untrennbar zusammen.",
+       "text": [
+        {
+         "_type": "block",
+         "_key": "leistungen-ux-engineering-002s",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "leistungen-ux-engineering-002t",
+           "text": "Für ein nahtloses Zusammenspiel beider Aspekte arbeiten auch in unseren Teams Designer und Engineers eng zusammen und bringen Form und Funktion in ein userfreundliches Gleichgewicht.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "mitte": "Produkt",
+       "ring1_titel": "UX",
+       "ring1_text": "Strategische Plannung",
+       "ring2_titel": "UI",
+       "ring2_text": "Visuelle Gestaltung",
+       "liste1_titel": "User Experience Design:",
+       "liste1": "Zielgruppenanalysen\nNutzungskontext & -szenarien\nInformationsarchitektur\nWireframing & Prototyping\nInteraktionsdesign\nUX Consulting",
+       "liste2_titel": "User Interface Design:",
+       "liste2": "Farben, Formen & Typografie\nGrafiken & Bildsprache\nDesignsysteme\nMotion Design\nUI Consulting\nBarrierefreiheit"
+      },
+      {
+       "_version": 1,
+       "_key": "ux-engineering-002z",
+       "_type": "b_leistungsliste",
+       "bild": {
+        "provider": "external",
+        "id": "01R1G7FZ74EX71M601MEGS95CF",
+        "src": "/images/mittelpunkt.webp",
+        "alt": "Zwei Mitarbeiter im Gespräch im Büro von the peak lab",
+        "filename": "mittelpunkt.webp"
+       },
+       "kicker": "Wie wir arbeiten",
+       "titel": "Methoden für Menschen.",
+       "text": [
+        {
+         "_type": "block",
+         "_key": "leistungen-ux-engineering-002u",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "leistungen-ux-engineering-002v",
+           "text": "Eine nutzerzentrierte Lösung ist für uns ein digitales Produkt, das nicht nur gut aussieht, sondern sich auch gut anfühlt. Basis dafür sind immer eure strategischen Ziele – und eure Daten und Informationen. Sie verwandeln wir in eine ganzheitliche User-Experience, die euer Business einzigartig macht.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "punkte": [
+        {
+         "_key": "ux-engineering-0030",
+         "titel": "Analyse & Planung",
+         "text": "Wir wollen eure Ziele und Zielgruppen genau verstehen. Erst dann können wir ein funktionierendes UX- & UI-Design schaffen. Deshalb planen wir gewissenhaft, definieren gemeinsam die Vision eurer Anwendung und erarbeiten die UX-Strategie für den gesamten Gestaltungsprozess."
+        },
+        {
+         "_key": "ux-engineering-0031",
+         "titel": "Digital Branding",
+         "text": "Ganz gleich, ob eure Marke schon lange besteht oder gerade entsteht, wir transportieren sie erfolgreich in die digitale Welt. Dafür verwandeln wir eure Werte und Botschaften in visuelle Komponenten. Das Ergebnis ist ein umfassendes Digital Branding, das die Identität eures Unternehmens perfekt widerspiegelt."
+        },
+        {
+         "_key": "ux-engineering-0032",
+         "titel": "User Experience Design",
+         "text": "UX-Design hat die Kraft, eure Kunden langfristig zu binden. Dafür braucht es nahtlose Erlebnisse, die Komplexität in einfache Funktionen übersetzen. Um eure User und ihre Bedürfnisse genau kennenzulernen, kreieren wir Userflows und Prototypen. So gewinnen wir wertvolle Erkenntnisse, die direkt in das digitale Produkt einfließen."
+        },
+        {
+         "_key": "ux-engineering-0033",
+         "titel": "User Interface Design",
+         "text": "Mit der UX überzeugen wir inhaltlich, doch mit dem User Interface (UI) gewinnen wir das Herz. Dabei achten wir nicht nur auf Ästhetik, sondern auch auf eine einfache Weiterentwicklung der Anwendung. Wir optimieren die Interaktion, indem wir Blicke lenken, klare Botschaften senden und uns auf das Wesentliche konzentrieren – damit sich gute Software nicht nach Arbeit anfühlt."
+        }
+       ]
+      },
+      {
+       "_version": 1,
+       "_key": "ux-engineering-0034",
+       "_type": "b_bild",
+       "bild": {
+        "provider": "external",
+        "id": "01CFGYXT451JY4VHVR7VF4D1CF",
+        "src": "/images/max-design.webp",
+        "alt": "Mitarbeiter mit Kopfhörer arbeitet konzentriert an zwei Bildschirmen im Büro",
+        "filename": "max-design.webp"
+       },
+       "format": "zentriert",
+       "abstand": "normal",
+       "uebergang": "keiner"
+      },
+      {
+       "_version": 1,
+       "_key": "ux-engineering-0035",
+       "_type": "b_projekte",
+       "kicker": "Referenzen",
+       "titel": "Projekte, auf die\nwir stolz sind.",
+       "auswahl": "ux-engineering",
+       "abstand": "normal",
+       "button_text": "Weitere Projekte",
+       "button_link": "/projekte"
+      },
+      {
+       "_version": 1,
+       "_key": "ux-engineering-0036",
+       "_type": "b_statement",
+       "bild": {
+        "provider": "external",
+        "id": "01ZTHA6YF9ZT2B2JSNB4JF7HK9",
+        "src": "/images/laura-design.webp",
+        "alt": "Mitarbeiterin blickt nachdenklich auf ihren Laptop-Bildschirm im Büro",
+        "filename": "laura-design.webp"
+       },
+       "titel": "Ihr habt eine Projektidee? Dann meldet euch bei uns!",
+       "button_text": "Schreibt uns",
+       "button_link": "/kontakt",
+       "position": "rechts",
+       "wf_ids": "23a99943-0a5f-3fd0-1e14-2133e6896a32"
+      },
+      {
+       "_version": 1,
+       "_key": "ux-engineering-0037",
+       "_type": "b_kundenlogos"
+      }
+     ],
+     "seo_titel": "UX Enineering: Komplexe Daten intuitiv nutzen | the peak lab",
+     "seo_beschreibung": "Wir machen Datenströme für Menschen nutzbar. Erlebt intuitives Design für komplexe Anwendungen.",
+     "weiter_navigation": true,
+     "trennlinie": true,
+     "wf_page": "650d79c7a99cf98717846bf1"
     }
    }
   ]

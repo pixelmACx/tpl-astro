@@ -15,6 +15,9 @@ import Projekte from "./Projekte.astro";
 import Statement from "./Statement.astro";
 import Kundenlogos from "./Kundenlogos.astro";
 import Kontakt from "./Kontakt.astro";
+import LeistungTeaser from "./LeistungTeaser.astro";
+import UxRinge from "./UxRinge.astro";
+import SchritteAnimiert from "./SchritteAnimiert.astro";
 import "../../styles/bausteine.css";
 
 const components = defineBlockComponents<any>({
@@ -29,6 +32,9 @@ const components = defineBlockComponents<any>({
 	b_statement: Statement,
 	b_kundenlogos: Kundenlogos,
 	b_kontakt: Kontakt,
+	b_leistung_teaser: LeistungTeaser,
+	b_ux_ringe: UxRinge,
+	b_schritte_animiert: SchritteAnimiert,
 });
 ---
 <Blocks value={Astro.props.value ?? []} components={components} />

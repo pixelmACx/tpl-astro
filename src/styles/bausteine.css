@@ -13,3 +13,12 @@
 	.timeline-grid > .tl-i1,
 	.timeline-grid > .tl-i3 { grid-area: span 1 / span 1 / span 1 / span 1; }
 }
+
+/* Zwei Kreise (UX Engineering): Grafik über beide Spalten */
+.design-container > .ux-gfx-wrapper { grid-area: span 1 / span 2 / span 1 / span 2; }
+@media screen and (max-width: 767px) {
+	.design-container > .ux-gfx-wrapper { grid-column: span 1 / span 1; }
+}
+
+/* Leistungs-Teaser: der erste Teaser einer Folge hat im Original etwas weniger Abstand unter dem Text */
+:not(.leistung-teaser) + .leistung-teaser .teaser-kopf { margin-bottom: 2.5rem; }

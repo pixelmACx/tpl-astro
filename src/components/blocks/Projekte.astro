@@ -1,5 +1,6 @@
 ---
 // Projekte-Raster: Referenzen kommen automatisch aus der Collection "Referenzen"
+// Darstellung "seitenanfang": Hauptüberschrift + Text (Projekte-Seite), sonst Abschnitt mit Kicker
 import CmsList from "../CmsList.astro";
 import listen from "../../data/listen.json";
 import { t, has } from "./lib";
@@ -9,21 +10,36 @@ const liste: any =
 	kat === "startseite" ? listen.projekte_startseite
 	: kat === "alle" ? listen.projekte_alle
 	: { ...listen.projekte_kategorie, query: { ...listen.projekte_kategorie.query, where: { kategorie: kat } } };
+const anfang = b.darstellung === "seitenanfang";
+const pad = anfang ? "padding-top-bottom _21-15rem" : b.abstand === "normal" ? "padding-top-bottom normal both" : "padding-top-bottom _15rem";
 ---
 <section class="section-work">
 <div class="padding-side">
 <div class="main-container">
-<div class="padding-top-bottom _15rem">
-<div class="content-wrapper">
+<div class={pad}>
+<div class={anfang ? "content-wrapper projekte" : "content-wrapper"}>
 <div class="content-margin-btm">
+{anfang ? (
+<div class="wrapper ref-gap-6rem">
+<div class="content-margin-btm">
+<h1 class="heading-h1" set:html={t(b.titel)}></h1>
+</div>
+{has(b.text) && (
+<div class="sub-leine-wrapper _50">
+<p class="p2-base-light" set:html={t(b.text)}></p>
+</div>
+)}
+</div>
+) : (
 <div class="wrapper">
-<div class="content-margin-btm _6rem">
+<div class={b.abstand === "normal" ? "content-margin-btm _6rem side" : "content-margin-btm _6rem"}>
 {has(b.kicker) && <h4 class="p2-base-light coral" set:html={t(b.kicker)}></h4>}
 <h2 class="heading-h2" set:html={t(b.titel)}></h2>
 </div>
 </div>
+)}
 </div>
-<div class="ref-wrapper padding-side-6-5rem _7-5rembtm">
+<div class={anfang ? "ref-wrapper padding-side-6-5rem" : "ref-wrapper padding-side-6-5rem _7-5rembtm"}>
 <div class="ref-container">
 <CmsList {...liste} />
 </div>

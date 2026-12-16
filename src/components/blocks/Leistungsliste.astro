@@ -1,11 +1,72 @@
 ---
-// Leistungsliste: Kicker, Überschrift, Einleitung und nummerierte Punkte auf hellblauem Grund
-import { t, has } from "./lib";
+// Punkte-Liste nummeriert: Kicker, Überschrift, Einleitung und nummerierte Punkte.
+// Ohne Bild auf hellblauem Grund; mit Bild steht das Bild neben der Überschrift (weißer Grund).
+import { t, has, img } from "./lib";
 const { value: b } = Astro.props as { value: Record<string, any> };
 const BREITE: Record<string, string> = { schmal: "_60", mittel: "_70", breit: "_80" };
 const textbreite = BREITE[b.textbreite] ?? "_60";
 const punkte: any[] = Array.isArray(b.punkte) ? b.punkte : [];
+const mitBild = !!b.bild;
+const nr = (i: number) => String(i + 1).padStart(2, "0");
 ---
+{mitBild ? (
+<div>
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom normal">
+<div class="content-wrapper">
+<div class="wrapper gap-6-5rem">
+<div class="padding-side _6-5rem-konzept">
+<div class="flex vertical">
+<div class="flex-leistung">
+<div class="image-wrapper-design-konzept"><img class="image-31" loading="lazy" {...img(b.bild, Astro.locals as any, "100vw")}/></div>
+<div class="content-margin-btm">
+{has(b.kicker) && <h3 class="p2-base-light coral" set:html={t(b.kicker)}></h3>}
+<h2 class="heading-h2" set:html={t(b.titel)}></h2>
+</div>
+</div>
+</div>
+</div>
+{has(b.text) && (
+<div class="wrapper-text">
+<div class="wrapper _85">
+<p class="p2-base-light" set:html={t(b.text)}></p>
+</div>
+</div>
+)}
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="padding-side">
+<div class="main-container">
+{punkte.map((p, i) => (
+<div class={i === punkte.length - 1 ? "content-margin-btm _15rem" : "content-margin-btm _5-5rem"}>
+<div class="flex end data">
+<div class="wrapper _80 flex-horizontal">
+<div class="number">
+<div class="number-wrapper flex-horizontal">
+<div class="heading-h3 medium">{nr(i)}</div>
+<div class="line-container">
+<div class="div-block-23"></div>
+</div>
+</div>
+</div>
+<div class="text-wrapper _4rem-right">
+<div class="wrapper _2-5rem">
+<h3 class="heading-h3" set:html={t(p.titel)}></h3>
+</div>
+<p class="p1-small-light" set:html={t(p.text)}></p>
+</div>
+</div>
+</div>
+</div>
+))}
+</div>
+</div>
+</div>
+) : (
 <section class="section color-padding">
 <div class="padding-side-color" id="leistungen">
 <div class="main-container">
@@ -30,7 +91,7 @@ const punkte: any[] = Array.isArray(b.punkte) ? b.punkte : [];
 <div class="wrapper _80 flex-horizontal">
 <div class="number">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">{String(i + 1).padStart(2, "0")}</div>
+<div class="heading-h3 medium">{nr(i)}</div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
@@ -51,3 +112,4 @@ const punkte: any[] = Array.isArray(b.punkte) ? b.punkte : [];
 </div>
 </div>
 </section>
+)}

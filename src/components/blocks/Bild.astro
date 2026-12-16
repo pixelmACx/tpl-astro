@@ -17,7 +17,7 @@ const pad = ABSTAND[b.abstand] ?? ABSTAND.normal;
 const band = b.uebergang === "nach unten" ? "black-bg-btm lightblue" : b.uebergang === "nach oben" ? "black-bg-btm lightblue top" : "";
 const a = img(b.bild, Astro.locals as any, format === "zentriert" ? "(max-width: 1650px) 100vw, 1650px" : "(max-width: 1920px) 100vw, 1920px");
 ---
-<div class={format === "schmal" ? "section" : undefined}>
+<div class={format === "schmal" ? "section" : band ? undefined : "section-2"}>
 <div class="padding-side">
 <div class="main-container">
 <div class={pad}>

@@ -1,0 +1,41 @@
+---
+// So arbeiten wir: Schritte mit Animation (Lottie) links und Text rechts
+import { t, has, list } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+const schritte: any[] = Array.isArray(b.schritte) ? b.schritte : [];
+const ids = list(String(b.wf_ids ?? "").replace(/,/g, "\n"));
+const ANIM: Record<string, string> = { "Analyse": "leistungen-01", "Konzept": "leistungen-02", "Umsetzung": "leistungen-03", "Betrieb": "leistungen-04" };
+---
+<section class="section-howwework color-padding _20rem">
+<div class="padding-side-color _6-5rem">
+<div class="main-container">
+<div class="padding-top-bottom _12rem">
+<div class="content-wrapper">
+<div class="content-margin-btm">
+<div class="content-margin-btm _8rem">
+<div class="wrapper _60">
+{has(b.kicker) && <h3 class="p2-base-light coral" set:html={t(b.kicker)}></h3>}
+<h2 class="heading-h2" set:html={t(b.titel)}></h2>
+</div>
+</div>
+{schritte.map((s, i) => (
+<div class={i < schritte.length - 1 ? "flex start _10rem_btm" : "flex start"}>
+<div class={["howwework-img-wrapper", i === 2 && "z-03", i === 3 && "z-04"].filter(Boolean).join(" ")}>
+<div class="leistung-01" data-animation-type="lottie" data-autoplay="0" data-default-duration="2" data-direction="1" data-duration="0" data-is-ix2-target="1" data-loading="eager" data-loop="0" data-renderer="svg" data-src={`/documents/${ANIM[s.animation] ?? `leistungen-0${Math.min(i + 1, 4)}`}.json`} data-w-id={ids[i]}></div>
+</div>
+<div class="howwework-item">
+<div class="content-margin-btm _2-5rem">
+<h3 class="heading-h3" set:html={t(s.titel)}></h3>
+</div>
+<div class="stick-text_detail steps1">
+<p class="p1-small-light" set:html={t(s.text)}></p>
+</div>
+</div>
+</div>
+))}
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
