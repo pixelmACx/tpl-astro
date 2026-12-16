@@ -484,7 +484,7 @@ def route_body(sample, coll):
         # Ende von main-wrapper: letzte Kinder (gemeinsame Vorlage) bleiben im Code
         suf_html = "SUFFIX"
         end = body.rindex("<Footer />") + len("<Footer />\n</div>")
-    open_tag = '<main class={page.mainClass}>' if tag == "main" else '<div class={page.mainClass}>'
+    open_tag = '<main class={page.mainClass} {...page.edit}>' if tag == "main" else '<div class={page.mainClass} {...page.edit}>'
     close_tag = "</main>" if tag == "main" else "</div>"
     inner = '\n<Fragment set:html={page.css} />\n<Fragment set:html={page.html} />\n'
     if tag != "main":

@@ -12,9 +12,15 @@ const DEFAULTS = import.meta.glob("../data/seiten/*.json", { eager: true, import
 
 export async function pageTexts<S extends { title: string; description?: string } & Record<string, any>>(Astro: AstroGlobal, key: string, seo: S) {
 	let data: Record<string, any> = {};
+	// Bearbeitungsmodus: Klick auf einen Text öffnet den Eintrag im Admin (Feld "inhalte").
+	// Außerhalb des Bearbeitungsmodus bleibt das Objekt leer.
+	let edit: Record<string, string> = {};
 	try {
 		const { entry, cacheHint } = await getEmDashEntry("seiten", key);
-		if (entry) data = entry.data as Record<string, any>;
+		if (entry) {
+			data = entry.data as Record<string, any>;
+			edit = ((entry as any).edit?.inhalte as Record<string, string> | undefined) ?? {};
+		}
 		if (Astro.cache?.enabled && cacheHint) Astro.cache.set(cacheHint);
 	} catch {
 		// CMS nicht erreichbar: Originalinhalte anzeigen
@@ -58,5 +64,5 @@ export async function pageTexts<S extends { title: string; description?: string 
 		for (const f of ["ogDescription", "twitterDescription"] as const) if (seo[f] === seo.description) (out as any)[f] = data.seo_beschreibung;
 		(out as any).description = data.seo_beschreibung;
 	}
-	return { h, rich: h, img, seo: out };
+	return { h, rich: h, img, seo: out, edit };
 }

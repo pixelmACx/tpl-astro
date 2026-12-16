@@ -295,7 +295,7 @@ for route, key, label in PAGES:
                         k = add(c, "text_html", {"html": h}, section_no, txt)
                         mode = "html"
                 edits.append((c.start_end, c.end_start, ""))
-                edits.append((c.start_end - 1, c.start_end - 1, f" set:html={{t.h(\"{k}\")}}"))
+                edits.append((c.start_end - 1, c.start_end - 1, f" {{...t.edit}} set:html={{t.h(\"{k}\")}}"))
                 defaults[k] = {"html": inner(src, c)}
                 continue
             walk(c, section_no)

@@ -29,7 +29,7 @@ const cms = [
 <WebflowLayout seo={page.seo} wfPage={page.wfPage}>
 <div class="page-wrapper">
 <Nav />
-<main class={page.mainClass}>
+<main class={page.mainClass} {...page.edit}>
 <Fragment set:html={page.css} />
 <Fragment set:html={page.html} />
 </main>

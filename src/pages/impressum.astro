@@ -46,7 +46,7 @@ const t = await pageTexts(Astro, "impressum", seo);
 <div class="padding-top-bottom _21-9rem">
 <div class="content-wrapper">
 <div class="content-margin-btm _3rem">
-<h1 class="heading-h2" set:html={t.h("impressum-1")}></h1>
+<h1 class="heading-h2" {...t.edit} set:html={t.h("impressum-1")}></h1>
 </div>
 </div>
 </div>
@@ -59,7 +59,7 @@ const t = await pageTexts(Astro, "impressum", seo);
 <div class="padding-top-bottom _15rem-btm">
 <div class="content-wrapper">
 <div class="content-margin-btm _7-5rem">
-<p class="p2-base-light" set:html={t.h("impressum-2")}></p>
+<p class="p2-base-light" {...t.edit} set:html={t.h("impressum-2")}></p>
 </div>
 </div>
 </div>

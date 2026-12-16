@@ -84,14 +84,14 @@ const t = await pageTexts(Astro, "karriere", seo);
 <div class="content-margin-btm _6rem">
 <div class="flex">
 <div class="wrapper maxw80">
-<h1 class="heading-h1" set:html={t.h("karriere-1")}></h1>
+<h1 class="heading-h1" {...t.edit} set:html={t.h("karriere-1")}></h1>
 </div>
 </div>
 </div>
 <div class="flex karriere">
 <div class="div-block-32">
 <div class="wrapper maxw55">
-<p class="p3-large-light" set:html={t.h("karriere-2")}></p>
+<p class="p3-large-light" {...t.edit} set:html={t.h("karriere-2")}></p>
 </div>
 </div>
 <div class="wrapper">
@@ -99,7 +99,7 @@ const t = await pageTexts(Astro, "karriere", seo);
 <a class="btn-medium w-inline-block" data-w-id="ead82154-14d5-e122-0f83-176b6224c5f4" href="#open-jobs">
 <div class="btn-wrapper-main">
 <div class="btn-content-wrapper">
-<div class="btn-medium-text" set:html={t.h("karriere-3")}></div>
+<div class="btn-medium-text" {...t.edit} set:html={t.h("karriere-3")}></div>
 <div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </div>
 <div class="btn-line-green"></div>
@@ -136,9 +136,9 @@ const t = await pageTexts(Astro, "karriere", seo);
 <div class="flex vertical-center">
 <div class="wrapper _3rembtm">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3" set:html={t.h("karriere-5")}></h3>
+<h3 class="heading-h3" {...t.edit} set:html={t.h("karriere-5")}></h3>
 </div>
-<p class="p1-small-light" set:html={t.h("karriere-6")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("karriere-6")}></p>
 </div>
 </div>
 </div>
@@ -159,12 +159,12 @@ const t = await pageTexts(Astro, "karriere", seo);
 <div class="padding-top-bottom _15rem">
 <div class="flex-vertical">
 <div class="content-margin-btm _5rem">
-<h2 class="heading-h2" set:html={t.h("karriere-8")}></h2>
+<h2 class="heading-h2" {...t.edit} set:html={t.h("karriere-8")}></h2>
 </div>
 <div class="scroll-text-box">
 <div class="text-2column">
-<p class="p1-small-light" set:html={t.h("karriere-9")}></p>
-<p class="p1-small-light" set:html={t.h("karriere-10")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("karriere-9")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("karriere-10")}></p>
 </div>
 </div>
 </div>
@@ -178,7 +178,7 @@ const t = await pageTexts(Astro, "karriere", seo);
 <div class="padding-top-bottom _15rem">
 <div class="content-wrapper">
 <div class="content-margin-btm _15rem">
-<h2 class="heading-h2" set:html={t.h("karriere-11")}></h2>
+<h2 class="heading-h2" {...t.edit} set:html={t.h("karriere-11")}></h2>
 </div>
 <div class="scroll-container _7-5rem">
 <div class="fixed-box">
@@ -192,9 +192,9 @@ const t = await pageTexts(Astro, "karriere", seo);
 <div class="scroll-wrapper">
 <div class="scroll-text-box">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3" set:html={t.h("karriere-12")}></h3>
+<h3 class="heading-h3" {...t.edit} set:html={t.h("karriere-12")}></h3>
 </div>
-<p class="p1-small-light" set:html={t.h("karriere-13")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("karriere-13")}></p>
 </div>
 </div>
 </div>
@@ -211,9 +211,9 @@ const t = await pageTexts(Astro, "karriere", seo);
 <div class="scroll-wrapper">
 <div class="scroll-text-box">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3" set:html={t.h("karriere-14")}></h3>
+<h3 class="heading-h3" {...t.edit} set:html={t.h("karriere-14")}></h3>
 </div>
-<p class="p1-small-light" set:html={t.h("karriere-15")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("karriere-15")}></p>
 </div>
 </div>
 </div>
@@ -230,9 +230,9 @@ const t = await pageTexts(Astro, "karriere", seo);
 <div class="scroll-wrapper">
 <div class="scroll-text-box">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3" set:html={t.h("karriere-16")}></h3>
+<h3 class="heading-h3" {...t.edit} set:html={t.h("karriere-16")}></h3>
 </div>
-<p class="p1-small-light" set:html={t.h("karriere-17")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("karriere-17")}></p>
 </div>
 </div>
 </div>
@@ -251,13 +251,13 @@ const t = await pageTexts(Astro, "karriere", seo);
 <div class="job-stage-img"><img class="full-image" loading="lazy" sizes="(max-width: 1920px) 100vw, 1920px" {...t.img("karriere-18")}/>
 <div class="job-stage-text-wrapper">
 <div class="div-block-31">
-<h3 class="heading-h3-pangea white-cursiv" set:html={t.h("karriere-19")}></h3>
+<h3 class="heading-h3-pangea white-cursiv" {...t.edit} set:html={t.h("karriere-19")}></h3>
 </div>
 <div>
 <div class="wrapper">
-<div class="p1-pangea-semi white" set:html={t.h("karriere-20")}></div>
+<div class="p1-pangea-semi white" {...t.edit} set:html={t.h("karriere-20")}></div>
 </div>
-<div class="p1-pangea-light white" set:html={t.h("karriere-21")}></div>
+<div class="p1-pangea-light white" {...t.edit} set:html={t.h("karriere-21")}></div>
 </div>
 </div>
 </div>
@@ -275,9 +275,9 @@ const t = await pageTexts(Astro, "karriere", seo);
 <div class="flex space-between _7rem-gap">
 <div class="column-50flex">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3" set:html={t.h("karriere-22")}></h3>
+<h3 class="heading-h3" {...t.edit} set:html={t.h("karriere-22")}></h3>
 </div>
-<p class="p1-small-light" set:html={t.h("karriere-23")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("karriere-23")}></p>
 </div>
 <div class="column-50flex">
 <div class="image-wrapper who09"><img class="full-image" loading="lazy" sizes="(max-width: 767px) 100vw, 550px" width="550" {...t.img("karriere-24")}/></div>
@@ -302,9 +302,9 @@ const t = await pageTexts(Astro, "karriere", seo);
 <div class="flex vertical-center">
 <div class="wrapper _3rem">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3" set:html={t.h("karriere-26")}></h3>
+<h3 class="heading-h3" {...t.edit} set:html={t.h("karriere-26")}></h3>
 </div>
-<p class="p1-small-light padding-right-1rem" set:html={t.h("karriere-27")}></p>
+<p class="p1-small-light padding-right-1rem" {...t.edit} set:html={t.h("karriere-27")}></p>
 </div>
 </div>
 </div>
@@ -319,7 +319,7 @@ const t = await pageTexts(Astro, "karriere", seo);
 <div class="padding-top-bottom _15rem">
 <div class="content-wrapper">
 <div class="content-margin-btm _6rem">
-<h2 class="heading-h2" set:html={t.h("karriere-28")}></h2>
+<h2 class="heading-h2" {...t.edit} set:html={t.h("karriere-28")}></h2>
 </div>
 <div class="content-margin-btm _6-5rem-side">
 <CmsList {...cms[0]} />
@@ -335,14 +335,14 @@ const t = await pageTexts(Astro, "karriere", seo);
 <div class="padding-top-bottom _15rem" id="open-jobs">
 <div class="content-wrapper">
 <div class="content-margin-btm _6rem">
-<h4 class="p2-base-light coral" set:html={t.h("karriere-29")}></h4>
-<h2 class="heading-h2" set:html={t.h("karriere-30")}></h2>
+<h4 class="p2-base-light coral" {...t.edit} set:html={t.h("karriere-29")}></h4>
+<h2 class="heading-h2" {...t.edit} set:html={t.h("karriere-30")}></h2>
 </div>
 <div class="content-margin-btm _12-5rem">
 <div class="flex karriere">
 <div class="grid">
 <div class="wrapper" id="w-node-f77feef0-b9aa-bd6f-1489-7c69446d07ac-917ff7d0">
-<p class="p2-base-light" set:html={t.h("karriere-31")}></p>
+<p class="p2-base-light" {...t.edit} set:html={t.h("karriere-31")}></p>
 </div>
 </div>
 </div>
@@ -361,63 +361,63 @@ const t = await pageTexts(Astro, "karriere", seo);
 <div class="padding-top-bottom _15rem">
 <div class="content-wrapper">
 <div class="content-margin-btm _6rem">
-<h2 class="heading-h2" set:html={t.h("karriere-32")}></h2>
+<h2 class="heading-h2" {...t.edit} set:html={t.h("karriere-32")}></h2>
 </div>
 <div class="content-margin-btm _6-5rem-side">
 <div class="w-layout-layout quick-stack wf-layout-layout" id="w-node-f00d4f0c-4e99-9889-e8fa-83c8efa59000-917ff7d0">
 <div class="w-layout-cell" id="w-node-f00d4f0c-4e99-9889-e8fa-83c8efa59001-917ff7d0">
 <div class="bullet">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium" set:html={t.h("karriere-33")}></div>
+<div class="heading-h3 medium" {...t.edit} set:html={t.h("karriere-33")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
 </div>
-<p class="p1-small-light" set:html={t.h("karriere-34")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("karriere-34")}></p>
 </div>
 </div>
 <div class="w-layout-cell" id="w-node-f00d4f0c-4e99-9889-e8fa-83c8efa59002-917ff7d0">
 <div class="bullet">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium" set:html={t.h("karriere-35")}></div>
+<div class="heading-h3 medium" {...t.edit} set:html={t.h("karriere-35")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
 </div>
-<p class="p1-small-light" set:html={t.h("karriere-36")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("karriere-36")}></p>
 </div>
 </div>
 <div class="w-layout-cell" id="w-node-_1e4664c9-2f4e-4a6b-c9f3-e507ca1b3f44-917ff7d0">
 <div class="bullet">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium" set:html={t.h("karriere-37")}></div>
+<div class="heading-h3 medium" {...t.edit} set:html={t.h("karriere-37")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
 </div>
-<p class="p1-small-light" set:html={t.h("karriere-38")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("karriere-38")}></p>
 </div>
 </div>
 <div class="w-layout-cell" id="w-node-_51f7f35b-ed55-316a-e6ff-6186637fea74-917ff7d0">
 <div class="bullet">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium" set:html={t.h("karriere-39")}></div>
+<div class="heading-h3 medium" {...t.edit} set:html={t.h("karriere-39")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
 </div>
-<p class="p1-small-light" set:html={t.h("karriere-40")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("karriere-40")}></p>
 </div>
 </div>
 <div class="w-layout-cell" id="w-node-_9ff64986-af04-97c0-1484-a44965a6ecae-917ff7d0">
 <div class="bullet">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium" set:html={t.h("karriere-41")}></div>
+<div class="heading-h3 medium" {...t.edit} set:html={t.h("karriere-41")}></div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
 </div>
-<p class="p1-small-light" set:html={t.h("karriere-42")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("karriere-42")}></p>
 </div>
 </div>
 <div class="w-layout-cell lastcell" id="w-node-e904e0af-4ab3-74ba-0bb9-e5e300dfceac-917ff7d0"></div>

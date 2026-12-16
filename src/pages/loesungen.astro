@@ -48,15 +48,15 @@ const t = await pageTexts(Astro, "loesungen", seo);
 <div class="content-margin-btm _6rem">
 <div class="flex">
 <div class="wrapper maxw80">
-<h3 class="p2-base-light coral" set:html={t.h("loesungen-1")}></h3>
-<h1 class="heading-h1" set:html={t.h("loesungen-2")}></h1>
+<h3 class="p2-base-light coral" {...t.edit} set:html={t.h("loesungen-1")}></h3>
+<h1 class="heading-h1" {...t.edit} set:html={t.h("loesungen-2")}></h1>
 </div>
 </div>
 </div>
 <div class="flex karriere">
 <div class="div-block-32">
 <div class="wrapper maxw80">
-<p class="p3-large-light" set:html={t.h("loesungen-3")}></p>
+<p class="p3-large-light" {...t.edit} set:html={t.h("loesungen-3")}></p>
 </div>
 </div>
 </div>
@@ -71,19 +71,19 @@ const t = await pageTexts(Astro, "loesungen", seo);
 <div class="padding-top-bottom _0-15rem-solutions">
 <div class="content-wrapper flex-vertical-center">
 <div class="solution-list-head flex-0-5rem-v">
-<h2 class="heading-h2-small" set:html={t.h("loesungen-4")}></h2>
-<p class="p2-base-light" set:html={t.h("loesungen-5")}></p>
+<h2 class="heading-h2-small" {...t.edit} set:html={t.h("loesungen-4")}></h2>
+<p class="p2-base-light" {...t.edit} set:html={t.h("loesungen-5")}></p>
 </div>
 <div class="solutions-list-grid">
 <div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img class="image-68" loading="lazy" {...t.img("loesungen-6")}/></div>
 <div class="solutions-list-text-wrapper">
 <div class="solution-list-text">
-<div class="solution-eyebrow" set:html={t.h("loesungen-7")}></div>
-<h3 class="solution-h3" set:html={t.h("loesungen-8")}></h3>
-<p class="p1-small-light" set:html={t.h("loesungen-9")}></p>
+<div class="solution-eyebrow" {...t.edit} set:html={t.h("loesungen-7")}></div>
+<h3 class="solution-h3" {...t.edit} set:html={t.h("loesungen-8")}></h3>
+<p class="p1-small-light" {...t.edit} set:html={t.h("loesungen-9")}></p>
 </div>
 <a class="btn-small-underline w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40 w-inline-block" data-wf--btn-small-new--variant="green" href="/loesungen/predictive-maintenance">
-<div class="btn-small-text" set:html={t.h("loesungen-10")}></div>
+<div class="btn-small-text" {...t.edit} set:html={t.h("loesungen-10")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </a>
 </div>
@@ -93,12 +93,12 @@ const t = await pageTexts(Astro, "loesungen", seo);
 <div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img class="image-68" loading="lazy" {...t.img("loesungen-11")}/></div>
 <div class="solutions-list-text-wrapper">
 <div class="solution-list-text">
-<div class="solution-eyebrow" set:html={t.h("loesungen-12")}></div>
-<h3 class="solution-h3" set:html={t.h("loesungen-13")}></h3>
-<p class="p1-small-light" set:html={t.h("loesungen-14")}></p>
+<div class="solution-eyebrow" {...t.edit} set:html={t.h("loesungen-12")}></div>
+<h3 class="solution-h3" {...t.edit} set:html={t.h("loesungen-13")}></h3>
+<p class="p1-small-light" {...t.edit} set:html={t.h("loesungen-14")}></p>
 </div>
 <a class="btn-small-underline w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40 w-inline-block" data-wf--btn-small-new--variant="green" href="/loesungen/data-lakehouse">
-<div class="btn-small-text" set:html={t.h("loesungen-15")}></div>
+<div class="btn-small-text" {...t.edit} set:html={t.h("loesungen-15")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </a>
 </div>
@@ -108,12 +108,12 @@ const t = await pageTexts(Astro, "loesungen", seo);
 <div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img class="image-68" loading="lazy" {...t.img("loesungen-16")}/></div>
 <div class="solutions-list-text-wrapper">
 <div class="solution-list-text">
-<div class="solution-eyebrow" set:html={t.h("loesungen-17")}></div>
-<h3 class="solution-h3" set:html={t.h("loesungen-18")}></h3>
-<p class="p1-small-light" set:html={t.h("loesungen-19")}></p>
+<div class="solution-eyebrow" {...t.edit} set:html={t.h("loesungen-17")}></div>
+<h3 class="solution-h3" {...t.edit} set:html={t.h("loesungen-18")}></h3>
+<p class="p1-small-light" {...t.edit} set:html={t.h("loesungen-19")}></p>
 </div>
 <a class="btn-small-underline w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40 w-inline-block" data-wf--btn-small-new--variant="green" href="/loesungen/custom-llm">
-<div class="btn-small-text" set:html={t.h("loesungen-20")}></div>
+<div class="btn-small-text" {...t.edit} set:html={t.h("loesungen-20")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </a>
 </div>
@@ -129,19 +129,19 @@ const t = await pageTexts(Astro, "loesungen", seo);
 <div class="padding-top-bottom _0-15rem-solutions">
 <div class="content-wrapper flex-vertical-center">
 <div class="solution-list-head flex-0-5rem-v">
-<h2 class="heading-h2-small" set:html={t.h("loesungen-21")}></h2>
-<p class="p2-base-light" set:html={t.h("loesungen-22")}></p>
+<h2 class="heading-h2-small" {...t.edit} set:html={t.h("loesungen-21")}></h2>
+<p class="p2-base-light" {...t.edit} set:html={t.h("loesungen-22")}></p>
 </div>
 <div class="solutions-list-grid">
 <div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img class="image-68" loading="lazy" {...t.img("loesungen-23")}/></div>
 <div class="solutions-list-text-wrapper">
 <div class="solution-list-text">
-<div class="solution-eyebrow" set:html={t.h("loesungen-24")}></div>
-<h3 class="solution-h3" set:html={t.h("loesungen-25")}></h3>
-<p class="p1-small-light" set:html={t.h("loesungen-26")}></p>
+<div class="solution-eyebrow" {...t.edit} set:html={t.h("loesungen-24")}></div>
+<h3 class="solution-h3" {...t.edit} set:html={t.h("loesungen-25")}></h3>
+<p class="p1-small-light" {...t.edit} set:html={t.h("loesungen-26")}></p>
 </div>
 <a class="btn-small-underline w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40 w-inline-block" data-wf--btn-small-new--variant="green" href="/loesungen/barrierefreiheit">
-<div class="btn-small-text" set:html={t.h("loesungen-27")}></div>
+<div class="btn-small-text" {...t.edit} set:html={t.h("loesungen-27")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </a>
 </div>
@@ -151,12 +151,12 @@ const t = await pageTexts(Astro, "loesungen", seo);
 <div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img class="image-68" loading="lazy" {...t.img("loesungen-28")}/></div>
 <div class="solutions-list-text-wrapper">
 <div class="solution-list-text">
-<div class="solution-eyebrow" set:html={t.h("loesungen-29")}></div>
-<h3 class="solution-h3" set:html={t.h("loesungen-30")}></h3>
-<p class="p1-small-light" set:html={t.h("loesungen-31")}></p>
+<div class="solution-eyebrow" {...t.edit} set:html={t.h("loesungen-29")}></div>
+<h3 class="solution-h3" {...t.edit} set:html={t.h("loesungen-30")}></h3>
+<p class="p1-small-light" {...t.edit} set:html={t.h("loesungen-31")}></p>
 </div>
 <a class="btn-small-underline w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40 w-inline-block" data-wf--btn-small-new--variant="green" href="/loesungen/rapid-prototyping">
-<div class="btn-small-text" set:html={t.h("loesungen-32")}></div>
+<div class="btn-small-text" {...t.edit} set:html={t.h("loesungen-32")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </a>
 </div>
@@ -166,12 +166,12 @@ const t = await pageTexts(Astro, "loesungen", seo);
 <div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img class="image-68" loading="lazy" {...t.img("loesungen-33")}/></div>
 <div class="solutions-list-text-wrapper">
 <div class="solution-list-text">
-<div class="solution-eyebrow" set:html={t.h("loesungen-34")}></div>
-<h3 class="solution-h3" set:html={t.h("loesungen-35")}></h3>
-<p class="p1-small-light" set:html={t.h("loesungen-36")}></p>
+<div class="solution-eyebrow" {...t.edit} set:html={t.h("loesungen-34")}></div>
+<h3 class="solution-h3" {...t.edit} set:html={t.h("loesungen-35")}></h3>
+<p class="p1-small-light" {...t.edit} set:html={t.h("loesungen-36")}></p>
 </div>
 <a class="btn-small-underline w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40 w-inline-block" data-wf--btn-small-new--variant="green" href="/loesungen/designsysteme">
-<div class="btn-small-text" set:html={t.h("loesungen-37")}></div>
+<div class="btn-small-text" {...t.edit} set:html={t.h("loesungen-37")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </a>
 </div>
@@ -187,19 +187,19 @@ const t = await pageTexts(Astro, "loesungen", seo);
 <div class="padding-top-bottom _0-15rem-solutions">
 <div class="content-wrapper flex-vertical-center">
 <div class="solution-list-head flex-0-5rem-v">
-<h2 class="heading-h2-small" set:html={t.h("loesungen-38")}></h2>
-<p class="p2-base-light" set:html={t.h("loesungen-39")}></p>
+<h2 class="heading-h2-small" {...t.edit} set:html={t.h("loesungen-38")}></h2>
+<p class="p2-base-light" {...t.edit} set:html={t.h("loesungen-39")}></p>
 </div>
 <div class="solutions-list-grid">
 <div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img class="image-68" loading="lazy" {...t.img("loesungen-40")}/></div>
 <div class="solutions-list-text-wrapper">
 <div class="solution-list-text">
-<div class="solution-eyebrow" set:html={t.h("loesungen-41")}></div>
-<h3 class="solution-h3" set:html={t.h("loesungen-42")}></h3>
-<p class="p1-small-light" set:html={t.h("loesungen-43")}></p>
+<div class="solution-eyebrow" {...t.edit} set:html={t.h("loesungen-41")}></div>
+<h3 class="solution-h3" {...t.edit} set:html={t.h("loesungen-42")}></h3>
+<p class="p1-small-light" {...t.edit} set:html={t.h("loesungen-43")}></p>
 </div>
 <a class="btn-small-underline w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40 w-inline-block" data-wf--btn-small-new--variant="green" href="/loesungen/service-vertriebsplattformen">
-<div class="btn-small-text" set:html={t.h("loesungen-44")}></div>
+<div class="btn-small-text" {...t.edit} set:html={t.h("loesungen-44")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </a>
 </div>
@@ -209,12 +209,12 @@ const t = await pageTexts(Astro, "loesungen", seo);
 <div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img class="image-68" loading="lazy" {...t.img("loesungen-45")}/></div>
 <div class="solutions-list-text-wrapper">
 <div class="solution-list-text">
-<div class="solution-eyebrow" set:html={t.h("loesungen-46")}></div>
-<h3 class="solution-h3" set:html={t.h("loesungen-47")}></h3>
-<p class="p1-small-light" set:html={t.h("loesungen-48")}></p>
+<div class="solution-eyebrow" {...t.edit} set:html={t.h("loesungen-46")}></div>
+<h3 class="solution-h3" {...t.edit} set:html={t.h("loesungen-47")}></h3>
+<p class="p1-small-light" {...t.edit} set:html={t.h("loesungen-48")}></p>
 </div>
 <a class="btn-small-underline w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40 w-inline-block" data-wf--btn-small-new--variant="green" href="/loesungen/vertriebs-praesentationsloesung">
-<div class="btn-small-text" set:html={t.h("loesungen-49")}></div>
+<div class="btn-small-text" {...t.edit} set:html={t.h("loesungen-49")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </a>
 </div>
@@ -224,12 +224,12 @@ const t = await pageTexts(Astro, "loesungen", seo);
 <div class="solutions-list-img-wrapper" data-w-id="e2bc923b-21fc-88b5-c9c7-62d291a32b8b"><img class="image-68" loading="lazy" {...t.img("loesungen-50")}/></div>
 <div class="solutions-list-text-wrapper">
 <div class="solution-list-text">
-<div class="solution-eyebrow" set:html={t.h("loesungen-51")}></div>
-<h3 class="solution-h3" set:html={t.h("loesungen-52")}></h3>
-<p class="p1-small-light" set:html={t.h("loesungen-53")}></p>
+<div class="solution-eyebrow" {...t.edit} set:html={t.h("loesungen-51")}></div>
+<h3 class="solution-h3" {...t.edit} set:html={t.h("loesungen-52")}></h3>
+<p class="p1-small-light" {...t.edit} set:html={t.h("loesungen-53")}></p>
 </div>
 <a class="btn-small-underline w-variant-55a6464c-d149-a67e-17f4-59d5b94cfc40 w-inline-block" data-wf--btn-small-new--variant="green" href="/loesungen/servicedesk-und-support-management">
-<div class="btn-small-text" set:html={t.h("loesungen-54")}></div>
+<div class="btn-small-text" {...t.edit} set:html={t.h("loesungen-54")}></div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </a>
 </div>

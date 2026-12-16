@@ -48,15 +48,15 @@ const t = await pageTexts(Astro, "kontakt", seo);
 <div class="content-margin-btm _6rem">
 <div class="flex">
 <div class="wrapper maxw80">
-<h2 class="p2-base-light coral" set:html={t.h("kontakt-1")}></h2>
-<h1 class="heading-h1" set:html={t.h("kontakt-2")}></h1>
+<h2 class="p2-base-light coral" {...t.edit} set:html={t.h("kontakt-1")}></h2>
+<h1 class="heading-h1" {...t.edit} set:html={t.h("kontakt-2")}></h1>
 </div>
 </div>
 </div>
 <div class="flex karriere">
 <div class="div-block-32">
 <div class="wrapper maxw80">
-<p class="p3-large-light" set:html={t.h("kontakt-3")}></p>
+<p class="p3-large-light" {...t.edit} set:html={t.h("kontakt-3")}></p>
 </div>
 </div>
 </div>
@@ -75,11 +75,11 @@ const t = await pageTexts(Astro, "kontakt", seo);
 <div class="wrapper">
 <div class="content-margin-btm _4rem">
 <div class="max-widht _40rem">
-<p class="p2-base-light" set:html={t.h("kontakt-4")}></p>
+<p class="p2-base-light" {...t.edit} set:html={t.h("kontakt-4")}></p>
 </div>
 </div>
 <div>
-<h3 class="heading-h3-bold" set:html={t.h("kontakt-5")}></h3>
+<h3 class="heading-h3-bold" {...t.edit} set:html={t.h("kontakt-5")}></h3>
 </div>
 </div>
 <div class="div-block-45" id="w-node-_85a71586-f51c-87cc-a162-8d99fe12bbde-917ff7d1">
@@ -98,11 +98,11 @@ const t = await pageTexts(Astro, "kontakt", seo);
 <a class="card-xxlarge rose w-inline-block" href="https://www.core-oldenburg.de">
 <div class="wrapper">
 <div class="content-margin-btm _1-8-rem">
-<div class="heading-h3" set:html={t.h("kontakt-6")}></div>
+<div class="heading-h3" {...t.edit} set:html={t.h("kontakt-6")}></div>
 </div>
 </div>
 <div class="kontakt-card-wrapper">
-<p class="p1-small-light" set:html={t.h("kontakt-7")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("kontakt-7")}></p>
 </div>
 </a>
 </div>

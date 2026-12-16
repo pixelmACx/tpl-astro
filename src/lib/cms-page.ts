@@ -45,5 +45,7 @@ export async function loadCmsPage(Astro: AstroGlobal, collection: string) {
 		css: data.seiten_css || "",
 		wfPage: data.wf_page || "",
 		mainClass: ["main-wrapper", data.seitenklasse].filter(Boolean).join(" "),
+		// Bearbeitungsmodus: Klick in den Inhalt öffnet den Eintrag im Admin (Feld "abschnitte")
+		edit: (((entry as any).edit?.abschnitte as Record<string, string> | undefined) ?? {}),
 	};
 }

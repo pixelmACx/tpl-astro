@@ -24,7 +24,7 @@ const t = await pageTexts(Astro, "bestaetigung", seo);
 <div class="padding-top-bottom _21-9rem">
 <div class="content-wrapper">
 <div class="content-margin-btm _3rem">
-<h2 class="heading-h2" set:html={t.h("bestaetigung-1")}></h2>
+<h2 class="heading-h2" {...t.edit} set:html={t.h("bestaetigung-1")}></h2>
 </div>
 </div>
 </div>
@@ -37,11 +37,11 @@ const t = await pageTexts(Astro, "bestaetigung", seo);
 <div class="padding-top-bottom _15rem-btm">
 <div class="content-wrapper">
 <div class="content-margin-btm _5rem-btm">
-<p class="p2-base-light" set:html={t.h("bestaetigung-2")}></p>
+<p class="p2-base-light" {...t.edit} set:html={t.h("bestaetigung-2")}></p>
 </div>
 <a class="btn-medium w-inline-block" data-w-id="b3ec7cfd-7e85-4ebe-1a4c-c77e7158c04d" href="/karriere">
 <div class="btn-content-wrapper">
-<div class="btn-medium-text" set:html={t.h("bestaetigung-3")}></div>
+<div class="btn-medium-text" {...t.edit} set:html={t.h("bestaetigung-3")}></div>
 <div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </div>
 <div class="btn-line-wrapper">

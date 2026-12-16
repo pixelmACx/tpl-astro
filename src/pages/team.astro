@@ -268,7 +268,7 @@ const t = await pageTexts(Astro, "team", seo);
 </div>
 <div class="team-stage-flex">
 <div class="stage-head-wrapper">
-<h1 class="heading-h1 white" set:html={t.h("team-1")}></h1>
+<h1 class="heading-h1 white" {...t.edit} set:html={t.h("team-1")}></h1>
 </div>
 </div>
 </div>
@@ -282,12 +282,12 @@ const t = await pageTexts(Astro, "team", seo);
 <div class="padding-top-bottom _15rem">
 <div class="content-wrapper">
 <div class="content-margin-btm _7-5rem">
-<p class="p3-large-light padding-r1rem" set:html={t.h("team-2")}></p>
+<p class="p3-large-light padding-r1rem" {...t.edit} set:html={t.h("team-2")}></p>
 </div>
 <a class="btn-medium w-inline-block" data-w-id="ead82154-14d5-e122-0f83-176b6224c5f4" href="/karriere">
 <div class="btn-wrapper-main">
 <div class="btn-content-wrapper">
-<div class="btn-medium-text" set:html={t.h("team-3")}></div>
+<div class="btn-medium-text" {...t.edit} set:html={t.h("team-3")}></div>
 <div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </div>
 <div class="btn-line-green"></div>
@@ -305,8 +305,8 @@ const t = await pageTexts(Astro, "team", seo);
 <div class="content-wrapper">
 <div class="content-margin-btm _3-5rem">
 <div class="wrapper _50">
-<h4 class="p2-base-light coral" set:html={t.h("team-4")}></h4>
-<h2 class="heading-h2" set:html={t.h("team-5")}></h2>
+<h4 class="p2-base-light coral" {...t.edit} set:html={t.h("team-4")}></h4>
+<h2 class="heading-h2" {...t.edit} set:html={t.h("team-5")}></h2>
 </div>
 </div>
 <div class="content-margin-btm">
@@ -314,31 +314,31 @@ const t = await pageTexts(Astro, "team", seo);
 <div class="column-one width-50">
 <div class="div-block-9">
 <div class="wrapper margin-btm-9">
-<p class="p2-base-light" set:html={t.h("team-6")}></p>
+<p class="p2-base-light" {...t.edit} set:html={t.h("team-6")}></p>
 </div>
 <div class="flex padding-left-6rem">
 <div class="number-block">
 <div class="numbers-wrapper">
-<div class="numbers" set:html={t.h("team-7")}></div>
+<div class="numbers" {...t.edit} set:html={t.h("team-7")}></div>
 </div>
 <div class="div-block-10"></div>
-<div class="text-block-2" set:html={t.h("team-8")}></div>
+<div class="text-block-2" {...t.edit} set:html={t.h("team-8")}></div>
 </div>
 <div class="number-block">
 <div class="numbers-wrapper">
-<div class="numbers" set:html={t.h("team-9")}></div>
-<div class="numbers-light" set:html={t.h("team-10")}></div>
+<div class="numbers" {...t.edit} set:html={t.h("team-9")}></div>
+<div class="numbers-light" {...t.edit} set:html={t.h("team-10")}></div>
 </div>
 <div class="div-block-10"></div>
-<div class="text-block-2" set:html={t.h("team-11")}></div>
+<div class="text-block-2" {...t.edit} set:html={t.h("team-11")}></div>
 </div>
 <div class="number-block">
 <div class="numbers-wrapper">
-<div class="numbers" set:html={t.h("team-12")}></div>
-<div class="numbers-light" set:html={t.h("team-13")}></div>
+<div class="numbers" {...t.edit} set:html={t.h("team-12")}></div>
+<div class="numbers-light" {...t.edit} set:html={t.h("team-13")}></div>
 </div>
 <div class="div-block-10"></div>
-<div class="text-block-2" set:html={t.h("team-14")}></div>
+<div class="text-block-2" {...t.edit} set:html={t.h("team-14")}></div>
 </div>
 </div>
 </div>
@@ -383,9 +383,9 @@ const t = await pageTexts(Astro, "team", seo);
 </div>
 <div class="column-50flex">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3" set:html={t.h("team-19")}></h3>
+<h3 class="heading-h3" {...t.edit} set:html={t.h("team-19")}></h3>
 </div>
-<p class="p1-small-light" set:html={t.h("team-20")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("team-20")}></p>
 </div>
 </div>
 </div>
@@ -411,12 +411,12 @@ const t = await pageTexts(Astro, "team", seo);
 <div class="content-wrapper">
 <div class="content-margin-btm _3-5rem">
 <div class="wrapper _50 _3rem-btm">
-<h4 class="p2-base-light coral" set:html={t.h("team-22")}></h4>
-<h2 class="heading-h2" set:html={t.h("team-23")}></h2>
+<h4 class="p2-base-light coral" {...t.edit} set:html={t.h("team-22")}></h4>
+<h2 class="heading-h2" {...t.edit} set:html={t.h("team-23")}></h2>
 </div>
 <div class="flex end">
 <div class="wrapper _60">
-<p class="p2-base-light" set:html={t.h("team-24")}></p>
+<p class="p2-base-light" {...t.edit} set:html={t.h("team-24")}></p>
 </div>
 </div>
 </div>
@@ -437,9 +437,9 @@ const t = await pageTexts(Astro, "team", seo);
 <div class="flex vertical-center">
 <div class="wrapper padding-side3rem">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3" set:html={t.h("team-26")}></h3>
+<h3 class="heading-h3" {...t.edit} set:html={t.h("team-26")}></h3>
 </div>
-<p class="p1-small-light" set:html={t.h("team-27")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("team-27")}></p>
 </div>
 </div>
 </div>
@@ -455,9 +455,9 @@ const t = await pageTexts(Astro, "team", seo);
 <div class="flex space-between _7rem-gap">
 <div class="column-50flex padding-side2rem">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3" set:html={t.h("team-28")}></h3>
+<h3 class="heading-h3" {...t.edit} set:html={t.h("team-28")}></h3>
 </div>
-<p class="p1-small-light" set:html={t.h("team-29")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("team-29")}></p>
 </div>
 <div class="column-50flex padding-top-2rem">
 <div class="image-wrapper who01"><img class="full-image" loading="lazy" sizes="(max-width: 767px) 100vw, 550px" width="550" {...t.img("team-30")}/></div>
@@ -482,9 +482,9 @@ const t = await pageTexts(Astro, "team", seo);
 <div class="flex vertical-center">
 <div class="wrapper padding-side3rem">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3" set:html={t.h("team-32")}></h3>
+<h3 class="heading-h3" {...t.edit} set:html={t.h("team-32")}></h3>
 </div>
-<p class="p1-small-light padding-right-1rem" set:html={t.h("team-33")}></p>
+<p class="p1-small-light padding-right-1rem" {...t.edit} set:html={t.h("team-33")}></p>
 </div>
 </div>
 </div>
@@ -500,9 +500,9 @@ const t = await pageTexts(Astro, "team", seo);
 <div class="flex space-between _7rem-gap">
 <div class="column-50flex padding-side2rem">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3" set:html={t.h("team-34")}></h3>
+<h3 class="heading-h3" {...t.edit} set:html={t.h("team-34")}></h3>
 </div>
-<p class="p1-small-light" set:html={t.h("team-35")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("team-35")}></p>
 </div>
 <div class="column-50flex">
 <div class="image-wrapper who09"><img class="full-image" loading="lazy" sizes="(max-width: 767px) 100vw, 550px" width="550" {...t.img("team-36")}/></div>
@@ -526,9 +526,9 @@ const t = await pageTexts(Astro, "team", seo);
 <div class="flex vertical-center">
 <div class="wrapper padding-side3rem">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3" set:html={t.h("team-38")}></h3>
+<h3 class="heading-h3" {...t.edit} set:html={t.h("team-38")}></h3>
 </div>
-<p class="p1-small-light padding-right-1rem" set:html={t.h("team-39")}></p>
+<p class="p1-small-light padding-right-1rem" {...t.edit} set:html={t.h("team-39")}></p>
 </div>
 </div>
 </div>

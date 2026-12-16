@@ -76,10 +76,10 @@ const t = await pageTexts(Astro, "projekte", seo);
 <div class="content-margin-btm">
 <div class="wrapper ref-gap-6rem">
 <div class="content-margin-btm">
-<h1 class="heading-h1" set:html={t.h("projekte-1")}></h1>
+<h1 class="heading-h1" {...t.edit} set:html={t.h("projekte-1")}></h1>
 </div>
 <div class="sub-leine-wrapper _50">
-<p class="p2-base-light" set:html={t.h("projekte-2")}></p>
+<p class="p2-base-light" {...t.edit} set:html={t.h("projekte-2")}></p>
 </div>
 </div>
 </div>

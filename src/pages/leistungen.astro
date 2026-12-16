@@ -62,15 +62,15 @@ const t = await pageTexts(Astro, "leistungen", seo);
 <div class="content-margin-btm _6rem">
 <div class="flex">
 <div class="wrapper maxw80">
-<h3 class="p2-base-light coral" set:html={t.h("leistungen-1")}></h3>
-<h1 class="heading-h1" set:html={t.h("leistungen-2")}></h1>
+<h3 class="p2-base-light coral" {...t.edit} set:html={t.h("leistungen-1")}></h3>
+<h1 class="heading-h1" {...t.edit} set:html={t.h("leistungen-2")}></h1>
 </div>
 </div>
 </div>
 <div class="flex karriere">
 <div class="div-block-32">
 <div class="wrapper maxw80">
-<p class="p3-large-light" set:html={t.h("leistungen-3")}></p>
+<p class="p3-large-light" {...t.edit} set:html={t.h("leistungen-3")}></p>
 </div>
 </div>
 </div>
@@ -88,34 +88,34 @@ const t = await pageTexts(Astro, "leistungen", seo);
 <div class="leistung-column-text">
 <div class="content-margin-btm _2-5rem">
 <div class="subhead-wrapper">
-<h3 class="p2-base-light coral" set:html={t.h("leistungen-4")}></h3>
+<h3 class="p2-base-light coral" {...t.edit} set:html={t.h("leistungen-4")}></h3>
 </div>
 <div class="head-wrapper margin-btm-2-5rem">
-<h2 class="heading-h3" set:html={t.h("leistungen-5")}></h2>
+<h2 class="heading-h3" {...t.edit} set:html={t.h("leistungen-5")}></h2>
 </div>
 <div class="paragraph-wrapper">
-<p class="p1-small-light" set:html={t.h("leistungen-6")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("leistungen-6")}></p>
 </div>
 </div>
 <div class="content-margin-btm _5rem">
 <div class="label-wrapper">
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-7")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-7")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-8")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-8")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-9")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-9")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-10")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-10")}></div>
 </div>
 </div>
 </div>
 <a class="btn-medium w-inline-block" data-w-id="b3ec7cfd-7e85-4ebe-1a4c-c77e7158c04d" href="/leistungen/beratung-strategie">
 <div class="btn-content-wrapper">
-<div class="btn-medium-text" set:html={t.h("leistungen-11")}></div>
+<div class="btn-medium-text" {...t.edit} set:html={t.h("leistungen-11")}></div>
 <div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </div>
 <div class="btn-line-wrapper">
@@ -145,40 +145,40 @@ const t = await pageTexts(Astro, "leistungen", seo);
 <div class="leistung-column-text">
 <div class="content-margin-btm _3rem">
 <div class="subhead-wrapper">
-<h3 class="p2-base-light coral" set:html={t.h("leistungen-14")}></h3>
+<h3 class="p2-base-light coral" {...t.edit} set:html={t.h("leistungen-14")}></h3>
 </div>
 <div class="head-wrapper margin-btm-2-5rem">
-<h2 class="heading-h3" set:html={t.h("leistungen-15")}></h2>
+<h2 class="heading-h3" {...t.edit} set:html={t.h("leistungen-15")}></h2>
 </div>
 <div class="paragraph-wrapper">
-<p class="p1-small-light" set:html={t.h("leistungen-16")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("leistungen-16")}></p>
 </div>
 </div>
 <div class="content-margin-btm _5rem">
 <div class="label-wrapper">
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-17")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-17")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-18")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-18")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-19")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-19")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-20")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-20")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-21")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-21")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-22")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-22")}></div>
 </div>
 </div>
 </div>
 <a class="btn-medium w-inline-block" data-w-id="b3ec7cfd-7e85-4ebe-1a4c-c77e7158c04d" href="/leistungen/ux-engineering">
 <div class="btn-content-wrapper">
-<div class="btn-medium-text" set:html={t.h("leistungen-23")}></div>
+<div class="btn-medium-text" {...t.edit} set:html={t.h("leistungen-23")}></div>
 <div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </div>
 <div class="btn-line-wrapper">
@@ -201,61 +201,61 @@ const t = await pageTexts(Astro, "leistungen", seo);
 <div class="leistung-column-text">
 <div class="content-margin-btm _3rem">
 <div class="subhead-wrapper">
-<h3 class="p2-base-light coral" set:html={t.h("leistungen-24")}></h3>
+<h3 class="p2-base-light coral" {...t.edit} set:html={t.h("leistungen-24")}></h3>
 </div>
 <div class="head-wrapper margin-btm-2-5rem">
-<h2 class="heading-h3" set:html={t.h("leistungen-25")}></h2>
+<h2 class="heading-h3" {...t.edit} set:html={t.h("leistungen-25")}></h2>
 </div>
 <div class="paragraph-wrapper">
-<p class="p1-small-light" set:html={t.h("leistungen-26")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("leistungen-26")}></p>
 </div>
 </div>
 <div class="content-margin-btm _5rem">
 <div class="label-wrapper">
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-27")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-27")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-28")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-28")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-29")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-29")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-30")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-30")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-31")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-31")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-32")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-32")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-33")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-33")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-34")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-34")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-35")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-35")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-36")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-36")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-37")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-37")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-38")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-38")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-39")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-39")}></div>
 </div>
 </div>
 </div>
 <a class="btn-medium w-inline-block" data-w-id="b3ec7cfd-7e85-4ebe-1a4c-c77e7158c04d" href="/leistungen/softwareentwicklung">
 <div class="btn-content-wrapper">
-<div class="btn-medium-text" set:html={t.h("leistungen-40")}></div>
+<div class="btn-medium-text" {...t.edit} set:html={t.h("leistungen-40")}></div>
 <div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </div>
 <div class="btn-line-wrapper">
@@ -284,27 +284,27 @@ const t = await pageTexts(Astro, "leistungen", seo);
 <div class="leistung-column-text">
 <div class="content-margin-btm _3rem">
 <div class="subhead-wrapper">
-<h3 class="p2-base-light coral" set:html={t.h("leistungen-43")}></h3>
+<h3 class="p2-base-light coral" {...t.edit} set:html={t.h("leistungen-43")}></h3>
 </div>
 <div class="head-wrapper margin-btm-2-5rem">
-<h2 class="heading-h3" set:html={t.h("leistungen-44")}></h2>
+<h2 class="heading-h3" {...t.edit} set:html={t.h("leistungen-44")}></h2>
 </div>
 <div class="paragraph-wrapper">
-<p class="p1-small-light" set:html={t.h("leistungen-45")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("leistungen-45")}></p>
 </div>
 </div>
 <div class="data-btn-wrapper-mobile">
 <a class="btn-xxlarge-data w-inline-block" data-w-id="c4309046-562a-7b8f-9138-be776740b646" href="/leistungen/data-intelligence-ki">
 <div class="wrapper">
 <div class="content-margin-btm _1-8-rem">
-<div class="heading-h3" set:html={t.h("leistungen-46")}></div>
+<div class="heading-h3" {...t.edit} set:html={t.h("leistungen-46")}></div>
 </div>
 </div>
 <div class="div-block-11">
 <div class="btn-wrapper">
 <div class="btn-content-wrapper">
 <div class="btn-text-small-wrapper">
-<div class="btn-small-text" set:html={t.h("leistungen-47")}></div>
+<div class="btn-small-text" {...t.edit} set:html={t.h("leistungen-47")}></div>
 </div>
 <div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </div>
@@ -318,25 +318,25 @@ const t = await pageTexts(Astro, "leistungen", seo);
 <div class="content-margin-btm _5rem">
 <div class="label-wrapper">
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-48")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-48")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-49")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-49")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-50")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-50")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-51")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-51")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-52")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-52")}></div>
 </div>
 </div>
 </div>
 <a class="btn-medium w-inline-block" data-w-id="b3ec7cfd-7e85-4ebe-1a4c-c77e7158c04d" href="/leistungen/data-intelligence-ki">
 <div class="btn-content-wrapper">
-<div class="btn-medium-text" set:html={t.h("leistungen-53")}></div>
+<div class="btn-medium-text" {...t.edit} set:html={t.h("leistungen-53")}></div>
 <div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
 </div>
 <div class="btn-line-wrapper">
@@ -360,24 +360,24 @@ const t = await pageTexts(Astro, "leistungen", seo);
 <div class="leistung-column-text">
 <div class="content-margin-btm _3rem">
 <div class="subhead-wrapper">
-<h3 class="p2-base-light coral" set:html={t.h("leistungen-54")}></h3>
+<h3 class="p2-base-light coral" {...t.edit} set:html={t.h("leistungen-54")}></h3>
 </div>
 <div class="head-wrapper margin-btm-2-5rem">
-<h2 class="heading-h3" set:html={t.h("leistungen-55")}></h2>
+<h2 class="heading-h3" {...t.edit} set:html={t.h("leistungen-55")}></h2>
 </div>
 <div class="paragraph-wrapper">
-<p class="p1-small-light" set:html={t.h("leistungen-56")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("leistungen-56")}></p>
 </div>
 </div>
 <div class="label-wrapper">
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-57")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-57")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-58")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-58")}></div>
 </div>
 <div class="label">
-<div class="label-txt" set:html={t.h("leistungen-59")}></div>
+<div class="label-txt" {...t.edit} set:html={t.h("leistungen-59")}></div>
 </div>
 </div>
 </div>
@@ -398,8 +398,8 @@ const t = await pageTexts(Astro, "leistungen", seo);
 <div class="content-margin-btm">
 <div class="content-margin-btm _8rem">
 <div class="wrapper _60">
-<h3 class="p2-base-light coral" set:html={t.h("leistungen-61")}></h3>
-<h2 class="heading-h2" set:html={t.h("leistungen-62")}></h2>
+<h3 class="p2-base-light coral" {...t.edit} set:html={t.h("leistungen-61")}></h3>
+<h2 class="heading-h2" {...t.edit} set:html={t.h("leistungen-62")}></h2>
 </div>
 </div>
 <div class="flex start _10rem_btm">
@@ -408,10 +408,10 @@ const t = await pageTexts(Astro, "leistungen", seo);
 </div>
 <div class="howwework-item">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3" set:html={t.h("leistungen-63")}></h3>
+<h3 class="heading-h3" {...t.edit} set:html={t.h("leistungen-63")}></h3>
 </div>
 <div class="stick-text_detail steps1">
-<p class="p1-small-light" set:html={t.h("leistungen-64")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("leistungen-64")}></p>
 </div>
 </div>
 </div>
@@ -421,10 +421,10 @@ const t = await pageTexts(Astro, "leistungen", seo);
 </div>
 <div class="howwework-item">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3" set:html={t.h("leistungen-65")}></h3>
+<h3 class="heading-h3" {...t.edit} set:html={t.h("leistungen-65")}></h3>
 </div>
 <div class="stick-text_detail steps1">
-<p class="p1-small-light" set:html={t.h("leistungen-66")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("leistungen-66")}></p>
 </div>
 </div>
 </div>
@@ -434,10 +434,10 @@ const t = await pageTexts(Astro, "leistungen", seo);
 </div>
 <div class="howwework-item">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3" set:html={t.h("leistungen-67")}></h3>
+<h3 class="heading-h3" {...t.edit} set:html={t.h("leistungen-67")}></h3>
 </div>
 <div class="stick-text_detail steps1">
-<p class="p1-small-light" set:html={t.h("leistungen-68")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("leistungen-68")}></p>
 </div>
 </div>
 </div>
@@ -447,10 +447,10 @@ const t = await pageTexts(Astro, "leistungen", seo);
 </div>
 <div class="howwework-item">
 <div class="content-margin-btm _2-5rem">
-<h3 class="heading-h3" set:html={t.h("leistungen-69")}></h3>
+<h3 class="heading-h3" {...t.edit} set:html={t.h("leistungen-69")}></h3>
 </div>
 <div class="stick-text_detail steps1">
-<p class="p1-small-light" set:html={t.h("leistungen-70")}></p>
+<p class="p1-small-light" {...t.edit} set:html={t.h("leistungen-70")}></p>
 </div>
 </div>
 </div>
