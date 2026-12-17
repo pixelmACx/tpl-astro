@@ -1,6 +1,6 @@
 ---
 // Bild: großes Bild über die Breite, zentriert oder schmal; optional mit farbigem Übergang
-import { img } from "./lib";
+import { img, dunkel } from "./lib";
 const { value: b } = Astro.props as { value: Record<string, any> };
 const format = b.format || "breit";
 // Abstand oben/unten (Webflow-Klassen)
@@ -11,12 +11,38 @@ const ABSTAND: Record<string, string> = {
 	"groß": "padding-top-bottom _15rem-btm",
 	"normal": "padding-top-bottom",
 	"rundum klein": "padding-top-bottom _7rem",
+	"rundum sehr klein": "padding-top-bottom _5rem",
 };
 const pad = ABSTAND[b.abstand] ?? ABSTAND.normal;
 // Übergang in die hellblaue Fläche darunter / darüber
-const band = b.uebergang === "nach unten" ? "black-bg-btm lightblue" : b.uebergang === "nach oben" ? "black-bg-btm lightblue top" : "";
-const a = img(b.bild, Astro.locals as any, format === "zentriert" ? "(max-width: 1650px) 100vw, 1650px" : "(max-width: 1920px) 100vw, 1920px");
+// (auf dunklen Seiten geht der Übergang in die schwarze Fläche)
+const dk = dunkel(Astro.locals);
+const band =
+	b.uebergang === "nach unten" ? (dk ? "black-bg-btm" : "black-bg-btm lightblue")
+	: b.uebergang === "nach unten (kurz)" ? (dk ? "black-bg-btm _30" : "black-bg-btm lightblue _30")
+	: b.uebergang === "nach oben" ? (dk ? "black-bg-top" : "black-bg-btm lightblue top")
+	: "";
+// Formate "rechts" (53rem, rechtsbündig) und "groß" (73rem, mittig) stehen in einem eigenen Abschnitt
+const eigenerAbschnitt = format === "rechts" || format === "groß";
+const SIZES: Record<string, string> = { zentriert: "(max-width: 1650px) 100vw, 1650px", rechts: "(max-width: 850px) 100vw, 850px", groß: "100vw" };
+const a = img(b.bild, Astro.locals as any, SIZES[format] ?? "(max-width: 1920px) 100vw, 1920px");
 ---
+{eigenerAbschnitt ? (
+<section class="section color-padding">
+<div class="padding-side">
+<div class="main-container">
+<div class={pad}>
+<div class="content-wrapper">
+<div class={format === "rechts" ? "flex end" : "flex horizontal-center"}>
+<div class={format === "rechts" ? "image-wrapper _53rem-width" : "image-wrapper _73rem-width"}><img loading="lazy" {...a}/></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+{band && <div class={band}></div>}
+</section>
+) : (
 <div class={format === "schmal" ? "section" : band ? undefined : "section-2"}>
 <div class="padding-side">
 <div class="main-container">
@@ -37,3 +63,4 @@ const a = img(b.bild, Astro.locals as any, format === "zentriert" ? "(max-width:
 {band && <div class={band}></div>}
 </div>
 </div>
+)}

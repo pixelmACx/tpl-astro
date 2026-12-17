@@ -65,3 +65,8 @@ export function wid(value: { wf_ids?: string } | undefined, n = 0, fallback?: st
 	const ids = list(String(value?.wf_ids ?? "").replace(/,/g, "\n"));
 	return ids[n] || fallback;
 }
+
+/** Steht der Baustein auf einer dunklen Seite? (setzt BausteinSeite.astro) */
+export function dunkel(locals: unknown): boolean {
+	return !!(locals as any)?.bausteinDunkel;
+}

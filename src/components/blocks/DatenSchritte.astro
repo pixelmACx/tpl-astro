@@ -1,0 +1,49 @@
+---
+// Text mit Bild und animierten Schritten (dunkel): Bild links unten, Text rechts,
+// darunter Schritte mit Daten-Animation (data-science-01 … 04)
+import { t, has, img, wid } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+const schritte: any[] = Array.isArray(b.schritte) ? b.schritte : [];
+const nr = (i: number) => String((i % 4) + 1).padStart(2, "0");
+---
+<section class="section">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom">
+<div class="content-wrapper">
+<div class="content-margin-btm _14rem">
+<div class="halfsection end">
+{b.bild && <div class="image-wrapper _33rem-width"><img class="image-23" loading="lazy" {...img(b.bild, Astro.locals as any, "100vw")}/></div>}
+<div class="halfwrapper _6rem">
+<div class="wrapper _39rem">
+<div class="content-margin-btm _3rem">
+{has(b.kicker) && <h4 class="p2-base-light coral" set:html={t(b.kicker)}></h4>}
+<h2 class="heading-h2 white" set:html={t(b.titel)}></h2>
+</div>
+{has(b.text) && <p class="p2-base-light white" set:html={t(b.text)}></p>}
+</div>
+</div>
+</div>
+</div>
+{schritte.map((s, i) => (
+<div class="content-margin-btm _12-5rem">
+<div class="flex data">
+<div class="wrapper _60">
+<div class="scroll-text-box">
+<div class="wrapper _2-5rem">
+<h3 class="heading-h3 white" set:html={t(s.titel)}></h3>
+</div>
+<p class="p1-small-light white" set:html={t(s.text)}></p>
+</div>
+</div>
+<div class="icon-wrapper">
+<div class="data-lottie" data-animation-type="lottie" data-autoplay="0" data-default-duration={i % 4 === 1 ? "6" : "2"} data-direction="1" data-duration="0" data-is-ix2-target="1" data-loading="eager" data-loop="0" data-renderer="svg" data-src={`/documents/data-science-${nr(i)}.json`} data-w-id={wid(b, i, "")}></div>
+</div>
+</div>
+</div>
+))}
+</div>
+</div>
+</div>
+</div>
+</section>

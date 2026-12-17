@@ -3,16 +3,41 @@
 // Darstellung "seitenanfang": Hauptüberschrift + Text (Projekte-Seite), sonst Abschnitt mit Kicker
 import CmsList from "../CmsList.astro";
 import listen from "../../data/listen.json";
-import { t, has } from "./lib";
+import { t, has, dunkel } from "./lib";
 const { value: b } = Astro.props as { value: Record<string, any> };
 const kat = b.auswahl || "alle";
+const dk = dunkel(Astro.locals);
 const liste: any =
-	kat === "startseite" ? listen.projekte_startseite
+	dk ? { ...listen.projekte_dunkel, query: kat === "alle" ? listen.projekte_dunkel.query : { ...listen.projekte_dunkel.query, where: { kategorie: kat } } }
+	: kat === "startseite" ? listen.projekte_startseite
 	: kat === "alle" ? listen.projekte_alle
 	: { ...listen.projekte_kategorie, query: { ...listen.projekte_kategorie.query, where: { kategorie: kat } } };
 const anfang = b.darstellung === "seitenanfang";
 const pad = anfang ? "padding-top-bottom _21-15rem" : b.abstand === "normal" ? "padding-top-bottom normal both" : "padding-top-bottom _15rem";
 ---
+{dk ? (
+<section class="section">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom _15rem">
+<div class="content-wrapper">
+<div class="content-margin-btm">
+<div class="wrapper">
+{has(b.kicker) && <h4 class="p2-base-light coral" set:html={t(b.kicker)}></h4>}
+<h2 class="heading-h2 white" set:html={t(b.titel)}></h2>
+</div>
+</div>
+<div class="ref-wrapper padding-side-6-5rem">
+<div class="ref-container">
+<CmsList {...liste} />
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+) : (
 <section class="section-work">
 <div class="padding-side">
 <div class="main-container">
@@ -62,3 +87,4 @@ const pad = anfang ? "padding-top-bottom _21-15rem" : b.abstand === "normal" ? "
 </div>
 </div>
 </section>
+)}

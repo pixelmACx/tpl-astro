@@ -18,6 +18,9 @@ import Kontakt from "./Kontakt.astro";
 import LeistungTeaser from "./LeistungTeaser.astro";
 import UxRinge from "./UxRinge.astro";
 import SchritteAnimiert from "./SchritteAnimiert.astro";
+import KiBuehne from "./KiBuehne.astro";
+import DatenSchritte from "./DatenSchritte.astro";
+import LogoKacheln from "./LogoKacheln.astro";
 import "../../styles/bausteine.css";
 
 const components = defineBlockComponents<any>({
@@ -35,6 +38,9 @@ const components = defineBlockComponents<any>({
 	b_leistung_teaser: LeistungTeaser,
 	b_ux_ringe: UxRinge,
 	b_schritte_animiert: SchritteAnimiert,
+	b_ki_buehne: KiBuehne,
+	b_daten_schritte: DatenSchritte,
+	b_logo_kacheln: LogoKacheln,
 });
 ---
 <Blocks value={Astro.props.value ?? []} components={components} />

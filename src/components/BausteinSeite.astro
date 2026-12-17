@@ -17,6 +17,8 @@ interface Props {
 const { page } = Astro.props;
 const d = page.data;
 const dunkel = !!d.dunkel;
+// Bausteine lesen das für ihre dunkle Variante (lib.ts: dunkel())
+(Astro.locals as any).bausteinDunkel = dunkel;
 const weiter = d.weiter_navigation !== false;
 ---
 <WebflowLayout seo={page.seo} wfPage={d.wf_page || "64b6f43b7d860df2917ff748"} bodyClass={dunkel ? "body-black" : undefined}>

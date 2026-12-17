@@ -1,0 +1,60 @@
+---
+// KI-Bühne: Seitenanfang mit Partikel-Animation (dunkel), darunter Einleitung und Sprung-Button
+import { t, has } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+---
+<section class="section-ki">
+<div aria-hidden="true" class="di-anim" data-di-anim="">
+<div class="anim-code-embed none w-embed w-script">
+<style is:inline>
+body{background-color:#232729 !important}
+.di-anim-canvas{display:block}
+</style>
+</div>
+</div>
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom _9rem">
+<div class="content-wrapper hight">
+<div class="stage-flex ki">
+<div class="stage-head-wrapper">
+{has(b.kicker) && <h4 class="p2-base-light coral" set:html={t(b.kicker)}></h4>}
+<h1 class="heading-h1 white" set:html={t(b.titel)}></h1>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="section">
+<div class="padding-side _16-5rem">
+<div class="main-container">
+<div class="padding-top-bottom _15-11rem">
+<div class="content-wrapper">
+<div class="content-margin-btm _7-5rem">
+<p class="p3-large-light-white padding-r1rem" set:html={t(b.text)}></p>
+</div>
+{has(b.button_text) && (
+<a class="btn-medium-white-text w-inline-block" data-w-id="2af04ab9-61e9-bf68-89f2-50a77b860f52" href={b.button_link || "#Leistung-Anker"}>
+<div class="btn-wrapper">
+<div class="btn-content-wrapper">
+<div class="btn-text-wrapper">
+<div class="btn-medium-text" set:html={t(b.button_text)}></div>
+</div>
+<div class="btn-arrow"><img alt="" class="btn-arrow-img-white" loading="lazy" src="/images/btn-arrow_white.svg"/></div>
+</div>
+<div class="btn-line-wrapper_alt">
+<div class="btn-next-line" style="height:0.25rem"></div>
+</div>
+</div>
+</a>
+)}
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+import "../../scripts/di-anim.js";
+</script>

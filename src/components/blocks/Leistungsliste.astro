@@ -1,12 +1,15 @@
 ---
 // Punkte-Liste nummeriert: Kicker, Überschrift, Einleitung und nummerierte Punkte.
 // Ohne Bild auf hellblauem Grund; mit Bild steht das Bild neben der Überschrift (weißer Grund).
-import { t, has, img } from "./lib";
+import { t, has, img, dunkel } from "./lib";
 const { value: b } = Astro.props as { value: Record<string, any> };
 const BREITE: Record<string, string> = { schmal: "_60", mittel: "_70", breit: "_80" };
 const textbreite = BREITE[b.textbreite] ?? "_60";
 const punkte: any[] = Array.isArray(b.punkte) ? b.punkte : [];
 const mitBild = !!b.bild;
+// Dunkle Seite: schwarzer Grund, weiße Schrift
+const dk = dunkel(Astro.locals);
+const w = (c: string) => (dk ? `${c} white` : c);
 const nr = (i: number) => String(i + 1).padStart(2, "0");
 ---
 {mitBild ? (
@@ -68,20 +71,21 @@ const nr = (i: number) => String(i + 1).padStart(2, "0");
 </div>
 ) : (
 <section class="section color-padding">
-<div class="padding-side-color" id="leistungen">
+{dk && <div class="anker" id="Leistung-Anker"></div>}
+<div class={dk ? "padding-side-color black" : "padding-side-color"} id="leistungen">
 <div class="main-container">
-<div class="padding-top-bottom _0-13rem">
+<div class={dk ? "padding-top-bottom _0-15rem" : "padding-top-bottom _0-13rem"}>
 <div class="content-wrapper">
 <div class="content-margin-btm _6rem">
 <div class="wrapper _60">
 {has(b.kicker) && <h4 class="p2-base-light coral" set:html={t(b.kicker)}></h4>}
-<h2 class="heading-h2" set:html={t(b.titel)}></h2>
+<h2 class={w("heading-h2")} set:html={t(b.titel)}></h2>
 </div>
 </div>
 {has(b.text) && (
 <div class="content-margin-btm _10rem">
 <div class={`wrapper ${textbreite}`}>
-<p class="p2-base-light" set:html={t(b.text)}></p>
+<p class={w("p2-base-light")} set:html={t(b.text)}></p>
 </div>
 </div>
 )}
@@ -91,7 +95,7 @@ const nr = (i: number) => String(i + 1).padStart(2, "0");
 <div class="wrapper _80 flex-horizontal">
 <div class="number">
 <div class="number-wrapper flex-horizontal">
-<div class="heading-h3 medium">{nr(i)}</div>
+<div class={dk ? "heading-h3 white medium" : "heading-h3 medium"}>{nr(i)}</div>
 <div class="line-container">
 <div class="div-block-23"></div>
 </div>
@@ -99,9 +103,9 @@ const nr = (i: number) => String(i + 1).padStart(2, "0");
 </div>
 <div class="text-wrapper _4rem-right">
 <div class="wrapper _2-5rem">
-<h3 class="heading-h3" set:html={t(p.titel)}></h3>
+<h3 class={w("heading-h3")} set:html={t(p.titel)}></h3>
 </div>
-<p class="p1-small-light" set:html={t(p.text)}></p>
+<p class={w("p1-small-light")} set:html={t(p.text)}></p>
 </div>
 </div>
 </div>

@@ -1,0 +1,84 @@
+---
+// Logo-Kacheln (dunkel): Überschrift auf schwarzem Grund, darunter Logos in Gruppen.
+// Gruppen mit bis zu zwei Logos stehen paarweise nebeneinander, größere über die volle Breite.
+import { t, has, img } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+type Logo = { gruppe?: string; logo?: any; groesse?: string };
+const logos: Logo[] = Array.isArray(b.logos) ? b.logos : [];
+// aufeinanderfolgende Logos mit gleicher Gruppe zusammenfassen
+const gruppen: { titel: string; logos: Logo[] }[] = [];
+for (const l of logos) {
+	const g = gruppen[gruppen.length - 1];
+	if (g && g.titel === (l.gruppe ?? "")) g.logos.push(l);
+	else gruppen.push({ titel: l.gruppe ?? "", logos: [l] });
+}
+// Reihen: zwei kleine Gruppen nebeneinander (dual), eine kleine allein (duo), große Gruppe (voll)
+type Reihe = { art: "dual" | "duo" | "voll"; gruppen: typeof gruppen };
+const reihen: Reihe[] = [];
+for (let i = 0; i < gruppen.length; i++) {
+	const g = gruppen[i];
+	if (g.logos.length > 2) reihen.push({ art: "voll", gruppen: [g] });
+	else if (gruppen[i + 1] && gruppen[i + 1].logos.length <= 2) reihen.push({ art: "dual", gruppen: [g, gruppen[++i]] });
+	else reihen.push({ art: "duo", gruppen: [g] });
+}
+const abstand = (i: number) => {
+	if (i === reihen.length - 1) return b.abstand === "groß" ? "content-margin-btm _15rem-inner" : "content-margin-btm";
+	if (reihen[i + 1]?.art === "duo" && i + 1 === reihen.length - 1) return "content-margin-btm _5rem";
+	return "content-margin-btm _6-25rem";
+};
+const KLASSE: Record<string, string> = { groß: "service-logo big", mittel: "service-logo medi" };
+const gruppenKopf = (g: (typeof gruppen)[number]) => g.titel;
+---
+<section class="section color-padding">
+<div class="padding-side-color black">
+<div class="main-container">
+<div class="padding-top-bottom _12-12rem">
+<div class="content-wrapper">
+<div class="content-margin-btm _3-5rem">
+<div class="wrapper _60">
+{has(b.kicker) && <h4 class="p2-base-light coral" set:html={t(b.kicker)}></h4>}
+<h2 class="heading-h2 white" set:html={t(b.titel)}></h2>
+</div>
+</div>
+{has(b.text) && (
+<div class="content-margin-btm">
+<div class="wrapper _80">
+<p class="p2-base-light white" set:html={t(b.text)}></p>
+</div>
+</div>
+)}
+</div>
+</div>
+</div>
+</div>
+<div class="padding-side-color black _16-5rem">
+<div class="main-container">
+<div class="padding-top-bottom">
+<div class="content-wrapper">
+{reihen.map((r, i) => {
+	const gruppe = (g: (typeof gruppen)[number]) => (
+		<>
+		<div class="wrapper flex-vertical _3rem">
+		<h4 class="heading-h4 white" set:html={t(gruppenKopf(g))}></h4>
+		<div class="div-block-25"></div>
+		</div>
+		<div class={g.logos.length > 2 ? "grid" : "grid zwei"}>
+		{g.logos.map((l, j) => <div class="ki-service"><img class={KLASSE[l.groesse ?? ""] ?? "service-logo"} height={j === 0 ? "" : "52"} loading="lazy" {...img(l.logo, Astro.locals as any, "100vw")}/></div>)}
+		</div>
+		</>
+	);
+	return (
+	<div class={abstand(i)}>
+	{r.art === "voll" ? gruppe(r.gruppen[0]) : (
+	<div class={r.art === "dual" ? "dual-grid" : "duo-grid"}>
+	{r.gruppen.map((g) => <div class="zweier-grid-wrapper">{gruppe(g)}</div>)}
+	</div>
+	)}
+	</div>
+	);
+})}
+</div>
+</div>
+</div>
+</div>
+</section>

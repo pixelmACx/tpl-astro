@@ -114,7 +114,9 @@
         "options": [
          "breit",
          "zentriert",
-         "schmal"
+         "schmal",
+         "rechts",
+         "groß"
         ]
        }
       },
@@ -129,18 +131,20 @@
          "klein",
          "mittel",
          "groß",
-         "rundum klein"
+         "rundum klein",
+         "rundum sehr klein"
         ]
        }
       },
       {
        "slug": "uebergang",
-       "label": "Übergang zur hellblauen Fläche",
+       "label": "Übergang zur farbigen Fläche (hellblau, auf dunklen Seiten schwarz)",
        "type": "select",
        "validation": {
         "options": [
          "keiner",
          "nach unten",
+         "nach unten (kurz)",
          "nach oben"
         ]
        }
@@ -475,6 +479,26 @@
        }
       },
       {
+       "slug": "person1_name",
+       "label": "Ansprechpartner 1: Name (optional, zeigt eine Karte)",
+       "type": "string"
+      },
+      {
+       "slug": "person1_rolle",
+       "label": "Ansprechpartner 1: Rolle",
+       "type": "string"
+      },
+      {
+       "slug": "person2_name",
+       "label": "Ansprechpartner 2: Name",
+       "type": "string"
+      },
+      {
+       "slug": "person2_rolle",
+       "label": "Ansprechpartner 2: Rolle",
+       "type": "string"
+      },
+      {
        "slug": "wf_ids",
        "label": "Technisch: Animations-IDs (nicht ändern)",
        "type": "string"
@@ -712,6 +736,175 @@
    ]
   },
   {
+   "slug": "b_ki_buehne",
+   "label": "KI-Bühne",
+   "description": "Seitenanfang mit Partikel-Animation auf dunklem Grund, darunter Einleitung und Sprung-Button",
+   "icon": "sparkle",
+   "category": "Seitenanfang",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "kicker",
+       "label": "Kicker (kleine Zeile über der Überschrift)",
+       "type": "text"
+      },
+      {
+       "slug": "titel",
+       "label": "Hauptüberschrift",
+       "type": "text"
+      },
+      {
+       "slug": "text",
+       "label": "Einleitung",
+       "type": "text"
+      },
+      {
+       "slug": "button_text",
+       "label": "Button: Text",
+       "type": "string"
+      },
+      {
+       "slug": "button_link",
+       "label": "Button: Ziel (z. B. #Leistung-Anker)",
+       "type": "string"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_daten_schritte",
+   "label": "Text mit Bild und Daten-Schritten",
+   "description": "Bild und Text, darunter Schritte mit Daten-Animation (dunkle Seiten)",
+   "icon": "chart-line-up",
+   "category": "Inhalt",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "bild",
+       "label": "Bild",
+       "type": "image"
+      },
+      {
+       "slug": "kicker",
+       "label": "Kicker (kleine Zeile über der Überschrift)",
+       "type": "text"
+      },
+      {
+       "slug": "titel",
+       "label": "Überschrift",
+       "type": "text"
+      },
+      {
+       "slug": "text",
+       "label": "Text",
+       "type": "text"
+      },
+      {
+       "slug": "schritte",
+       "label": "Schritte (Animation 1–4 in dieser Reihenfolge)",
+       "type": "repeater",
+       "validation": {
+        "subFields": [
+         {
+          "slug": "titel",
+          "label": "Titel",
+          "type": "text"
+         },
+         {
+          "slug": "text",
+          "label": "Text",
+          "type": "text"
+         }
+        ]
+       }
+      },
+      {
+       "slug": "wf_ids",
+       "label": "Technisch: Animations-IDs (nicht ändern)",
+       "type": "string"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_logo_kacheln",
+   "label": "Logo-Kacheln",
+   "description": "Überschrift auf schwarzem Grund, Logos als Kacheln in Gruppen (dunkle Seiten)",
+   "icon": "squares-four",
+   "category": "Inhalt",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "kicker",
+       "label": "Kicker (kleine Zeile über der Überschrift)",
+       "type": "text"
+      },
+      {
+       "slug": "titel",
+       "label": "Überschrift",
+       "type": "text"
+      },
+      {
+       "slug": "text",
+       "label": "Text (optional)",
+       "type": "text"
+      },
+      {
+       "slug": "logos",
+       "label": "Logos",
+       "type": "repeater",
+       "validation": {
+        "subFields": [
+         {
+          "slug": "gruppe",
+          "label": "Gruppe (Überschrift)",
+          "type": "string"
+         },
+         {
+          "slug": "logo",
+          "label": "Logo",
+          "type": "image"
+         },
+         {
+          "slug": "groesse",
+          "label": "Größe",
+          "type": "select",
+          "options": [
+           "normal",
+           "mittel",
+           "groß"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "slug": "abstand",
+       "label": "Abstand unten",
+       "type": "select",
+       "validation": {
+        "options": [
+         "normal",
+         "groß"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "b_kundenlogos",
    "label": "Kundenlogos",
    "description": "Logo-Wand aus der Collection „Kundenlogos“",
@@ -815,6 +1008,9 @@
        "b_leistung_teaser",
        "b_ux_ringe",
        "b_schritte_animiert",
+       "b_ki_buehne",
+       "b_daten_schritte",
+       "b_logo_kacheln",
        "b_kundenlogos",
        "b_kontakt"
       ],
@@ -902,6 +1098,9 @@
        "b_leistung_teaser",
        "b_ux_ringe",
        "b_schritte_animiert",
+       "b_ki_buehne",
+       "b_daten_schritte",
+       "b_logo_kacheln",
        "b_kundenlogos",
        "b_kontakt"
       ],
@@ -6210,6 +6409,371 @@
      "weiter_navigation": true,
      "trennlinie": true,
      "wf_page": "650d79c7a99cf98717846bf1"
+    }
+   },
+   {
+    "id": "leistungen-data-intelligence-ki",
+    "slug": "data-intelligence-ki",
+    "status": "published",
+    "data": {
+     "title": "Data Intelligence & KI",
+     "abschnitte": [
+      {
+       "_version": 1,
+       "_key": "data-intelligence-ki-003a",
+       "_type": "b_ki_buehne",
+       "kicker": "Data Intelligence & KI",
+       "titel": "Wir verleihen\nDaten Intelligenz\n– mit Verstand.",
+       "text": "Seit 2017 sind KI-Beratung und KI-Entwicklung fester Bestandteil unserer DNA. Wir wissen, wie eure Daten produktiv werden. Wir entwickeln die Modelle, die eure Prozesse wirklich optimieren – autonom, intelligent und mit messbaren Ergebnissen. Zugegeben: Das Thema ist komplex, deshalb unterstützt euch unser Data Intelligence & KI Team von der Idee bis zur konkreten Integration in eure Infrastruktur.",
+       "button_text": "Mehr erfahren",
+       "button_link": "#Leistung-Anker"
+      },
+      {
+       "_version": 1,
+       "_key": "data-intelligence-ki-003b",
+       "_type": "b_bild",
+       "bild": {
+        "provider": "external",
+        "id": "0136XY7WA5WHHAZ6R1VEW2K339",
+        "src": "/images/data-science-01.webp",
+        "alt": "Zwei Männer sitzen konzentriert in einem Büro mit mehreren Schreibtischen und arbeiten.",
+        "filename": "data-science-01.webp"
+       },
+       "format": "rechts",
+       "abstand": "rundum sehr klein",
+       "uebergang": "nach unten"
+      },
+      {
+       "_version": 1,
+       "_key": "data-intelligence-ki-003c",
+       "_type": "b_leistungsliste",
+       "kicker": "Unsere Leistungen",
+       "titel": "Wir sind euer Partner für\nData Intelligence & KI.",
+       "text": [
+        {
+         "_type": "block",
+         "_key": "leistungen-data-intelligence-ki-0038",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "leistungen-data-intelligence-ki-0039",
+           "text": "KI & Data Science geht weit über alltäglich genutzte KI-Chatbots hinaus. Wir bilden dieses Thema ganzheitlich ab und entwickeln für euch eine sinnvolle KI-Strategie, die vor allem eure unternehmensspezifischen Faktoren berücksichtigt. Dabei unterstützen wir euch in allen Phasen: Von der Beratung über die Infrastruktur bis zur technischen Umsetzung.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "textbreite": "breit",
+       "punkte": [
+        {
+         "_key": "data-intelligence-ki-003d",
+         "titel": "KI-Strategieberatung",
+         "text": "Was bringt KI in eurem Geschäftsumfeld? In Workshops entdecken wir Möglichkeiten und entwickeln eine auf eure Prozesse abgestimmte KI-Strategie. Das Ziel: gemeinsam den maximalen Mehrwert für euer Unternehmen schaffen."
+        },
+        {
+         "_key": "data-intelligence-ki-003e",
+         "titel": "Infrastruktur und Umsetzung",
+         "text": "Wir bauen nachhaltige KI- und Dateninfrastrukturen für euer Unternehmen. Dabei passen wir moderne Technologien individuell an eure Anforderungen an. Diese Basis wirkt sich direkt auf den Erfolg zukünftiger KI-Integrationen aus."
+        },
+        {
+         "_key": "data-intelligence-ki-003f",
+         "titel": "KI-Erkenntnisentwicklung",
+         "text": "Daten müssen auf Qualität geprüft und für konkrete Anwendungsfälle konzipiert werden. Unsere Experten liefern euch detaillierte Berichte über die Datenqualität, spezifische Erkenntnisse und den Reifegrad eurer Daten für den KI-Einsatz."
+        },
+        {
+         "_key": "data-intelligence-ki-003g",
+         "titel": "KI-Entwicklung",
+         "text": "Wir entwickeln eine individuelle KI für euch und integrieren sie in eure Infrastruktur und Software. Prozesse, Produkte und Dienstleistungen in eurem Unternehmen profitieren davon unmittelbar und messbar."
+        }
+       ]
+      },
+      {
+       "_version": 1,
+       "_key": "data-intelligence-ki-003h",
+       "_type": "b_daten_schritte",
+       "bild": {
+        "provider": "external",
+        "id": "01QBPKA2FVEAAFNKC8XZTWKKWK",
+        "src": "/images/data-science-02.webp",
+        "alt": "Zwei Männer betrachten einen Monitor. Der eine erklärt etwas.",
+        "filename": "data-science-02.webp"
+       },
+       "kicker": "Von Daten bis zur Anwendung",
+       "titel": "Worin wir\ngut sind.",
+       "text": "Unsere Expertise ermöglicht es uns, Produkte, Prozesse und Services individuell auf euren Anwendungsfall zu optimieren.",
+       "schritte": [
+        {
+         "_key": "data-intelligence-ki-003i",
+         "titel": "Continuous Learning",
+         "text": "Damit sich KI fortlaufend anpasst und aus neuen Ereignissen lernt, integriert unser Team Continuous Learning Ansätze. Das ermöglicht eine gleichbleibend gute Performance bei veränderten Gegebenheiten und macht die Lösung nachhaltig verlässlich.\n"
+        },
+        {
+         "_key": "data-intelligence-ki-003j",
+         "titel": "Natural Language Processing",
+         "text": "Natürliche Sprache ist ein effizienter Weg zu kommunizieren, aber komplex in der automatisierten Mustererkennung. Mithilfe von Natural Language Processing kategorisieren und strukturieren wir Sprache für eure automatisierten Prozesse."
+        },
+        {
+         "_key": "data-intelligence-ki-003k",
+         "titel": "Anomalieerkennung",
+         "text": "Prozessanomalien führen zu Verzögerungen und Qualitätsproblemen. Mit einer datengetriebenen und KI-gestützten Anomalieerkennung werden solche Fehler früh erkannt. Das spart Ressourcen und senkt Kosten."
+        },
+        {
+         "_key": "data-intelligence-ki-003l",
+         "titel": "Datengetriebenes Performancemonitoring",
+         "text": "Erfolgreiche Performance ist oft von komplexen Situationen abhängig. Mit unserem Monitoring reduzieren wir diese Komplexität, sodass Leistung klarer kommuniziert und gesteuert werden kann."
+        }
+       ],
+       "wf_ids": "5d60fe5d-7545-deff-9f8e-627025d35fec, 6c03409a-fbdd-bd3d-b4fd-8c0de04a5088, 7a7cef3f-f21f-d72b-8604-e487a0b16706, 59ed0be6-4490-2c19-b085-80bc92337e64"
+      },
+      {
+       "_version": 1,
+       "_key": "data-intelligence-ki-003m",
+       "_type": "b_bild",
+       "bild": {
+        "provider": "external",
+        "id": "01AWWJS964Z59GVGRNZEN2FQ53",
+        "src": "/images/data-science.webp",
+        "alt": "Zwei Mitarbeiter betrachten gemeinsam ein Datendashboard mit Balkendiagramm auf einem Monitor im Büro",
+        "filename": "data-science.webp"
+       },
+       "format": "groß",
+       "abstand": "normal",
+       "uebergang": "nach unten (kurz)"
+      },
+      {
+       "_version": 1,
+       "_key": "data-intelligence-ki-003n",
+       "_type": "b_logo_kacheln",
+       "kicker": "Technologisches Fundament",
+       "titel": "Unser KI CORE basiert auf:",
+       "logos": [
+        {
+         "_key": "data-intelligence-ki-003o",
+         "gruppe": "Cloud",
+         "logo": {
+          "provider": "external",
+          "id": "01X6GGH6R0QDKBPV5SZAV404S9",
+          "src": "/images/aws.svg",
+          "alt": "AWS-Logo",
+          "filename": "aws.svg"
+         }
+        },
+        {
+         "_key": "data-intelligence-ki-003p",
+         "gruppe": "Cloud",
+         "logo": {
+          "provider": "external",
+          "id": "01GSZ8F1Q5DQG4YC33SXQFW9QZ",
+          "src": "/images/azure.svg",
+          "alt": "Microsoft-Azure-Logo",
+          "filename": "azure.svg"
+         }
+        },
+        {
+         "_key": "data-intelligence-ki-003q",
+         "gruppe": "Development",
+         "logo": {
+          "provider": "external",
+          "id": "01K6V8B9WS5EFZY84QYHWWR8HC",
+          "src": "/images/python.svg",
+          "alt": "Python-Logo",
+          "filename": "python.svg"
+         }
+        },
+        {
+         "_key": "data-intelligence-ki-003r",
+         "gruppe": "Development",
+         "logo": {
+          "provider": "external",
+          "id": "014T33A5C7BC8NKBC8FCNT575R",
+          "src": "/images/terraform.svg",
+          "alt": "Terraform-Logo",
+          "filename": "terraform.svg"
+         }
+        },
+        {
+         "_key": "data-intelligence-ki-003s",
+         "gruppe": "AI Frameworks",
+         "logo": {
+          "provider": "external",
+          "id": "01BJEAQB1HXSHY8F31J741NWQV",
+          "src": "/images/tensorflow.svg",
+          "alt": "TensorFlow-Logo",
+          "filename": "tensorflow.svg"
+         }
+        },
+        {
+         "_key": "data-intelligence-ki-003t",
+         "gruppe": "AI Frameworks",
+         "logo": {
+          "provider": "external",
+          "id": "01DB3G6XA6KW89THKND65B8F7Z",
+          "src": "/images/pytorch.svg",
+          "alt": "PyTorch-Logo",
+          "filename": "pytorch.svg"
+         }
+        },
+        {
+         "_key": "data-intelligence-ki-003u",
+         "gruppe": "AI Frameworks",
+         "logo": {
+          "provider": "external",
+          "id": "01PJZ126ZPM0C8MYR7NTB3VZP4",
+          "src": "/images/scikit.svg",
+          "alt": "scikit-learn-Logo",
+          "filename": "scikit.svg"
+         }
+        },
+        {
+         "_key": "data-intelligence-ki-003v",
+         "gruppe": "AI Frameworks",
+         "logo": {
+          "provider": "external",
+          "id": "01WKF2E0HAWCWF5AT69JKD7GTP",
+          "src": "/images/pydantic.svg",
+          "alt": "Pydantic-Logo",
+          "filename": "pydantic.svg"
+         }
+        },
+        {
+         "_key": "data-intelligence-ki-003w",
+         "gruppe": "Visualization",
+         "logo": {
+          "provider": "external",
+          "id": "01ZFHJ2N560B7FY4YM48CKX5GZ",
+          "src": "/images/streamlit.svg",
+          "alt": "Streamlit-Logo",
+          "filename": "streamlit.svg"
+         }
+        },
+        {
+         "_key": "data-intelligence-ki-003x",
+         "gruppe": "Visualization",
+         "logo": {
+          "provider": "external",
+          "id": "0184JK3W5V3A1FVQ7DK738X0B2",
+          "src": "/images/plotly.svg",
+          "alt": "Plotly-Logo",
+          "filename": "plotly.svg"
+         }
+        },
+        {
+         "_key": "data-intelligence-ki-003y",
+         "gruppe": "Visualization",
+         "logo": {
+          "provider": "external",
+          "id": "01GEBQAT4Z8EPNXEVV8180PPS4",
+          "src": "/images/matplotlib.svg",
+          "alt": "Matplotlib-Logo",
+          "filename": "matplotlib.svg"
+         }
+        },
+        {
+         "_key": "data-intelligence-ki-003z",
+         "gruppe": "Visualization",
+         "logo": {
+          "provider": "external",
+          "id": "01Z0D9T36FS8EG20BWY8E2TBC0",
+          "src": "/images/seaborn.svg",
+          "alt": "Seaborn-Logo",
+          "filename": "seaborn.svg"
+         }
+        },
+        {
+         "_key": "data-intelligence-ki-0040",
+         "gruppe": "Platform",
+         "logo": {
+          "provider": "external",
+          "id": "018Z2TG8BK4AH87W2H152K4T19",
+          "src": "/images/databricks.svg",
+          "alt": "Databricks-Logo",
+          "filename": "databricks.svg"
+         }
+        },
+        {
+         "_key": "data-intelligence-ki-0041",
+         "gruppe": "Platform",
+         "logo": {
+          "provider": "external",
+          "id": "01WPJ08TX8QRHCTCZA5YQRKN64",
+          "src": "/images/fabric.svg",
+          "alt": "Microsoft-Fabric-Logo",
+          "filename": "fabric.svg"
+         }
+        }
+       ]
+      },
+      {
+       "_version": 1,
+       "_key": "data-intelligence-ki-0042",
+       "_type": "b_logo_kacheln",
+       "titel": "Gemeinsam mehr erreichen:",
+       "text": "Wir setzen auf starke Netzwerke, um für eure Projekte die besten Synergien zu schaffen.",
+       "logos": [
+        {
+         "_key": "data-intelligence-ki-0043",
+         "gruppe": "Netzwerke",
+         "logo": {
+          "provider": "external",
+          "id": "01J6GSPJEX1EG1G4NARSCQC0TE",
+          "src": "/images/ki-bundesverband.svg",
+          "alt": "Logo des KI-Bundesverbands",
+          "filename": "ki-bundesverband.svg"
+         },
+         "groesse": "groß"
+        },
+        {
+         "_key": "data-intelligence-ki-0044",
+         "gruppe": "Netzwerke",
+         "logo": {
+          "provider": "external",
+          "id": "0191BDDF589D99VWA3EPPGN1ND",
+          "src": "/images/teciol.svg",
+          "alt": "Logo des Partnerunternehmens Teciol",
+          "filename": "teciol.svg"
+         },
+         "groesse": "mittel"
+        }
+       ],
+       "abstand": "groß"
+      },
+      {
+       "_version": 1,
+       "_key": "data-intelligence-ki-0045",
+       "_type": "b_projekte",
+       "kicker": "Referenzen",
+       "titel": "Projekte, auf die\nwir stolz sind.",
+       "auswahl": "data-intelligence-ki"
+      },
+      {
+       "_version": 1,
+       "_key": "data-intelligence-ki-0046",
+       "_type": "b_statement",
+       "bild": {
+        "provider": "external",
+        "id": "016KGJNJTTTRYD6NVJ5ZZJ00N0",
+        "src": "/images/helge-jens-ai.webp",
+        "alt": "Zwei Mitarbeiter von the peak lab im entspannten Gespräch auf einer Couch im Büro",
+        "filename": "helge-jens-ai.webp"
+       },
+       "titel": "„Lasst uns über eure Daten sprechen!“",
+       "person1_name": "Jens Läkamp",
+       "person1_rolle": "CEO, CAIO",
+       "person2_name": "Helge Dunker",
+       "person2_rolle": "Lead AI",
+       "button_text": "Schreibt uns",
+       "button_link": "/kontakt",
+       "wf_ids": "c64cda49-10fa-e565-ec08-26c6c2201049"
+      }
+     ],
+     "seo_titel": "Data Intelligence & KI: Mit Verstand | the peak lab",
+     "seo_beschreibung": "Wir machen eure Daten produktiv. Erhaltet messbare Ergebnisse durch unsere individuellen KI-Modelle.",
+     "dunkel": true,
+     "weiter_navigation": true,
+     "trennlinie": true,
+     "wf_page": "64b6f43b7d860df2917ff788"
     }
    }
   ]

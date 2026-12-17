@@ -132,4 +132,30 @@ export const seiten = [
 			{ _type: "b_kundenlogos" },
 		],
 	},
+	{
+		collection: "leistungen", slug: "data-intelligence-ki", quelle: "leistungen-data-intelligence-ki", datei: "src/pages/leistungen/data-intelligence-ki.astro",
+		title: "Data Intelligence & KI", wf_page: "64b6f43b7d860df2917ff788", dunkel: true,
+		// Abschnitt 21–24 (Text mit Bild) ist in Webflow ausgeblendet und wird nicht übernommen
+		abschnitte: (T) => {
+			const logos = (gruppen) => gruppen.flatMap(([g, nrs, gr = {}]) => nrs.map((n) => ({ gruppe: T.text(g), logo: T.img(n), groesse: gr[n] })));
+			return [
+				{ _type: "b_ki_buehne", kicker: T.text(1), titel: T.text(2), text: T.text(3), button_text: T.text(4), button_link: "#Leistung-Anker" },
+				{ _type: "b_bild", bild: T.img(5), format: "rechts", abstand: "rundum sehr klein", uebergang: "nach unten" },
+				{ _type: "b_leistungsliste", kicker: T.text(6), titel: T.text(7), text: T.pt(8), textbreite: "breit", punkte: punkte(T, 9, 4) },
+				{
+					_type: "b_daten_schritte", bild: T.img(25), kicker: T.text(26), titel: T.text(27), text: T.text(28),
+					schritte: range(29, 35, 2).map((n) => ({ titel: T.text(n), text: T.text(n + 1) })),
+					wf_ids: "5d60fe5d-7545-deff-9f8e-627025d35fec, 6c03409a-fbdd-bd3d-b4fd-8c0de04a5088, 7a7cef3f-f21f-d72b-8604-e487a0b16706, 59ed0be6-4490-2c19-b085-80bc92337e64",
+				},
+				{ _type: "b_bild", bild: T.img(37), format: "groß", abstand: "normal", uebergang: "nach unten (kurz)" },
+				{ _type: "b_logo_kacheln", kicker: T.text(38), titel: T.text(39), logos: logos([[40, [41, 42]], [43, [44, 45]], [46, [47, 48, 49, 50]], [51, [52, 53, 54, 55]], [56, [57, 58]]]) },
+				{ _type: "b_logo_kacheln", titel: T.text(59), text: T.text(60), logos: logos([[61, [62, 63], { 62: "groß", 63: "mittel" }]]), abstand: "groß" },
+				{ _type: "b_projekte", kicker: T.text(64), titel: T.text(65), auswahl: "data-intelligence-ki" },
+				{
+					_type: "b_statement", bild: T.img(66), titel: T.text(67), person1_name: T.text(68), person1_rolle: T.text(69), person2_name: T.text(70), person2_rolle: T.text(71),
+					button_text: T.text(72), button_link: "/kontakt", wf_ids: "c64cda49-10fa-e565-ec08-26c6c2201049",
+				},
+			];
+		},
+	},
 ];

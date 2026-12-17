@@ -42,9 +42,9 @@ export const blockTypes = [
 	]),
 	block("b_bild", "Bild", "Großes Bild über die Breite, zentriert oder schmal", "image", "Medien", [
 		F("bild", "Bild", "image"),
-		sel("format", "Format", ["breit", "zentriert", "schmal"]),
-		sel("abstand", "Abstand oben/unten", ["normal", "keiner", "klein", "mittel", "groß", "rundum klein"]),
-		sel("uebergang", "Übergang zur hellblauen Fläche", ["keiner", "nach unten", "nach oben"]),
+		sel("format", "Format", ["breit", "zentriert", "schmal", "rechts", "groß"]),
+		sel("abstand", "Abstand oben/unten", ["normal", "keiner", "klein", "mittel", "groß", "rundum klein", "rundum sehr klein"]),
+		sel("uebergang", "Übergang zur farbigen Fläche (hellblau, auf dunklen Seiten schwarz)", ["keiner", "nach unten", "nach unten (kurz)", "nach oben"]),
 	]),
 	block("b_bildpaar", "Bildpaar", "Kleines Bild vorne, großes Bild versetzt dahinter", "images", "Medien", [
 		F("bild_klein", "Kleines Bild (vorne)", "image"),
@@ -89,6 +89,10 @@ export const blockTypes = [
 		F("titel", "Aussage", "text"),
 		...button,
 		sel("position", "Position der Aussage", ["rechts", "links"]),
+		F("person1_name", "Ansprechpartner 1: Name (optional, zeigt eine Karte)", "string"),
+		F("person1_rolle", "Ansprechpartner 1: Rolle", "string"),
+		F("person2_name", "Ansprechpartner 2: Name", "string"),
+		F("person2_rolle", "Ansprechpartner 2: Rolle", "string"),
 		wfIds,
 	]),
 	block("b_leistung_teaser", "Leistungs-Teaser", "Text mit Schlagworten und Button neben einem Bild", "rows", "Inhalt", [
@@ -128,6 +132,32 @@ export const blockTypes = [
 			F("animation", "Animation", "select", { options: ["Analyse", "Konzept", "Umsetzung", "Betrieb"] }),
 		]),
 		wfIds,
+	]),
+	block("b_ki_buehne", "KI-Bühne", "Seitenanfang mit Partikel-Animation auf dunklem Grund, darunter Einleitung und Sprung-Button", "sparkle", "Seitenanfang", [
+		kicker,
+		F("titel", "Hauptüberschrift", "text"),
+		F("text", "Einleitung", "text"),
+		F("button_text", "Button: Text", "string"),
+		F("button_link", "Button: Ziel (z. B. #Leistung-Anker)", "string"),
+	]),
+	block("b_daten_schritte", "Text mit Bild und Daten-Schritten", "Bild und Text, darunter Schritte mit Daten-Animation (dunkle Seiten)", "chart-line-up", "Inhalt", [
+		F("bild", "Bild", "image"),
+		kicker,
+		titel,
+		F("text", "Text", "text"),
+		rep("schritte", "Schritte (Animation 1–4 in dieser Reihenfolge)", [F("titel", "Titel", "text"), F("text", "Text", "text")]),
+		wfIds,
+	]),
+	block("b_logo_kacheln", "Logo-Kacheln", "Überschrift auf schwarzem Grund, Logos als Kacheln in Gruppen (dunkle Seiten)", "squares-four", "Inhalt", [
+		kicker,
+		titel,
+		F("text", "Text (optional)", "text"),
+		rep("logos", "Logos", [
+			F("gruppe", "Gruppe (Überschrift)", "string"),
+			F("logo", "Logo", "image"),
+			F("groesse", "Größe", "select", { options: ["normal", "mittel", "groß"] }),
+		]),
+		sel("abstand", "Abstand unten", ["normal", "groß"]),
 	]),
 	block("b_kundenlogos", "Kundenlogos", "Logo-Wand aus der Collection „Kundenlogos“", "buildings", "Automatisch", [
 		F("hinweis", "Hinweis (wird nicht angezeigt)", "string"),
