@@ -1,0 +1,28 @@
+---
+// Abschnittskopf: Kicker und Überschrift links, Text rechts darunter, auf hellblauem Grund
+import { t, has } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+---
+<section class="section color-padding">
+<div class="padding-side-color">
+<div class="main-container">
+<div class="padding-top-bottom _15rem-team">
+<div class="content-wrapper">
+<div class="content-margin-btm _3-5rem">
+<div class="wrapper _50 _3rem-btm">
+{has(b.kicker) && <h4 class="p2-base-light coral" set:html={t(b.kicker)}></h4>}
+<h2 class="heading-h2" set:html={t(b.titel)}></h2>
+</div>
+{has(b.text) && (
+<div class="flex end">
+<div class="wrapper _60">
+<p class="p2-base-light" set:html={t(b.text)}></p>
+</div>
+</div>
+)}
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>

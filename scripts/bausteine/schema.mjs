@@ -43,7 +43,7 @@ export const blockTypes = [
 	block("b_bild", "Bild", "Großes Bild über die Breite, zentriert oder schmal", "image", "Medien", [
 		F("bild", "Bild", "image"),
 		sel("format", "Format", ["breit", "zentriert", "schmal", "rechts", "groß"]),
-		sel("abstand", "Abstand oben/unten", ["normal", "keiner", "klein", "mittel", "groß", "rundum klein", "rundum sehr klein"]),
+		sel("abstand", "Abstand oben/unten", ["normal", "keiner", "klein", "mittel", "groß", "rundum klein", "rundum sehr klein", "oben klein, unten groß"]),
 		sel("uebergang", "Übergang zur farbigen Fläche (hellblau, auf dunklen Seiten schwarz)", ["keiner", "nach unten", "nach unten (kurz)", "nach oben"]),
 	]),
 	block("b_bildpaar", "Bildpaar", "Kleines Bild vorne, großes Bild versetzt dahinter", "images", "Medien", [
@@ -170,6 +170,37 @@ export const blockTypes = [
 			F("button_text", "Link: Text", "string"),
 			F("link", "Link: Ziel", "string"),
 		]),
+	]),
+	block("b_team_buehne", "Team-Bühne", "Bilder-Slider aus der Collection „Team-Slider“ mit Hauptüberschrift, darunter Einleitung und Button", "slideshow", "Seitenanfang", [
+		F("titel", "Hauptüberschrift", "text"),
+		F("text", "Einleitung", "text"),
+		...button,
+	]),
+	block("b_zahlen", "Über uns mit Zahlen", "Überschrift, Text und Kennzahlen links, Bild rechts", "chart-bar", "Inhalt", [
+		kicker,
+		titel,
+		F("text", "Text", "text"),
+		rep("zahlen", "Kennzahlen", [F("zahl", "Zahl", "string"), F("zusatz", "Zusatz (z. B. +)", "string"), F("text", "Beschriftung", "text")]),
+		F("bild", "Bild", "image"),
+	]),
+	block("b_abschnittskopf", "Abschnittskopf", "Kicker und Überschrift, Text rechts darunter, auf hellblauem Grund", "text-h", "Inhalt", [
+		kicker,
+		titel,
+		F("text", "Text", "text"),
+	]),
+	block("b_text_bild", "Text und Bild", "Überschrift und Text neben einem Bild", "layout", "Inhalt", [
+		titel,
+		F("text", "Text", "text"),
+		F("bild", "Bild", "image"),
+		sel("bildseite", "Bild auf der Seite", ["rechts", "links", "links außen"]),
+		sel("bildformat", "Bildformat (nicht bei „links außen“)", ["quer", "quer breit"]),
+		sel("abstand", "Abstand oben/unten", ["keiner", "normal", "klein", "klein (Team)", "klein, unten groß"]),
+		sel("hintergrund", "Hellblaue Fläche dahinter", ["keine", "voll", "90 %"]),
+	]),
+	block("b_bilder_versetzt", "Zwei Bilder versetzt", "Hohes Bild links, zweites Bild rechts höher", "images-square", "Medien", [
+		F("bild_links", "Bild links", "image"),
+		F("bild_rechts", "Bild rechts", "image"),
+		F("hintergrund", "Hellblaue Fläche dahinter", "boolean", { defaultValue: true }),
 	]),
 	block("b_kundenlogos", "Kundenlogos", "Logo-Wand aus der Collection „Kundenlogos“", "buildings", "Automatisch", [
 		F("hinweis", "Hinweis (wird nicht angezeigt)", "string"),

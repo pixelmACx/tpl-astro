@@ -132,7 +132,8 @@
          "mittel",
          "groß",
          "rundum klein",
-         "rundum sehr klein"
+         "rundum sehr klein",
+         "oben klein, unten groß"
         ]
        }
       },
@@ -969,6 +970,240 @@
    ]
   },
   {
+   "slug": "b_team_buehne",
+   "label": "Team-Bühne",
+   "description": "Bilder-Slider aus der Collection „Team-Slider“ mit Hauptüberschrift, darunter Einleitung und Button",
+   "icon": "slideshow",
+   "category": "Seitenanfang",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "titel",
+       "label": "Hauptüberschrift",
+       "type": "text"
+      },
+      {
+       "slug": "text",
+       "label": "Einleitung",
+       "type": "text"
+      },
+      {
+       "slug": "button_text",
+       "label": "Button: Text",
+       "type": "string"
+      },
+      {
+       "slug": "button_link",
+       "label": "Button: Link",
+       "type": "string"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_zahlen",
+   "label": "Über uns mit Zahlen",
+   "description": "Überschrift, Text und Kennzahlen links, Bild rechts",
+   "icon": "chart-bar",
+   "category": "Inhalt",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "kicker",
+       "label": "Kicker (kleine Zeile über der Überschrift)",
+       "type": "text"
+      },
+      {
+       "slug": "titel",
+       "label": "Überschrift",
+       "type": "text"
+      },
+      {
+       "slug": "text",
+       "label": "Text",
+       "type": "text"
+      },
+      {
+       "slug": "zahlen",
+       "label": "Kennzahlen",
+       "type": "repeater",
+       "validation": {
+        "subFields": [
+         {
+          "slug": "zahl",
+          "label": "Zahl",
+          "type": "string"
+         },
+         {
+          "slug": "zusatz",
+          "label": "Zusatz (z. B. +)",
+          "type": "string"
+         },
+         {
+          "slug": "text",
+          "label": "Beschriftung",
+          "type": "text"
+         }
+        ]
+       }
+      },
+      {
+       "slug": "bild",
+       "label": "Bild",
+       "type": "image"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_abschnittskopf",
+   "label": "Abschnittskopf",
+   "description": "Kicker und Überschrift, Text rechts darunter, auf hellblauem Grund",
+   "icon": "text-h",
+   "category": "Inhalt",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "kicker",
+       "label": "Kicker (kleine Zeile über der Überschrift)",
+       "type": "text"
+      },
+      {
+       "slug": "titel",
+       "label": "Überschrift",
+       "type": "text"
+      },
+      {
+       "slug": "text",
+       "label": "Text",
+       "type": "text"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_text_bild",
+   "label": "Text und Bild",
+   "description": "Überschrift und Text neben einem Bild",
+   "icon": "layout",
+   "category": "Inhalt",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "titel",
+       "label": "Überschrift",
+       "type": "text"
+      },
+      {
+       "slug": "text",
+       "label": "Text",
+       "type": "text"
+      },
+      {
+       "slug": "bild",
+       "label": "Bild",
+       "type": "image"
+      },
+      {
+       "slug": "bildseite",
+       "label": "Bild auf der Seite",
+       "type": "select",
+       "validation": {
+        "options": [
+         "rechts",
+         "links",
+         "links außen"
+        ]
+       }
+      },
+      {
+       "slug": "bildformat",
+       "label": "Bildformat (nicht bei „links außen“)",
+       "type": "select",
+       "validation": {
+        "options": [
+         "quer",
+         "quer breit"
+        ]
+       }
+      },
+      {
+       "slug": "abstand",
+       "label": "Abstand oben/unten",
+       "type": "select",
+       "validation": {
+        "options": [
+         "keiner",
+         "normal",
+         "klein",
+         "klein (Team)",
+         "klein, unten groß"
+        ]
+       }
+      },
+      {
+       "slug": "hintergrund",
+       "label": "Hellblaue Fläche dahinter",
+       "type": "select",
+       "validation": {
+        "options": [
+         "keine",
+         "voll",
+         "90 %"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_bilder_versetzt",
+   "label": "Zwei Bilder versetzt",
+   "description": "Hohes Bild links, zweites Bild rechts höher",
+   "icon": "images-square",
+   "category": "Medien",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "bild_links",
+       "label": "Bild links",
+       "type": "image"
+      },
+      {
+       "slug": "bild_rechts",
+       "label": "Bild rechts",
+       "type": "image"
+      },
+      {
+       "slug": "hintergrund",
+       "label": "Hellblaue Fläche dahinter",
+       "type": "boolean",
+       "defaultValue": true
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "b_kundenlogos",
    "label": "Kundenlogos",
    "description": "Logo-Wand aus der Collection „Kundenlogos“",
@@ -1076,6 +1311,11 @@
        "b_daten_schritte",
        "b_logo_kacheln",
        "b_loesungen",
+       "b_team_buehne",
+       "b_zahlen",
+       "b_abschnittskopf",
+       "b_text_bild",
+       "b_bilder_versetzt",
        "b_kundenlogos",
        "b_kontakt"
       ],
@@ -1167,6 +1407,11 @@
        "b_daten_schritte",
        "b_logo_kacheln",
        "b_loesungen",
+       "b_team_buehne",
+       "b_zahlen",
+       "b_abschnittskopf",
+       "b_text_bild",
+       "b_bilder_versetzt",
        "b_kundenlogos",
        "b_kontakt"
       ],
@@ -5939,6 +6184,212 @@
      "weiter_navigation": true,
      "trennlinie": true,
      "wf_page": "6a159ab6c6ea457ac147ba84"
+    }
+   },
+   {
+    "id": "pages-team",
+    "slug": "team",
+    "status": "published",
+    "data": {
+     "title": "Team",
+     "abschnitte": [
+      {
+       "_version": 1,
+       "_key": "team-004m",
+       "_type": "b_team_buehne",
+       "titel": "Weitsicht vom Peak.\nFortschritt aus dem Lab.",
+       "text": "Wir sind the peak lab. Im CORE in Oldenburg verbinden wir strategische Weitsicht mit echter Umsetzungsstärke und Experimentierfreude. Als Team sind wir groß genug für umfassende Infrastrukturen und beweglich genug, um Innovationen ohne Umwege auf die Straße zu bringen. Mit unserer Erfahrung, unserem Wissen und unserer Neugier geben wir Technologien die Richtung, die euch nach vorne bringt.\n",
+       "button_text": "Offene Stellen",
+       "button_link": "/karriere"
+      },
+      {
+       "_version": 1,
+       "_key": "team-004n",
+       "_type": "b_zahlen",
+       "kicker": "Über uns",
+       "titel": "Wir wollen Menschen digital begeistern.\nSeit 2012.",
+       "text": "Sowas geht nur mit Substanz: mit nachhaltigen Strategien, starken Ideen und technologischem Fundament. Unser Team baut daraus intuitive UX-Strategien und skalierbare Software. Dabei ist unsere Expertise für künstliche Intelligenz längst zum integralen Bestandteil unserer DNA geworden.",
+       "bild": {
+        "provider": "external",
+        "id": "01CTZ157RTYDW5ZMZG43GQNHQ8",
+        "src": "/images/team-01.jpg",
+        "alt": "Ein Mann sitzt auf einem Schreibtischstuhl und redet mit einem anderen Mann der vor ihm steht",
+        "filename": "team-01.jpg"
+       },
+       "zahlen": [
+        {
+         "_key": "team-004o",
+         "zahl": "2012",
+         "text": "Gegründet"
+        },
+        {
+         "_key": "team-004p",
+         "zahl": "45",
+         "zusatz": "+",
+         "text": "Mitarbeitende"
+        },
+        {
+         "_key": "team-004q",
+         "zahl": "200",
+         "zusatz": "+",
+         "text": "Projekte"
+        }
+       ]
+      },
+      {
+       "_version": 1,
+       "_key": "team-004r",
+       "_type": "b_bilder_versetzt",
+       "bild_links": {
+        "provider": "external",
+        "id": "01GMA9W04PAKDQ8C6KQT5F2G7X",
+        "src": "/images/team-02.jpg",
+        "alt": "Eine Frau sitzt lachend an ihrem Arbeitsplatz. Zwei Männer besprechen etwas an einem Monitor.",
+        "filename": "team-02.jpg"
+       },
+       "bild_rechts": {
+        "provider": "external",
+        "id": "0150QR8YRYDPESKK384G2V98FB",
+        "src": "/images/team-03.jpg",
+        "alt": "Ein Mann sitzt alleine in einem Büro und ist in einem Video-Meeting",
+        "filename": "team-03.jpg"
+       },
+       "hintergrund": true
+      },
+      {
+       "_version": 1,
+       "_key": "team-004s",
+       "_type": "b_text_bild",
+       "titel": "Unsere Wurzeln",
+       "text": "Jens Läkamp und Sascha Derschewsky haben the peak lab. 2012 in Oldenburg mit einem klaren Ziel gegründet: Herausragende Software zu entwickeln. Und das ganzheitlich – von der ersten strategischen Analyse über präzises Engineering bis hin zum langfristigen Betrieb der Systeme.",
+       "bild": {
+        "provider": "external",
+        "id": "010M4PNR9TBZR8QHKAYDAV5T8F",
+        "src": "/images/team-04.jpg",
+        "alt": "Zwei Männer sitzen gut gelaunt auf Holzwürfeln",
+        "filename": "team-04.jpg"
+       },
+       "bildseite": "links",
+       "bildformat": "quer",
+       "abstand": "keiner",
+       "hintergrund": "keine"
+      },
+      {
+       "_version": 1,
+       "_key": "team-004t",
+       "_type": "b_bild",
+       "bild": {
+        "provider": "external",
+        "id": "015S9VJSS4W5327DKN2VV34J7B",
+        "src": "/images/team-05.jpg",
+        "alt": "Mehrere Personen sitzen an einer Schreibtischgruppe in einem Co-Working-Space",
+        "filename": "team-05.jpg"
+       },
+       "format": "breit",
+       "abstand": "oben klein, unten groß",
+       "uebergang": "keiner"
+      },
+      {
+       "_version": 1,
+       "_key": "team-004u",
+       "_type": "b_abschnittskopf",
+       "kicker": "Warum wir?",
+       "titel": "Wir geben Technologie eine Richtung:\nnach vorne.",
+       "text": "Egal ob Start-up, Mittelstand oder Konzern: Mit uns wird aus eurer Idee ein digitales Produkt, das als echtes Geschäftsmodell funktioniert. Wie wir das schaffen? Mit dem intelligenten Zusammenspiel aus Strategie, UX-Design und Softwareentwicklung. Wir bauen keine Luftschlösser, sondern Software mit Substanz und KI auf Enterprise-Niveau."
+      },
+      {
+       "_version": 1,
+       "_key": "team-004v",
+       "_type": "b_text_bild",
+       "titel": "Partnerschaftlich",
+       "text": "Wir beraten euch von Anfang an. Kompetenz, Erfahrung und ein direkter Austausch auf Augenhöhe sind unsere Schlüssel für höchste Qualität. Als eure Sparringspartner verwandeln wir vage Ideen in Konzepte mit klarer Kante und schaffen Lösungen, die technologisch wie wirtschaftlich überzeugen.",
+       "bild": {
+        "provider": "external",
+        "id": "01WXEE3Y8YXX6HS1DJ0YVBB6N0",
+        "src": "/images/team-06.jpg",
+        "alt": "Vier Männer sitzen an einer Schreibtischgruppe. Eine Frau läuft an ihnen vorbei.",
+        "filename": "team-06.jpg"
+       },
+       "bildseite": "links außen",
+       "abstand": "keiner",
+       "hintergrund": "voll"
+      },
+      {
+       "_version": 1,
+       "_key": "team-004w",
+       "_type": "b_text_bild",
+       "titel": "Vielseitig",
+       "text": "Wir sind Strategen, Designer und Engineers, die Ideen nicht nur verstehen, sondern durchdringen. Wir begleiten euch von der ersten Analyse über präzises Engineering bis zur Integration von KI. Dabei denken wir immer den entscheidenden Schritt weiter, damit eure Software auch morgen noch sicher skaliert.",
+       "bild": {
+        "provider": "external",
+        "id": "01T016D6KKB81TV6P0CHEF1EYA",
+        "src": "/images/team-07.jpg",
+        "alt": "Ein Mann mit verschränkten Armen steht an einem Arbeitsplatz und beobachtet einen Monitor",
+        "filename": "team-07.jpg"
+       },
+       "bildseite": "rechts",
+       "bildformat": "quer",
+       "abstand": "normal",
+       "hintergrund": "90 %"
+      },
+      {
+       "_version": 1,
+       "_key": "team-004x",
+       "_type": "b_text_bild",
+       "titel": "Menschlich",
+       "text": "Technologie wird von Menschen für Menschen gemacht. Wir pflegen einen ehrlichen Dialog und begegnen euch mit echter Wertschätzung. Unsere Neugier treibt uns an, ständig zu lernen und dieses Wissen direkt mit euch zu teilen. So entsteht Vertrauen, das die Basis für echte Innovation ist.",
+       "bild": {
+        "provider": "external",
+        "id": "01JH70YC03PTHET0CAZYJWW280",
+        "src": "/images/team-08.jpg",
+        "alt": "Frau sitzt im Büro am Computer und lacht.",
+        "filename": "team-08.jpg"
+       },
+       "bildseite": "links außen",
+       "abstand": "klein (Team)",
+       "hintergrund": "keine"
+      },
+      {
+       "_version": 1,
+       "_key": "team-004y",
+       "_type": "b_text_bild",
+       "titel": "Klar",
+       "text": "Wachstum braucht Orientierung. Wir setzen auf agile, strukturierte Prozesse und höchste Qualitätsstandards, damit ihr euch blind auf euren Code verlassen könnt. Das gibt euch die Sicherheit, mit Profis zu arbeiten, die genau wissen, was sie tun und eure Vision ohne Umwege auf die Straße bringen.\n",
+       "bild": {
+        "provider": "external",
+        "id": "018TM0QHFQZ4F82GZC0AEYHA44",
+        "src": "/images/leistung-entwicklung.jpg",
+        "alt": "Ein Mann sitzt an einem Computer und programmiert etwas",
+        "filename": "leistung-entwicklung.jpg"
+       },
+       "bildseite": "rechts",
+       "bildformat": "quer breit",
+       "abstand": "klein",
+       "hintergrund": "keine"
+      },
+      {
+       "_version": 1,
+       "_key": "team-004z",
+       "_type": "b_text_bild",
+       "titel": "Nachhaltig",
+       "text": "Seit 2020 teilen wir uns Raum und Ressourcen im CORE in Oldenburg. In diesem modernen Coworking Space finden wir die Dynamik und die Infrastruktur, die zu unserer agilen Arbeitsweise passt. Hier verbinden wir strategische Weitsicht mit echter Umsetzungsstärke und Experimentierfreude.",
+       "bild": {
+        "provider": "external",
+        "id": "017E6QP8D5GEV0TH8T5PWDHBRE",
+        "src": "/images/core-atmos_1.avif",
+        "alt": "Eine Frau sitzt in der CORE-Sofaecke, im Hintergrund stehen Personen in der Küche",
+        "filename": "core-atmos_1.avif"
+       },
+       "bildseite": "links außen",
+       "abstand": "klein, unten groß",
+       "hintergrund": "keine"
+      }
+     ],
+     "seo_titel": "Über uns: Euer Team für digitale Transformation | the peak lab",
+     "seo_beschreibung": "Strategische Weitsicht & echte Umsetzungsstärke. Das Team von the peak lab im CORE Oldenburg stellt sich vor.",
+     "weiter_navigation": true,
+     "trennlinie": true,
+     "wf_page": "64b6f43b7d860df2917ff7d5"
     }
    }
   ],

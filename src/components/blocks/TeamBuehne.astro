@@ -1,0 +1,156 @@
+---
+// Team-Bühne: Bilder-Slider (Collection „Team-Slider“) mit Hauptüberschrift, darunter Einleitung und Button
+import CmsList from "../CmsList.astro";
+import listen from "../../data/listen.json";
+import { t, has } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+---
+<script async="" is:inline src="https://cdn.jsdelivr.net/npm/@finsweet/attributes-cmsslider@1/cmsslider.js"></script>
+<style is:inline>
+.w-slider-dot {
+  height: 10px;
+  width: 10px;
+  pointer-events: none !important;
+}
+</style>
+<section class="section v-hight">
+<div class="padding-side stage">
+<div class="main-container">
+<div class="padding-top-bottom _9rem">
+<div class="team-stage-wrapper">
+<div class="stage-bg">
+<div class="tpl-slider w-slider" data-animation="slide" data-autoplay="true" data-autoplay-limit="0" data-delay="4000" data-disable-swipe="false" data-duration="500" data-easing="ease" data-hide-arrows="false" data-infinite="true" data-nav-spacing="5" fs-cmsslider-element="slider">
+<div class="mask-2 w-slider-mask">
+<div class="image-slide w-slide">
+<CmsList {...listen.team_slider_bilder as any} />
+</div>
+<div class="w-slide"></div>
+</div>
+<div class="left-arrow-3 w-slider-arrow-left"><img alt="" class="image-26" loading="lazy" src="/images/slider-btn-left.svg"/></div>
+<div class="right-arrow-3 w-slider-arrow-right"><img alt="" class="image-27" loading="lazy" src="/images/slider-btn-right.svg"/></div>
+<div class="slide-nav-3 w-slider-nav w-round"></div>
+<div class="slider-dot-embed w-embed w-script">
+<style is:inline>
+.w-slider-nav {
+  /* Grundeinstellungen - hier für Desktop einstellen */
+  --nav-padding: 16px;
+  --nav-justify-content: center;
+  --nav-dot-color: #fff;
+  --nav-dot-size: 10px;
+  --nav-dot-active-width: 48px;
+  --nav-dot-active-height: 10px;
+  --nav-dot-gap: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: var(--nav-justify-content);
+  padding: var(--nav-padding);
+}
+/* Tablet */
+@media screen and (max-width: 991px) {
+  .w-slider-nav {
+    --nav-padding: 12px;
+    --nav-justify-content: center;
+    --nav-dot-size: 10px;
+    --nav-dot-active-width: 48px;
+    --nav-dot-active-height: 10px;
+  }
+}
+/* Mobile Landscape */
+@media screen and (max-width: 767px) {
+  .w-slider-nav {
+    --nav-padding: 12px;
+    --nav-justify-content: center;
+    --nav-dot-color: #90979D;
+    --nav-dot-size: 6px;
+    --nav-dot-active-width: 40px;
+    --nav-dot-active-height: 6px;
+    position: static !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+  }
+}
+/* Mobile Portrait */
+@media screen and (max-width: 479px) {
+  .w-slider-nav {
+    --nav-padding: 12px;
+    --nav-justify-content: center;
+    --nav-dot-color: #90979D;
+    --nav-dot-size: 6px;
+    --nav-dot-active-width: 40px;
+    --nav-dot-active-height: 6px;
+    position: static !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+  }
+}
+.w-slider-nav .w-slider-dot {
+  width: var(--nav-dot-size) !important;
+  height: var(--nav-dot-size) !important;
+  border-radius: 999px !important;
+  background-color: var(--nav-dot-color) !important;
+  opacity: 0.5 !important;
+  margin: 0 var(--nav-dot-gap) 0 0 !important;
+  transition: width 0.3s ease, height 0.3s ease, opacity 0.3s ease, margin-right 0.3s ease;
+  overflow: hidden;
+}
+.w-slider-nav .w-slider-dot.w-active {
+  width: var(--nav-dot-active-width) !important;
+  height: var(--nav-dot-active-height) !important;
+  border-radius: 999px !important;
+  opacity: 1 !important;
+}
+/* Erster und letzter sichtbarer Dot -> 30% kleiner */
+.w-slider-nav .w-slider-dot.wf-dot-edge:not(.w-active):not(.wf-dot-hidden) {
+  width: calc(var(--nav-dot-size) * 0.7) !important;
+  height: calc(var(--nav-dot-size) * 0.7) !important;
+}
+.w-slider-nav .w-slider-dot.wf-dot-hidden {
+  width: 0 !important;
+  margin-right: 0 !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+</style>
+</div>
+</div>
+<CmsList {...listen.team_slider_2 as any} />
+</div>
+<div class="team-stage-flex">
+<div class="stage-head-wrapper">
+<h1 class="heading-h1 white" set:html={t(b.titel)}></h1>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="section">
+<div class="padding-side _16-5rem">
+<div class="main-container">
+<div class="padding-top-bottom _15rem">
+<div class="content-wrapper">
+<div class="content-margin-btm _7-5rem">
+<p class="p3-large-light padding-r1rem" set:html={t(b.text)}></p>
+</div>
+{has(b.button_text) && (
+<a class="btn-medium w-inline-block" data-w-id="ead82154-14d5-e122-0f83-176b6224c5f4" href={b.button_link || "/karriere"}>
+<div class="btn-wrapper-main">
+<div class="btn-content-wrapper">
+<div class="btn-medium-text" set:html={t(b.button_text)}></div>
+<div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
+</div>
+<div class="btn-line-green"></div>
+</div>
+</a>
+)}
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+import "../../scripts/slider-dots.js";
+</script>

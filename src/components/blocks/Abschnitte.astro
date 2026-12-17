@@ -22,6 +22,11 @@ import KiBuehne from "./KiBuehne.astro";
 import DatenSchritte from "./DatenSchritte.astro";
 import LogoKacheln from "./LogoKacheln.astro";
 import Loesungen from "./Loesungen.astro";
+import TeamBuehne from "./TeamBuehne.astro";
+import Zahlen from "./Zahlen.astro";
+import Abschnittskopf from "./Abschnittskopf.astro";
+import TextBild from "./TextBild.astro";
+import BilderVersetzt from "./BilderVersetzt.astro";
 import "../../styles/bausteine.css";
 
 const components = defineBlockComponents<any>({
@@ -43,6 +48,11 @@ const components = defineBlockComponents<any>({
 	b_daten_schritte: DatenSchritte,
 	b_logo_kacheln: LogoKacheln,
 	b_loesungen: Loesungen,
+	b_team_buehne: TeamBuehne,
+	b_zahlen: Zahlen,
+	b_abschnittskopf: Abschnittskopf,
+	b_text_bild: TextBild,
+	b_bilder_versetzt: BilderVersetzt,
 });
 ---
 <Blocks value={Astro.props.value ?? []} components={components} />

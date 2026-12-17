@@ -174,4 +174,24 @@ export const seiten = [
 			];
 		},
 	},
+	{
+		collection: "pages", slug: "team", quelle: "team", datei: "src/pages/team.astro",
+		title: "Team", wf_page: "64b6f43b7d860df2917ff7d5",
+		abschnitte: (T) => [
+			{ _type: "b_team_buehne", titel: T.text(1), text: T.text(2), button_text: T.text(3), button_link: "/karriere" },
+			{
+				_type: "b_zahlen", kicker: T.text(4), titel: T.text(5), text: T.text(6), bild: T.img(15),
+				zahlen: [{ zahl: T.text(7), text: T.text(8) }, { zahl: T.text(9), zusatz: T.text(10), text: T.text(11) }, { zahl: T.text(12), zusatz: T.text(13), text: T.text(14) }],
+			},
+			{ _type: "b_bilder_versetzt", bild_links: T.img(16), bild_rechts: T.img(17), hintergrund: true },
+			{ _type: "b_text_bild", titel: T.text(19), text: T.text(20), bild: T.img(18), bildseite: "links", bildformat: "quer", abstand: "keiner", hintergrund: "keine" },
+			{ _type: "b_bild", bild: T.img(21), format: "breit", abstand: "oben klein, unten groß", uebergang: "keiner" },
+			{ _type: "b_abschnittskopf", kicker: T.text(22), titel: T.text(23), text: T.text(24) },
+			{ _type: "b_text_bild", titel: T.text(26), text: T.text(27), bild: T.img(25), bildseite: "links außen", abstand: "keiner", hintergrund: "voll" },
+			{ _type: "b_text_bild", titel: T.text(28), text: T.text(29), bild: T.img(30), bildseite: "rechts", bildformat: "quer", abstand: "normal", hintergrund: "90 %" },
+			{ _type: "b_text_bild", titel: T.text(32), text: T.text(33), bild: T.img(31), bildseite: "links außen", abstand: "klein (Team)", hintergrund: "keine" },
+			{ _type: "b_text_bild", titel: T.text(34), text: T.text(35), bild: T.img(36), bildseite: "rechts", bildformat: "quer breit", abstand: "klein", hintergrund: "keine" },
+			{ _type: "b_text_bild", titel: T.text(38), text: T.text(39), bild: T.img(37), bildseite: "links außen", abstand: "klein, unten groß", hintergrund: "keine" },
+		],
+	},
 ];
