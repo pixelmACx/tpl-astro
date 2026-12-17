@@ -21,6 +21,7 @@ import SchritteAnimiert from "./SchritteAnimiert.astro";
 import KiBuehne from "./KiBuehne.astro";
 import DatenSchritte from "./DatenSchritte.astro";
 import LogoKacheln from "./LogoKacheln.astro";
+import Loesungen from "./Loesungen.astro";
 import "../../styles/bausteine.css";
 
 const components = defineBlockComponents<any>({
@@ -41,6 +42,7 @@ const components = defineBlockComponents<any>({
 	b_ki_buehne: KiBuehne,
 	b_daten_schritte: DatenSchritte,
 	b_logo_kacheln: LogoKacheln,
+	b_loesungen: Loesungen,
 });
 ---
 <Blocks value={Astro.props.value ?? []} components={components} />

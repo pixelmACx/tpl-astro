@@ -158,4 +158,20 @@ export const seiten = [
 			];
 		},
 	},
+	{
+		collection: "pages", slug: "loesungen", quelle: "loesungen", datei: "src/pages/loesungen.astro",
+		title: "Lösungen", wf_page: "6a159ab6c6ea457ac147ba84",
+		abschnitte: (T) => {
+			const gruppe = (kopf, eintraege) => ({
+				_type: "b_loesungen", titel: T.text(kopf), text: T.text(kopf + 1),
+				eintraege: eintraege.map(([n, link]) => ({ bild: T.img(n), kicker: T.text(n + 1), titel: T.text(n + 2), text: T.text(n + 3), button_text: T.text(n + 4), link: `/loesungen/${link}` })),
+			});
+			return [
+				{ _type: "b_buehne", kicker: T.text(1), titel: T.text(2), text: T.pt(3) },
+				gruppe(4, [[6, "predictive-maintenance"], [11, "data-lakehouse"], [16, "custom-llm"]]),
+				gruppe(21, [[23, "barrierefreiheit"], [28, "rapid-prototyping"], [33, "designsysteme"]]),
+				gruppe(38, [[40, "service-vertriebsplattformen"], [45, "vertriebs-praesentationsloesung"], [50, "servicedesk-und-support-management"]]),
+			];
+		},
+	},
 ];

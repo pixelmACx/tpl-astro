@@ -159,6 +159,18 @@ export const blockTypes = [
 		]),
 		sel("abstand", "Abstand unten", ["normal", "groß"]),
 	]),
+	block("b_loesungen", "Lösungsgruppe", "Überschrift mit Text, darunter Lösungen mit Bild, Text und Link", "lightbulb", "Inhalt", [
+		titel,
+		F("text", "Text", "text"),
+		rep("eintraege", "Lösungen", [
+			F("bild", "Bild", "image"),
+			F("kicker", "Kicker", "string"),
+			F("titel", "Titel", "text"),
+			F("text", "Text", "text"),
+			F("button_text", "Link: Text", "string"),
+			F("link", "Link: Ziel", "string"),
+		]),
+	]),
 	block("b_kundenlogos", "Kundenlogos", "Logo-Wand aus der Collection „Kundenlogos“", "buildings", "Automatisch", [
 		F("hinweis", "Hinweis (wird nicht angezeigt)", "string"),
 	]),

@@ -905,6 +905,70 @@
    ]
   },
   {
+   "slug": "b_loesungen",
+   "label": "Lösungsgruppe",
+   "description": "Überschrift mit Text, darunter Lösungen mit Bild, Text und Link",
+   "icon": "lightbulb",
+   "category": "Inhalt",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "titel",
+       "label": "Überschrift",
+       "type": "text"
+      },
+      {
+       "slug": "text",
+       "label": "Text",
+       "type": "text"
+      },
+      {
+       "slug": "eintraege",
+       "label": "Lösungen",
+       "type": "repeater",
+       "validation": {
+        "subFields": [
+         {
+          "slug": "bild",
+          "label": "Bild",
+          "type": "image"
+         },
+         {
+          "slug": "kicker",
+          "label": "Kicker",
+          "type": "string"
+         },
+         {
+          "slug": "titel",
+          "label": "Titel",
+          "type": "text"
+         },
+         {
+          "slug": "text",
+          "label": "Text",
+          "type": "text"
+         },
+         {
+          "slug": "button_text",
+          "label": "Link: Text",
+          "type": "string"
+         },
+         {
+          "slug": "link",
+          "label": "Link: Ziel",
+          "type": "string"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "b_kundenlogos",
    "label": "Kundenlogos",
    "description": "Logo-Wand aus der Collection „Kundenlogos“",
@@ -1011,6 +1075,7 @@
        "b_ki_buehne",
        "b_daten_schritte",
        "b_logo_kacheln",
+       "b_loesungen",
        "b_kundenlogos",
        "b_kontakt"
       ],
@@ -1101,6 +1166,7 @@
        "b_ki_buehne",
        "b_daten_schritte",
        "b_logo_kacheln",
+       "b_loesungen",
        "b_kundenlogos",
        "b_kontakt"
       ],
@@ -5673,6 +5739,206 @@
      "weiter_navigation": true,
      "trennlinie": true,
      "wf_page": "64b6f43b7d860df2917ff7d2"
+    }
+   },
+   {
+    "id": "pages-loesungen",
+    "slug": "loesungen",
+    "status": "published",
+    "data": {
+     "title": "Lösungen",
+     "abschnitte": [
+      {
+       "_version": 1,
+       "_key": "loesungen-0049",
+       "_type": "b_buehne",
+       "kicker": "Lösungen",
+       "titel": "Euer Vorhaben. Unsere Lösung.",
+       "text": [
+        {
+         "_type": "block",
+         "_key": "loesungen-0047",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "loesungen-0048",
+           "text": "Wie wird aus einer Herausforderung ein digitaler Erfolg? Durch den richtigen Plan und ein Team, das ihn umsetzt. Wir verbinden Intelligenz mit Intention, Software mit Substanz und Engineering mit Emotionen. Damit eure Lösung genau dort ankommt, wo sie gebraucht wird.",
+           "marks": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "_version": 1,
+       "_key": "loesungen-004a",
+       "_type": "b_loesungen",
+       "titel": "KI & Data Solutions",
+       "text": "Daten produktiv machen und mit KI Vorsprung schaffen.",
+       "eintraege": [
+        {
+         "_key": "loesungen-004b",
+         "bild": {
+          "provider": "external",
+          "id": "01C9WE55VRNBZ9EAV20CGRNH1K",
+          "src": "/images/Predictive-Maintenance.avif",
+          "alt": "Industrieroboter mit Pfeilen, die auf einen Bildschirm mit Vorhersagediagramm zeigen.",
+          "filename": "Predictive-Maintenance.avif"
+         },
+         "kicker": "Predictive Maintenance",
+         "titel": "Schluss mit ungeplanten Stillständen.",
+         "text": "Wir machen eure Maschinendaten für vorausschauende Wartung nutzbar, um Ausfälle zu verhindern, bevor sie entstehen. Für maximale Produktivität ohne Überraschungen.",
+         "button_text": "Mehr erfahren",
+         "link": "/loesungen/predictive-maintenance"
+        },
+        {
+         "_key": "loesungen-004c",
+         "bild": {
+          "provider": "external",
+          "id": "019C8J8DCYB83QFE3ZSHM8K9TR",
+          "src": "/images/Data-Lakehouse.avif",
+          "alt": "Zentralisierte Datenbank mit Verbindungen zu Grafik, Cloud, Dokument und Laborflasche mit Datenfluss.",
+          "filename": "Data-Lakehouse.avif"
+         },
+         "kicker": "Data Lakehouse",
+         "titel": "Struktur für eure Datenbasis.",
+         "text": "Wir vereinen Flexibilität und Struktur in einer skalierbaren Quelle. So schafft ihr das Fundament für echte Business-Insights und sichere Entscheidungen.",
+         "button_text": "Mehr erfahren",
+         "link": "/loesungen/data-lakehouse"
+        },
+        {
+         "_key": "loesungen-004d",
+         "bild": {
+          "provider": "external",
+          "id": "01HHPBA981HMCRJ1RM1ZF081GK",
+          "src": "/images/Custom-LLM.avif",
+          "alt": "Würfelförmiges AI-Modell in der Mitte, verbunden mit Symbolen für Diagramme, Wolke, Blitz und Code.",
+          "filename": "Custom-LLM.avif"
+         },
+         "kicker": "Custom LLM",
+         "titel": "Eure eigene KI – sicher, souverän und auf euer Wissen trainiert.",
+         "text": "Wir entwickeln maßgeschneiderte Sprachmodelle auf Basis eures Fachwissens, ohne dass sensible Daten euer Unternehmen verlassen.",
+         "button_text": "Mehr erfahren",
+         "link": "/loesungen/custom-llm"
+        }
+       ]
+      },
+      {
+       "_version": 1,
+       "_key": "loesungen-004e",
+       "_type": "b_loesungen",
+       "titel": "Digital Product & UX",
+       "text": "Digitale Produkte menschenzentriert denken, gestalten und skalieren.",
+       "eintraege": [
+        {
+         "_key": "loesungen-004f",
+         "bild": {
+          "provider": "external",
+          "id": "01A1WMB9J506BVYFT09SZPEH2P",
+          "src": "/images/Barrierefreiheit.avif",
+          "alt": "Bedienfeld für Barrierefreiheit mit Symbolen für Zoom, Kontrast, Lesbarkeit und andere Einstellungen.",
+          "filename": "Barrierefreiheit.avif"
+         },
+         "kicker": "Barrierefreiheit",
+         "titel": "Teilhabe als Qualitätsstandard.",
+         "text": "Wir machen eure Software für alle zugänglich – mit enger Orientierung an den Richtlinien der WCAG/BITV und mit Fokus auf eine herausragende Usability für alle Nutzenden.",
+         "button_text": "Mehr erfahren",
+         "link": "/loesungen/barrierefreiheit"
+        },
+        {
+         "_key": "loesungen-004g",
+         "bild": {
+          "provider": "external",
+          "id": "010WAS4Y41T9AS6NBFM4V09T38",
+          "src": "/images/Rapid-Prototyping.avif",
+          "alt": "Grafik mit verbundenen Computerfenstern, die einen prototypischen Workflow mit Pfeilen und Symbolen zeigen.",
+          "filename": "Rapid-Prototyping.avif"
+         },
+         "kicker": "Rapid Prototyping",
+         "titel": "Ideen in Rekordzeit erlebbar machen.",
+         "text": "Erst testen, dann bauen: Wir erstellen interaktive Demos, damit ihr echtes Nutzerfeedback einholen könnt, bevor die Entwicklung startet.",
+         "button_text": "Mehr erfahren",
+         "link": "/loesungen/rapid-prototyping"
+        },
+        {
+         "_key": "loesungen-004h",
+         "bild": {
+          "provider": "external",
+          "id": "01R7F3MG3KWB2C1Z2M0E1V7DV9",
+          "src": "/images/Designsysteme.avif",
+          "alt": "Designsystem mit Farbpalette, Icons, Typografie, Buttons und Interface-Elementen auf weißem Hintergrund.",
+          "filename": "Designsysteme.avif"
+         },
+         "kicker": "Designsysteme",
+         "titel": "Synchronisation von Gestaltung und Entwicklung.",
+         "text": "Wir entwickeln Designsysteme, die mit euren Anforderungen wachsen. So sichert ihr höchste Qualität über alle Plattformen hinweg bei maximaler Geschwindigkeit.",
+         "button_text": "Mehr erfahren",
+         "link": "/loesungen/designsysteme"
+        }
+       ]
+      },
+      {
+       "_version": 1,
+       "_key": "loesungen-004i",
+       "_type": "b_loesungen",
+       "titel": "Service & Vertrieb",
+       "text": "Prozesse digitalisieren und Services effizienter gestalten.",
+       "eintraege": [
+        {
+         "_key": "loesungen-004j",
+         "bild": {
+          "provider": "external",
+          "id": "013KW8RB1FJ924RVM7CPNEXS8E",
+          "src": "/images/Service.avif",
+          "alt": "Diagramm einer vernetzten Benutzeroberfläche mit Verträgen, Produkten, Konfigurationen und Support symbolischen Elementen.",
+          "filename": "Service.avif"
+         },
+         "kicker": "Service- & Vertriebsplattform",
+         "titel": "Digitale Beschleunigung für eure Prozesse.",
+         "text": "Wir ersetzen langsame Abläufe durch digitale Plattformen, die eure Teams entlasten und eure Kunden durch einfache Bedienung begeistern.",
+         "button_text": "Mehr erfahren",
+         "link": "/loesungen/service-vertriebsplattformen"
+        },
+        {
+         "_key": "loesungen-004k",
+         "bild": {
+          "provider": "external",
+          "id": "01Y7ERHG5VJEFH3HV4W9P913TA",
+          "src": "/images/Vertrieb.avif",
+          "alt": "Illustration zeigt Drag-and-Drop von Grafiken und Diagrammen von einem Dashboard auf ein Tablet.",
+          "filename": "Vertrieb.avif"
+         },
+         "kicker": "Vertriebs- & Präsentationslösung",
+         "titel": "Zeit für einen starken Auftritt.",
+         "text": "Überzeugend bis zum Klick: Wir schaffen interaktive Lösungen, mit denen euer Sales-Team bei jedem Kundentermin punktet.",
+         "button_text": "Mehr erfahren",
+         "link": "/loesungen/vertriebs-praesentationsloesung"
+        },
+        {
+         "_key": "loesungen-004l",
+         "bild": {
+          "provider": "external",
+          "id": "01Z0FEAZDZ4H7794E14FSAEW5P",
+          "src": "/images/ServiceDesk.avif",
+          "alt": "Kanban-Tafel mit den Spalten Offen, In Bearbeitung, Gelöst und einem verknüpften Diagramm.",
+          "filename": "ServiceDesk.avif"
+         },
+         "kicker": "ServiceDesk- & Supportmanagement",
+         "titel": "Technisches Rückgrat für stabilen Betrieb.",
+         "text": "Wir halten euch den Rücken frei und sorgen für die kontinuierliche Optimierung eurer Produkte nach dem Release.",
+         "button_text": "Mehr erfahren",
+         "link": "/loesungen/servicedesk-und-support-management"
+        }
+       ]
+      }
+     ],
+     "seo_titel": "Digitale Lösungen: Schneller am Ziel | the peak lab",
+     "seo_beschreibung": "Die Basis steht, den Rest bauen wir für euch. Entdeckt unsere anpassbaren Lösungen für KI, Vertrieb & Service.",
+     "weiter_navigation": true,
+     "trennlinie": true,
+     "wf_page": "6a159ab6c6ea457ac147ba84"
     }
    }
   ],
