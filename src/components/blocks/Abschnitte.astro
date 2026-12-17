@@ -33,6 +33,12 @@ import ZitatBild from "./ZitatBild.astro";
 import Benefits from "./Benefits.astro";
 import Stellen from "./Stellen.astro";
 import PunkteRaster from "./PunkteRaster.astro";
+import StartBuehne from "./StartBuehne.astro";
+import Showreel from "./Showreel.astro";
+import Einleitung from "./Einleitung.astro";
+import KiTeaser from "./KiTeaser.astro";
+import LeistungenAkkordeon from "./LeistungenAkkordeon.astro";
+import UeberUns from "./UeberUns.astro";
 import "../../styles/bausteine.css";
 
 const components = defineBlockComponents<any>({
@@ -65,6 +71,12 @@ const components = defineBlockComponents<any>({
 	b_benefits: Benefits,
 	b_stellen: Stellen,
 	b_punkte_raster: PunkteRaster,
+	b_start_buehne: StartBuehne,
+	b_showreel: Showreel,
+	b_einleitung: Einleitung,
+	b_ki_teaser: KiTeaser,
+	b_leistungen_akkordeon: LeistungenAkkordeon,
+	b_ueber_uns: UeberUns,
 });
 ---
 <Blocks value={Astro.props.value ?? []} components={components} />

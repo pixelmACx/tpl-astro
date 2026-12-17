@@ -1,0 +1,51 @@
+---
+// Start-Bühne: große Überschrift mit interaktiver Partikel-Animation (Startseite)
+import { t, has } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+---
+<section class="section-stage">
+<div class="padding-side">
+<div class="main-container">
+<div class="anim-stage">
+<div class="stage-wrapper">
+<div class="content-wrapper stage">
+<div class="content-margin-btm _6rem">
+<div class="flex">
+<div class="wrapper">
+<h1 class="heading-h1-stage" set:html={t(b.titel)}></h1>
+</div>
+</div>
+</div>
+<div class="flex end">
+<div class="wrapper maxw50">
+<p class="p3-large-light right" set:html={t(b.text)}></p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-anim">
+<div aria-label="Interaktive Partikel-Animation" class="start-anim" data-label-1="Klick - Technologie" data-label-2="Klick - Richtung" data-label-3="Klick - thepeaklab" data-start-anim="" role="img">
+<div aria-hidden="true" class="start-anim-cursor" data-start-anim-cursor="">
+<div class="start-anim-cursor-mark">
+<div class="start-anim-cursor-dot"></div>
+<div class="start-anim-cursor-pulse" data-start-anim-cursor-pulse=""></div>
+<div class="start-anim-cursor-ring"></div>
+</div>
+<div class="start-anim-cursor-label" data-start-anim-cursor-label="" set:html={t(b.cursor_text)}></div>
+</div>
+<div class="anim-code-embed none w-embed w-script">
+<style is:inline>
+.start-anim.is-cursor-active{cursor:none}
+.start-anim-canvas{display:block}
+.start-anim-cursor{visibility:hidden}
+</style>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<script>
+import "../../scripts/start-anim.js";
+</script>

@@ -404,7 +404,7 @@
       },
       {
        "slug": "text",
-       "label": "Text (nur am Seitenanfang)",
+       "label": "Text (nur Darstellung „seitenanfang“ und „startseite“)",
        "type": "portableText"
       },
       {
@@ -414,7 +414,8 @@
        "validation": {
         "options": [
          "abschnitt",
-         "seitenanfang"
+         "seitenanfang",
+         "startseite"
         ]
        }
       },
@@ -1443,6 +1444,299 @@
    ]
   },
   {
+   "slug": "b_start_buehne",
+   "label": "Start-Bühne",
+   "description": "Große Überschrift mit interaktiver Partikel-Animation (Startseite)",
+   "icon": "sparkle",
+   "category": "Seitenanfang",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "titel",
+       "label": "Hauptüberschrift",
+       "type": "text"
+      },
+      {
+       "slug": "text",
+       "label": "Text rechts",
+       "type": "text"
+      },
+      {
+       "slug": "cursor_text",
+       "label": "Hinweis am Mauszeiger",
+       "type": "string"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_showreel",
+   "label": "Showreel",
+   "description": "Video-Schleife über die Breite, Klick öffnet das Video im Overlay",
+   "icon": "film-strip",
+   "category": "Medien",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "video",
+       "label": "Video-Schleife (MP4-Adresse)",
+       "type": "string"
+      },
+      {
+       "slug": "vimeo",
+       "label": "Vimeo-Player-Adresse",
+       "type": "string"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_einleitung",
+   "label": "Einleitung",
+   "description": "Großer Text mit Button, eingerückt",
+   "icon": "text-align-left",
+   "category": "Inhalt",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "text",
+       "label": "Text",
+       "type": "text"
+      },
+      {
+       "slug": "button_text",
+       "label": "Button: Text",
+       "type": "string"
+      },
+      {
+       "slug": "button_link",
+       "label": "Button: Link",
+       "type": "string"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_ki_teaser",
+   "label": "KI-Teaser",
+   "description": "Bild mit Partikel-Animation, darauf Kicker, Überschrift und Button",
+   "icon": "cpu",
+   "category": "Inhalt",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "bild",
+       "label": "Bild",
+       "type": "image"
+      },
+      {
+       "slug": "kicker",
+       "label": "Kicker (kleine Zeile über der Überschrift)",
+       "type": "text"
+      },
+      {
+       "slug": "titel",
+       "label": "Überschrift",
+       "type": "text"
+      },
+      {
+       "slug": "button_text",
+       "label": "Button: Text",
+       "type": "string"
+      },
+      {
+       "slug": "button_link",
+       "label": "Button: Link",
+       "type": "string"
+      },
+      {
+       "slug": "button_text_mobil",
+       "label": "Button: Text auf dem Smartphone (optional)",
+       "type": "string"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_leistungen_akkordeon",
+   "label": "Leistungen als Akkordeon",
+   "description": "Text und Bildbühne links, aufklappbare Punkte mit Bild und Text rechts",
+   "icon": "list-plus",
+   "category": "Inhalt",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "kicker",
+       "label": "Kicker (kleine Zeile über der Überschrift)",
+       "type": "text"
+      },
+      {
+       "slug": "titel",
+       "label": "Überschrift",
+       "type": "text"
+      },
+      {
+       "slug": "text",
+       "label": "Text",
+       "type": "text"
+      },
+      {
+       "slug": "eintraege",
+       "label": "Punkte",
+       "type": "repeater",
+       "validation": {
+        "subFields": [
+         {
+          "slug": "titel",
+          "label": "Titel",
+          "type": "string"
+         },
+         {
+          "slug": "bild",
+          "label": "Bild",
+          "type": "image"
+         },
+         {
+          "slug": "text",
+          "label": "Text",
+          "type": "text"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_ueber_uns",
+   "label": "Über uns mit Collage",
+   "description": "Kennzahlen mit Bild, darunter Bildcollage mit zwei verlinkten Karten (Startseite)",
+   "icon": "users-three",
+   "category": "Inhalt",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "kicker",
+       "label": "Kicker (kleine Zeile über der Überschrift)",
+       "type": "text"
+      },
+      {
+       "slug": "titel",
+       "label": "Überschrift",
+       "type": "text"
+      },
+      {
+       "slug": "text",
+       "label": "Text",
+       "type": "text"
+      },
+      {
+       "slug": "zahlen",
+       "label": "Kennzahlen",
+       "type": "repeater",
+       "validation": {
+        "subFields": [
+         {
+          "slug": "zahl",
+          "label": "Zahl",
+          "type": "string"
+         },
+         {
+          "slug": "zusatz",
+          "label": "Zusatz (z. B. +)",
+          "type": "string"
+         },
+         {
+          "slug": "text",
+          "label": "Beschriftung",
+          "type": "text"
+         }
+        ]
+       }
+      },
+      {
+       "slug": "bild",
+       "label": "Bild neben den Kennzahlen",
+       "type": "image"
+      },
+      {
+       "slug": "bild_links",
+       "label": "Collage: Bild links",
+       "type": "image"
+      },
+      {
+       "slug": "bild_rechts",
+       "label": "Collage: Bild rechts",
+       "type": "image"
+      },
+      {
+       "slug": "karte1_titel",
+       "label": "Karte 1: Titel",
+       "type": "string"
+      },
+      {
+       "slug": "karte1_text",
+       "label": "Karte 1: Text",
+       "type": "text"
+      },
+      {
+       "slug": "karte1_button",
+       "label": "Karte 1: Button-Text",
+       "type": "string"
+      },
+      {
+       "slug": "karte1_link",
+       "label": "Karte 1: Link",
+       "type": "string"
+      },
+      {
+       "slug": "bild_breit",
+       "label": "Breites Bild",
+       "type": "image"
+      },
+      {
+       "slug": "karte2_titel",
+       "label": "Karte 2: Titel",
+       "type": "string"
+      },
+      {
+       "slug": "karte2_button",
+       "label": "Karte 2: Button-Text",
+       "type": "string"
+      },
+      {
+       "slug": "karte2_link",
+       "label": "Karte 2: Link",
+       "type": "string"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "b_kundenlogos",
    "label": "Kundenlogos",
    "description": "Logo-Wand aus der Collection „Kundenlogos“",
@@ -1561,6 +1855,12 @@
        "b_benefits",
        "b_stellen",
        "b_punkte_raster",
+       "b_start_buehne",
+       "b_showreel",
+       "b_einleitung",
+       "b_ki_teaser",
+       "b_leistungen_akkordeon",
+       "b_ueber_uns",
        "b_kundenlogos",
        "b_kontakt"
       ],
@@ -1663,6 +1963,12 @@
        "b_benefits",
        "b_stellen",
        "b_punkte_raster",
+       "b_start_buehne",
+       "b_showreel",
+       "b_einleitung",
+       "b_ki_teaser",
+       "b_leistungen_akkordeon",
+       "b_ueber_uns",
        "b_kundenlogos",
        "b_kontakt"
       ],
@@ -6840,6 +7146,228 @@
      "weiter_navigation": true,
      "trennlinie": true,
      "wf_page": "64b6f43b7d860df2917ff7d0"
+    }
+   },
+   {
+    "id": "pages-startseite",
+    "slug": "startseite",
+    "status": "published",
+    "data": {
+     "title": "Startseite",
+     "abschnitte": [
+      {
+       "_version": 1,
+       "_key": "startseite-005n",
+       "_type": "b_start_buehne",
+       "titel": "Technologie ist überall.\nWir geben ihr eine Richtung.",
+       "text": "Intelligenz mit Intention.\nSoftware mit Substanz.\nEngineering mit Emotionen.",
+       "cursor_text": "Klick - Technologie"
+      },
+      {
+       "_version": 1,
+       "_key": "startseite-005o",
+       "_type": "b_showreel"
+      },
+      {
+       "_version": 1,
+       "_key": "startseite-005p",
+       "_type": "b_einleitung",
+       "text": "Daten allein sind kein Vorsprung, Technologie ist nur ein Werkzeug. Erst das intelligente Zusammenspiel aus Strategie, Daten, UX-Design und Softwareentwicklung schafft einen echten Peak – passgenau entwickelt für eure Unternehmensstruktur.\n\nWir bauen die Brücke zwischen komplexen Datenströmen und intuitiver Anwendung und verbinden intelligente Lösungen mit Erfolg, User Experience mit Begeisterung sowie Software mit Herz & Verstand.",
+       "button_text": "Unsere Projekte",
+       "button_link": "/projekte"
+      },
+      {
+       "_version": 1,
+       "_key": "startseite-005q",
+       "_type": "b_ki_teaser",
+       "bild": {
+        "provider": "external",
+        "id": "01W369G66M9C943NA826E3C33S",
+        "src": "/images/datascience-bg.webp",
+        "alt": "Abstrakte Datenpunkt-Visualisierung: leuchtende Punkte formen ein aufsteigendes Dreieck vor dunklem Sternenhimmel-Hintergrund",
+        "filename": "datascience-bg.webp"
+       },
+       "kicker": "Data Science & KI",
+       "titel": "Beyond Data:\nMit klarer Strategie\nzur echten Transformation.",
+       "button_text": "Mehr erfahren",
+       "button_text_mobil": "Mehr erfahren",
+       "button_link": "/leistungen/data-intelligence-ki"
+      },
+      {
+       "_version": 1,
+       "_key": "startseite-005r",
+       "_type": "b_leistungen_akkordeon",
+       "kicker": "Leistungen",
+       "titel": "Wir konzipieren, gestalten und entwickeln Lösungen.",
+       "text": "Für Software, technische Systeme und digitale Geschäftsmodelle und mit unserer gebündelten Expertise in Beratung, Design und Engineering. Von der ersten Idee bis zum funktionierenden Produkt. Von der komplexen Anforderung bis zum schlüsselfertigen Ergebnis. Von AI bis Zukunft.",
+       "eintraege": [
+        {
+         "_key": "startseite-005s",
+         "titel": "Beratung & Strategie",
+         "bild": {
+          "provider": "external",
+          "id": "01TD89J5WWGZE4C788QJBMYVTS",
+          "src": "/images/softwareentwickler.jpg",
+          "alt": "Drei Personen im lockeren Gespräch an einem Tisch mit Laptop im Büro von the peak lab",
+          "filename": "softwareentwickler.jpg"
+         },
+         "text": "Unsere Konzepte sind die technologische Basis für euren Unternehmenserfolg. Dafür analysieren wir im Vorfeld detailliert eure Geschäftsprozesse und Nutzungskontexte. Und noch wichtiger: Wir hören zu."
+        },
+        {
+         "_key": "startseite-005t",
+         "titel": "UX Engineering",
+         "bild": {
+          "provider": "external",
+          "id": "01D5FX15Q14RMK9KHMHHV9KN7P",
+          "src": "/images/software-agentur.webp",
+          "alt": "Hand skizziert mit einem Stift einen App-Entwurf auf einem Tablet, daneben ein Laptop",
+          "filename": "software-agentur.webp"
+         },
+         "text": "Bei jeder Produktentwicklung stellen wir die Bedürfnisse der Nutzer in den Mittelpunkt. So entsteht eine ganzheitliche UX-Strategie mit klarem Ziel: Komplexität reduzieren und Datenströme menschlich nutzbar machen."
+        },
+        {
+         "_key": "startseite-005u",
+         "titel": "Softwareentwicklung & Cloud",
+         "bild": {
+          "provider": "external",
+          "id": "01JHHG2JR9DPGNM8GM747TX5WR",
+          "src": "/images/softwareentwicklung-agentur.webp",
+          "alt": "Entwickler schreibt Code auf einem Laptop mit geöffnetem Terminal",
+          "filename": "softwareentwicklung-agentur.webp"
+         },
+         "text": "Wir bauen technische Betriebssysteme nachhaltig, anpassungsfähig und individuell. Von der Web- bis zur Enterprise-Applikation liefern wir stabilen Code, der sicher skaliert."
+        },
+        {
+         "_key": "startseite-005v",
+         "titel": "Data Intelligence & KI",
+         "bild": {
+          "provider": "external",
+          "id": "0144V0WKSBQ4NFW7JC9BY6YJ90",
+          "src": "/images/softwareentwickler-finden.jpeg",
+          "alt": "Mitarbeiter mit Kopfhörern erklärt gestikulierend etwas in einem Videocall am Laptop",
+          "filename": "softwareentwickler-finden.jpeg"
+         },
+         "text": "Wir machen Daten produktiv. Unsere Modelle optimieren eure Abläufe autonom und intelligent – für messbare Ergebnisse statt gut klingender Versprechen."
+        },
+        {
+         "_key": "startseite-005w",
+         "titel": "Test Engineering",
+         "bild": {
+          "provider": "external",
+          "id": "01WYB12S814QS6FP64DFDAVWG2",
+          "src": "/images/softwareentwicklung-dienstleister.jpeg",
+          "alt": "Person testet eine App auf Smartphone und Tablet am Schreibtisch",
+          "filename": "softwareentwicklung-dienstleister.jpeg"
+         },
+         "text": "In unseren Entwicklungsprozessen überprüfen wir systematisch jeden Schritt. Denn nur mit lückenlosem Testing können wir funktionierende Produkte und höchste Qualitätsstandards garantieren."
+        }
+       ]
+      },
+      {
+       "_version": 1,
+       "_key": "startseite-005x",
+       "_type": "b_projekte",
+       "darstellung": "startseite",
+       "auswahl": "startseite",
+       "kicker": "Referenzen",
+       "titel": "Projekte, auf die\nwir stolz sind.",
+       "text": [
+        {
+         "_type": "block",
+         "_key": "startseite-005l",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "startseite-005m",
+           "text": "Mit unseren Applikationen geben wir Antworten auf reale Business-Herausforderungen. Die Ergebnisse sind so unterschiedlich wie die Unternehmen, für die wir arbeiten: manchmal ist es eine App oder ein Prototyp, dann wieder eine KI Software und oft ein ganzheitliches, digitales Geschäftsmodell.\n",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "button_text": "Weitere Projekte",
+       "button_link": "/projekte"
+      },
+      {
+       "_version": 1,
+       "_key": "startseite-005y",
+       "_type": "b_kundenlogos"
+      },
+      {
+       "_version": 1,
+       "_key": "startseite-005z",
+       "_type": "b_ueber_uns",
+       "kicker": "Über uns",
+       "titel": "Weitsicht vom\nPeak. Fortschritt\naus dem Lab.",
+       "text": "Wir sind the peak lab. Im CORE in Oldenburg verbinden wir strategische Weitsicht mit echter Umsetzungsstärke und Experimentierfreude. Als Team sind wir groß genug für umfassende Infrastrukturen und beweglich genug, um Innovationen ohne Umwege auf die Straße zu bringen. Mit unserer Erfahrung, unserem Wissen und unserer Neugier geben wir Technologien die Richtung, die euch nach vorne bringt.",
+       "bild": {
+        "provider": "external",
+        "id": "01TAS1GHM6NKPF4Q8T360KPGBZ",
+        "src": "/images/app-agentur.jpeg",
+        "alt": "Team von the peak lab im gemeinsamen Arbeitsbereich im CORE Oldenburg",
+        "filename": "app-agentur.jpeg"
+       },
+       "zahlen": [
+        {
+         "_key": "startseite-0060",
+         "zahl": "2012",
+         "text": "Gegründet"
+        },
+        {
+         "_key": "startseite-0061",
+         "zahl": "45",
+         "zusatz": "+",
+         "text": "Mitarbeitende"
+        },
+        {
+         "_key": "startseite-0062",
+         "zahl": "200",
+         "zusatz": "+",
+         "text": "Projekte"
+        }
+       ],
+       "bild_links": {
+        "provider": "external",
+        "id": "016FGQX25XVBG0AMJTBGE58CYN",
+        "src": "/images/webentwicklung-agentur.jpeg",
+        "alt": "Mitarbeiter bei the peak lab im Gespräch an einem Stehtisch",
+        "filename": "webentwicklung-agentur.jpeg"
+       },
+       "bild_rechts": {
+        "provider": "external",
+        "id": "011B5TMFZK0RZFNM7FAZBTFJ1G",
+        "src": "/images/App-entwicklung-agentur.jpeg",
+        "alt": "Mitarbeiterin von the peak lab arbeitet konzentriert an einem Laptop",
+        "filename": "App-entwicklung-agentur.jpeg"
+       },
+       "bild_breit": {
+        "provider": "external",
+        "id": "01JNA75E78TX2BNDMPM6JMG2KR",
+        "src": "/images/cloud-beratung.jpeg",
+        "alt": "Zwei Kollegen schauen gemeinsam auf einen Laptop-Bildschirm",
+        "filename": "cloud-beratung.jpeg"
+       },
+       "karte1_titel": "CORE Oldenburg",
+       "karte1_text": "Manchmal bauen wir nicht nur Software, sondern auch alte Warenhäuser zu Co-Working Spaces um.",
+       "karte1_button": "Mehr erfahren",
+       "karte1_link": "https://www.core-oldenburg.de/",
+       "karte2_titel": "Werde ein Teil von\nthe peak lab.",
+       "karte2_button": "Offene Stellen",
+       "karte2_link": "/karriere"
+      }
+     ],
+     "seo_titel": "Software, Design & KI mit Substanz | the peak lab",
+     "seo_beschreibung": "Wir geben Technologie eine Richtung. Gemeinsam mit euch entwickeln wir digitale Produkte mit echter Substanz.",
+     "weiter_navigation": true,
+     "trennlinie": true,
+     "wf_page": "64b6f43b7d860df2917ff748",
+     "seo_extra": {
+      "jsonLd": [
+       "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"the peak lab\",\n  \"description\": \"the peak lab entwickelt digitale Produkte und Services. Die Anforderungen dafür sind oft komplex, unsere Lösungen aber immer einfach und begeistern.\",\n  \"url\": \"https://www.thepeaklab.com\",\n  \"foundingDate\": \"2012\",\n  \"numberOfEmployees\": \"45+\",\n  \"inLanguage\": \"de-DE\",\n  \"slogan\": \"Wir erwecken digitale Ideen zum Leben. Für Cloud, Web, Mobile, AI & Herz.\",\n  \"email\": \"hello@thepeaklab.com\",\n  \"telephone\": \"+4944168309138\",\n  \"sameAs\": [\n    \"https://www.linkedin.com/company/the-peak-lab-\",\n    \"https://www.instagram.com/thepeaklab\",\n    \"https://medium.com/thepeaklab\"\n  ],\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Oldenburg\",\n    \"addressCountry\": \"DE\"\n  },\n  \"makesOffer\": [\n    {\n      \"@type\": \"Service\",\n      \"name\": \"Beratung & Strategie\",\n      \"description\": \"Wir analysieren Nutzungskontexte genau, um daraus Anforderungen zu definieren. So wird aus deiner Idee ein Konzept mit klarer Vorstellung.\",\n      \"url\": \"/leistungen/beratung-strategie\"\n    },\n    {\n      \"@type\": \"Service\",\n      \"name\": \"Konzept & Design\",\n      \"description\": \"Auf Basis der strategischen Ziele erarbeiten wir ganzheitliche User Experience Konzepte. Zusammen mit User Interfaces schaffen wir daraus umfassende Nutzererlebnisse.\",\n      \"url\": \"/leistungen/konzept-design\"\n    },\n    {\n      \"@type\": \"Service\",\n      \"name\": \"Softwareentwicklung\",\n      \"description\": \"Egal, ob Mobile, Web- oder Enterprise-Applikation, wir setzen auf moderne Technologien und skalierbare Infrastruktur. Denn nachhaltige und zukunftssichere Softwareprodukte müssen vor allem einfach nutzbar sein.\",\n      \"url\": \"/leistungen/softwareentwicklung\"\n    },\n    {\n      \"@type\": \"Service\",\n      \"name\": \"Data Science & KI\",\n      \"description\": \"Bei uns ist KI kein Buzzword, sondern seit Jahren fester Teil unserer Entwicklung. Unsere Künstlichen Intelligenzen schaffen nicht nur Mehrwerte für deine Prozesse. Sie steigern auch Produktivität und Effektivität deines Unternehmens.\",\n      \"url\": \"/leistungen/data-science-ki-entwicklung\"\n    }\n  ]\n}"
+      ]
+     }
     }
    }
   ],

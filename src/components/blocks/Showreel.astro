@@ -1,0 +1,57 @@
+---
+// Showreel: Video-Schleife über die Breite; Klick öffnet das Vimeo-Video im Overlay
+const { value: b } = Astro.props as { value: Record<string, any> };
+const vimeo = b.vimeo || "https://player.vimeo.com/video/847237021?h=2590fc31bf&badge=0&autopause=1&player_id=0&app_id=58479";
+---
+<section class="section-reel">
+<div class="padding-side static">
+<div class="main-container">
+<div class="padding-top-bottom">
+<div class="content-wrapper">
+<div class="play-btn-flex">
+<div class="popup-video-group">
+<a class="popup-toggle w-inline-block" href="#">
+<div class="bg-video">
+<div class="w-embed">
+<div class="bg-video w-embed">
+<video autoplay="" class="cover-video" loop="" muted="" playsinline="" poster="">
+<source src={b.video || "https://drszhlvtq0f4l.cloudfront.net/tpl/data-loop.mp4"} type="video/mp4"/>
+</video>
+<style is:inline>
+    .cover-video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  </style>
+</div>
+</div>
+</div>
+</a>
+<div class="popup-wrapper">
+<div class="popup-inner">
+<div class="popup-close">
+<div class="popup-close-icon w-embed"><svg height="100%" viewbox="0 0 14 14" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="m1.61.21.1.08L7 5.6l5.3-5.3a1 1 0 0 1 1.49 1.32l-.08.1L8.4 7l5.3 5.3a1 1 0 0 1-1.32 1.49l-.1-.08L7 8.4l-5.3 5.3a1 1 0 0 1-1.49-1.32l.08-.1L5.6 7 .29 1.7A1 1 0 0 1 1.61.22Z" fill="currentColor" fill-rule="nonzero"></path>
+</svg></div>
+</div>
+<div class="popup-content-wrapper video">
+<div class="popup-content has-video">
+<div class="popup-video w-embed w-iframe w-script"><iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" frameborder="0" src={vimeo} style="position:absolute;top:0;left:0;width:100%;height:100%;" title="tpl_showreel"></iframe>
+<script is:inline src="https://player.vimeo.com/api/player.js"></script>
+</div>
+</div>
+</div>
+<div class="popup-background"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<script>
+import "../../scripts/showreel.js";
+</script>

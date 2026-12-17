@@ -13,6 +13,8 @@ const liste: any =
 	: kat === "alle" ? listen.projekte_alle
 	: { ...listen.projekte_kategorie, query: { ...listen.projekte_kategorie.query, where: { kategorie: kat } } };
 const anfang = b.darstellung === "seitenanfang";
+// Startseite: Kicker, Überschrift und Text nebeneinander, eigener Button-Stil
+const start = b.darstellung === "startseite";
 const pad = anfang ? "padding-top-bottom _21-15rem" : b.abstand === "normal" ? "padding-top-bottom normal both" : "padding-top-bottom _15rem";
 ---
 {dk ? (
@@ -32,6 +34,46 @@ const pad = anfang ? "padding-top-bottom _21-15rem" : b.abstand === "normal" ? "
 <CmsList {...liste} />
 </div>
 </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+) : start ? (
+<section class="section-work">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom _15rem">
+<div class="content-wrapper gap-2rem">
+<div class="content-margin-btm">
+<div class="wrapper ref-gap-6rem">
+<div class="content-margin-btm">
+{has(b.kicker) && <h3 class="p2-base-light coral" set:html={t(b.kicker)}></h3>}
+<h2 class="heading-h2" set:html={t(b.titel)}></h2>
+</div>
+{has(b.text) && (
+<div class="sub-leine-wrapper _50">
+<p class="p2-base-light" set:html={t(b.text)}></p>
+</div>
+)}
+</div>
+</div>
+<div class="ref-wrapper padding-side-6-5rem _7-5rembtm">
+<div class="ref-container">
+<CmsList {...liste} />
+</div>
+</div>
+{has(b.button_text) && (
+<div class="wrapper flex-center">
+<a class="tpl-btn-medium w-inline-block" data-w-id="32fb5333-55ce-6262-f8e6-dd0a04156eeb" href={b.button_link || "/projekte"}>
+<div class="tpl-btn-content-wrapper">
+<div class="tpl-btn-medium-text" set:html={t(b.button_text)}></div>
+<div class="tpl-btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
+</div>
+<div class="tpl-btn-line"></div>
+</a>
+</div>
+)}
 </div>
 </div>
 </div>

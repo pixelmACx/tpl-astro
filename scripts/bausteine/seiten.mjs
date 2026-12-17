@@ -214,4 +214,28 @@ export const seiten = [
 			{ _type: "b_punkte_raster", titel: T.text(32), punkte: [34, 36, 38, 40, 42].map((n) => ({ text: T.text(n) })) },
 		],
 	},
+	{
+		collection: "pages", slug: "startseite", quelle: "startseite", datei: "src/pages/index.astro",
+		title: "Startseite", wf_page: "64b6f43b7d860df2917ff748",
+		abschnitte: (T) => [
+			{ _type: "b_start_buehne", titel: T.text(1), text: T.text(2), cursor_text: T.text(3) },
+			{ _type: "b_showreel" },
+			{ _type: "b_einleitung", text: T.text(4), button_text: T.text(5), button_link: "/projekte" },
+			{ _type: "b_ki_teaser", bild: T.img(6), kicker: T.text(7), titel: T.text(8), button_text: T.text(9), button_text_mobil: T.text(10), button_link: "/leistungen/data-intelligence-ki" },
+			{
+				_type: "b_leistungen_akkordeon", kicker: T.text(11), titel: T.text(12), text: T.text(13),
+				// Titel stehen heute mit Nummer im HTML ("01Beratung & Strategie"); die Nummer setzt jetzt der Baustein
+				eintraege: [14, 17, 20, 23, 26].map((n) => ({ titel: T.text(n).replace(/^\d+\s*/, ""), bild: T.img(n + 1), text: T.text(n + 2) })),
+			},
+			{ _type: "b_projekte", darstellung: "startseite", auswahl: "startseite", kicker: T.text(29), titel: T.text(30), text: T.pt(31), button_text: T.text(32), button_link: "/projekte" },
+			{ _type: "b_kundenlogos" },
+			{
+				_type: "b_ueber_uns", kicker: T.text(33), titel: T.text(34), text: T.text(35), bild: T.img(44),
+				zahlen: [{ zahl: T.text(36), text: T.text(37) }, { zahl: T.text(38), zusatz: T.text(39), text: T.text(40) }, { zahl: T.text(41), zusatz: T.text(42), text: T.text(43) }],
+				bild_links: T.img(45), bild_rechts: T.img(49), bild_breit: T.img(50),
+				karte1_titel: T.text(46), karte1_text: T.text(47), karte1_button: T.text(48), karte1_link: "https://www.core-oldenburg.de/",
+				karte2_titel: T.text(51), karte2_button: T.text(52), karte2_link: "/karriere",
+			},
+		],
+	},
 ];
