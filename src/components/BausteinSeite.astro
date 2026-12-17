@@ -22,6 +22,7 @@ const dunkel = !!d.dunkel;
 const weiter = d.weiter_navigation !== false;
 ---
 <WebflowLayout seo={page.seo} wfPage={d.wf_page || "64b6f43b7d860df2917ff748"} bodyClass={dunkel ? "body-black" : undefined}>
+{dunkel && <style is:inline>body{background-color:#232729 !important}</style>}
 <div class="page-wrapper">
 <Nav dunkel={dunkel} />
 <main class="main-wrapper" {...page.edit}>
