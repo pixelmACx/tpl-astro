@@ -39,6 +39,27 @@
          "mit Abstand unten"
         ]
        }
+      },
+      {
+       "slug": "textbreite",
+       "label": "Breite der Einleitung",
+       "type": "select",
+       "validation": {
+        "options": [
+         "normal",
+         "schmal"
+        ]
+       }
+      },
+      {
+       "slug": "button_text",
+       "label": "Button: Text",
+       "type": "string"
+      },
+      {
+       "slug": "button_link",
+       "label": "Button: Link",
+       "type": "string"
       }
      ]
     }
@@ -1127,13 +1148,14 @@
         "options": [
          "rechts",
          "links",
-         "links außen"
+         "links außen",
+         "rechts außen"
         ]
        }
       },
       {
        "slug": "bildformat",
-       "label": "Bildformat (nicht bei „links außen“)",
+       "label": "Bildformat (nur „rechts“ und „links“)",
        "type": "select",
        "validation": {
         "options": [
@@ -1152,7 +1174,20 @@
          "normal",
          "klein",
          "klein (Team)",
-         "klein, unten groß"
+         "klein, unten groß",
+         "unten groß"
+        ]
+       }
+      },
+      {
+       "slug": "einzug",
+       "label": "Einzug des Textes",
+       "type": "select",
+       "validation": {
+        "options": [
+         "schmal",
+         "breit",
+         "keiner"
         ]
        }
       },
@@ -1198,6 +1233,210 @@
        "label": "Hellblaue Fläche dahinter",
        "type": "boolean",
        "defaultValue": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_text_zweispaltig",
+   "label": "Text zweispaltig",
+   "description": "Überschrift und zwei Textspalten auf farbigem Grund",
+   "icon": "columns",
+   "category": "Inhalt",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "titel",
+       "label": "Überschrift",
+       "type": "text"
+      },
+      {
+       "slug": "text_links",
+       "label": "Text links",
+       "type": "text"
+      },
+      {
+       "slug": "text_rechts",
+       "label": "Text rechts",
+       "type": "text"
+      },
+      {
+       "slug": "farbe",
+       "label": "Hintergrund",
+       "type": "select",
+       "validation": {
+        "options": [
+         "koralle",
+         "hellblau"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_schritte_scroll",
+   "label": "Schritte beim Scrollen",
+   "description": "Animation bleibt links stehen, die Schritte laufen rechts vorbei (Animationen 1–3)",
+   "icon": "arrows-down-up",
+   "category": "Inhalt",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "titel",
+       "label": "Überschrift",
+       "type": "text"
+      },
+      {
+       "slug": "schritte",
+       "label": "Schritte",
+       "type": "repeater",
+       "validation": {
+        "subFields": [
+         {
+          "slug": "titel",
+          "label": "Titel",
+          "type": "text"
+         },
+         {
+          "slug": "text",
+          "label": "Text",
+          "type": "text"
+         }
+        ]
+       }
+      },
+      {
+       "slug": "wf_ids",
+       "label": "Technisch: Animations-IDs (nicht ändern)",
+       "type": "string"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_zitat_bild",
+   "label": "Zitat auf Bild",
+   "description": "Großes Bild mit farbiger Karte, Zitat und Name",
+   "icon": "quotes",
+   "category": "Inhalt",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "bild",
+       "label": "Bild",
+       "type": "image"
+      },
+      {
+       "slug": "zitat",
+       "label": "Zitat",
+       "type": "text"
+      },
+      {
+       "slug": "name",
+       "label": "Name",
+       "type": "string"
+      },
+      {
+       "slug": "rolle",
+       "label": "Rolle",
+       "type": "string"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_benefits",
+   "label": "Benefits",
+   "description": "Überschrift und Liste aus der Collection „Benefits“",
+   "icon": "gift",
+   "category": "Automatisch",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "titel",
+       "label": "Überschrift",
+       "type": "text"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_stellen",
+   "label": "Offene Stellen",
+   "description": "Überschrift, Text und Liste aus der Collection „Stellen“. Sprungziel: #open-jobs",
+   "icon": "briefcase",
+   "category": "Automatisch",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "kicker",
+       "label": "Kicker (kleine Zeile über der Überschrift)",
+       "type": "text"
+      },
+      {
+       "slug": "titel",
+       "label": "Überschrift",
+       "type": "text"
+      },
+      {
+       "slug": "text",
+       "label": "Text",
+       "type": "text"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "b_punkte_raster",
+   "label": "Punkte im Raster",
+   "description": "Überschrift und nummerierte Punkte in zwei Spalten, auf hellblauem Grund",
+   "icon": "dots-nine",
+   "category": "Inhalt",
+   "currentVersion": 1,
+   "versions": [
+    {
+     "version": 1,
+     "fields": [
+      {
+       "slug": "titel",
+       "label": "Überschrift",
+       "type": "text"
+      },
+      {
+       "slug": "punkte",
+       "label": "Punkte",
+       "type": "repeater",
+       "validation": {
+        "subFields": [
+         {
+          "slug": "text",
+          "label": "Text",
+          "type": "text"
+         }
+        ]
+       }
       }
      ]
     }
@@ -1316,6 +1555,12 @@
        "b_abschnittskopf",
        "b_text_bild",
        "b_bilder_versetzt",
+       "b_text_zweispaltig",
+       "b_schritte_scroll",
+       "b_zitat_bild",
+       "b_benefits",
+       "b_stellen",
+       "b_punkte_raster",
        "b_kundenlogos",
        "b_kontakt"
       ],
@@ -1412,6 +1657,12 @@
        "b_abschnittskopf",
        "b_text_bild",
        "b_bilder_versetzt",
+       "b_text_zweispaltig",
+       "b_schritte_scroll",
+       "b_zitat_bild",
+       "b_benefits",
+       "b_stellen",
+       "b_punkte_raster",
        "b_kundenlogos",
        "b_kontakt"
       ],
@@ -6390,6 +6641,205 @@
      "weiter_navigation": true,
      "trennlinie": true,
      "wf_page": "64b6f43b7d860df2917ff7d5"
+    }
+   },
+   {
+    "id": "pages-karriere",
+    "slug": "karriere",
+    "status": "published",
+    "data": {
+     "title": "Karriere",
+     "abschnitte": [
+      {
+       "_version": 1,
+       "_key": "karriere-0052",
+       "_type": "b_buehne",
+       "titel": "Wir geben Technologie\neine Richtung. Und euren Talenten Relevanz.",
+       "text": [
+        {
+         "_type": "block",
+         "_key": "karriere-0050",
+         "style": "normal",
+         "markDefs": [],
+         "children": [
+          {
+           "_type": "span",
+           "_key": "karriere-0051",
+           "text": "Wir hätten euch gern in unserem Team.",
+           "marks": []
+          }
+         ]
+        }
+       ],
+       "textbreite": "schmal",
+       "button_text": "Offene Stellen",
+       "button_link": "#open-jobs"
+      },
+      {
+       "_version": 1,
+       "_key": "karriere-0053",
+       "_type": "b_bild",
+       "bild": {
+        "provider": "external",
+        "id": "01CW0VCKZD5T46EVNFMVY5D1BV",
+        "src": "/images/job-01.jpg",
+        "alt": "Drei Frauen sitzen in einem Büro auf einem Sofa, zwei Personen laufen an ihnen vorbei.",
+        "filename": "job-01.jpg"
+       },
+       "format": "breit",
+       "abstand": "groß",
+       "uebergang": "keiner"
+      },
+      {
+       "_version": 1,
+       "_key": "karriere-0054",
+       "_type": "b_text_bild",
+       "titel": "Was euch erwartet",
+       "text": "Ständiger Austausch, kollegiales Miteinander und eine Arbeitsatmosphäre, die auf echtem Engineering-Spirit basiert. Wir glauben an Kollaboration, Kreativität und kontinuierliche Weiterentwicklung. Sie sind das Fundament unserer Philosophie.\n\nStarre Arbeitszeiten und Präsenzpflicht sind für uns Relikte von gestern. Wir lassen euch die Wahl, wann und von wo aus ihr arbeiten möchtet. Denn Spitzenleistung entsteht dort, wo ihr euch wohlfühlt und konzentriert arbeiten könnt.\n",
+       "bild": {
+        "provider": "external",
+        "id": "01EFYCAM8N98AFZ9MV7DYCCW9V",
+        "src": "/images/job-02.jpg",
+        "alt": "Mehrere Personen sitzen in einem Büro und arbeiten konzentriert",
+        "filename": "job-02.jpg"
+       },
+       "bildseite": "rechts außen",
+       "abstand": "unten groß",
+       "hintergrund": "keine"
+      },
+      {
+       "_version": 1,
+       "_key": "karriere-0055",
+       "_type": "b_text_zweispaltig",
+       "titel": "Wir bilden aus –\nwerdet Teil des Teams!",
+       "text_links": "Bock auf eine Ausbildung, die mehr ist als stumpfes Abarbeiten? Oder ein duales Studium, das die perfekte Mischung aus Theorie und echter Umsetzungsstärke bietet?\n\nBei uns seid ihr von Anfang an Teil eines Teams, das Technologien entwickelt und Business nachhaltig voranbringt. Strukturen mit Weitblick? Haben wir. Flexibles Arbeiten? Klar, ihr entscheidet, von wo aus ihr Gas gebt. Teamspirit? Wird bei uns großgeschrieben – ob im Video-Call oder live im CORE.\n",
+       "text_rechts": "Mit einem Buddy an eurer Seite, regelmäßigem Feedback und klaren Entwicklungspfaden machen wir euren Einstieg so individuell wie möglich. Bei uns zählen eure Impulse – denn wir alle tragen zur Relevanz unserer Lösungen bei.\n\nKönnt ihr euch vorstellen? Dann bewerbt euch bei uns und startet durch!\n",
+       "farbe": "koralle"
+      },
+      {
+       "_version": 1,
+       "_key": "karriere-0056",
+       "_type": "b_schritte_scroll",
+       "titel": "Das ist uns wichtig",
+       "schritte": [
+        {
+         "_key": "karriere-0057",
+         "titel": "Orientierung & Wachstum",
+         "text": "Wir setzen auf Eigenverantwortung statt auf klassische Ansagen. Damit alle wissen, wo sie stehen, arbeiten wir mit transparenten Leveln. Wir schaffen klare Strukturen für persönliche Entfaltung und fördern fachliches Wachstum – ob durch interne Workshops oder externe Konferenzbesuche. Unser Feedback-Prozess ist darauf ausgerichtet, Stärken zu stärken, damit wir alle immer auf dem Peak bleiben."
+        },
+        {
+         "_key": "karriere-0058",
+         "titel": "Teamspirit & Zusammenhalt",
+         "text": "Gemeinschaft ist bei uns die Basis – online wie offline. Ob in Dailys, Weeklys und unseren Teamevents: Wir bleiben verbunden. Sommerfest und Weihnachtsfeier finden live vor Ort statt, im Frühjahr und im Herbst treffen wir uns remote. Und Zwischendurch? Gehen wir auch mal gemeinsam auf Grünkohltour."
+        },
+        {
+         "_key": "karriere-0059",
+         "titel": "Qualität & Fokus",
+         "text": "Um Software mit Substanz zu bauen, braucht es das beste Werkzeug. Deshalb arbeiten wir einheitlich auf hochperformanten Mac-Setups in modernen Cloud-Strukturen. Das ist für uns kein optionaler Benefit, sondern die technische Basis für Sicherheit und reibungslose Prozesse. So bleibt der Fokus ohne Umwege auf dem, was wirklich zählt: exzellentes Engineering und durchdachtes Design."
+        }
+       ],
+       "wf_ids": "d292df7d-7af1-2574-e988-8d5f4ee0b4bf, d486c3f7-f19a-3dc7-812a-9b4c6a3ac236, 7e388a72-78c2-332b-f99c-630657d2071e"
+      },
+      {
+       "_version": 1,
+       "_key": "karriere-005a",
+       "_type": "b_zitat_bild",
+       "bild": {
+        "provider": "external",
+        "id": "01ZDDPZVAG9T3FNE83E8XASQE0",
+        "src": "/images/job-stage-img.jpg",
+        "alt": "Eine Frau sitzt hinter einem Monitor und schau in den Raum.",
+        "filename": "job-stage-img.jpg"
+       },
+       "zitat": "„Cultural Fit ist uns am wichtigsten, alles andere lernen wir gemeinsam.“",
+       "name": "Christiane Kanizsai",
+       "rolle": "People & Culture"
+      },
+      {
+       "_version": 1,
+       "_key": "karriere-005b",
+       "_type": "b_text_bild",
+       "titel": "Remote first!",
+       "text": "Seit 2020 ist Remote Work unser Standard. Wir haben unsere Prozesse konsequent auf die digitale Zusammenarbeit ausgerichtet. Buxtehude, Berlin oder Bayern – Hauptsache, ihr passt ins Team.",
+       "bild": {
+        "provider": "external",
+        "id": "015YPH67X90GNEZDGWRTTCZ4QW",
+        "src": "/images/remote-first.jpg",
+        "alt": "Eine Frau sitzt mit Computer auf einem Sofa und blickt in die Kamera.",
+        "filename": "remote-first.jpg"
+       },
+       "bildseite": "rechts",
+       "bildformat": "quer breit",
+       "abstand": "klein",
+       "einzug": "keiner",
+       "hintergrund": "keine"
+      },
+      {
+       "_version": 1,
+       "_key": "karriere-005c",
+       "_type": "b_text_bild",
+       "titel": "Doch mal Bock auf Büro?",
+       "text": "Dann nutzt unsere flexiblen Arbeitsplätze im Oldenburger CORE. Hier haben wir einen großen Bereich für unser Team geschaffen: Es gibt zweier Büros für den ruhigen Austausch oder größere Tischgruppen – natürlich auch mit Steharbeitsplätzen.\n\nAls moderner Coworking-Space hat CORE alles, was ihr zum Arbeiten braucht: schnieke Meetingräume, Ruhezonen, Sitzecken zum Schnacken, einen Community-Table zum Mittagessen und eine Kaffeeküche. Im Erdgeschoss findet ihr eine Markthalle mit tollen Foodständen und leckerem Kaffee.",
+       "bild": {
+        "provider": "external",
+        "id": "01KZBMPB82QFAPHA6N0SW4HGFD",
+        "src": "/images/office.jpg",
+        "alt": "Zwei Männer stehen am Tresen in einer Kaffeeküche.",
+        "filename": "office.jpg"
+       },
+       "bildseite": "links außen",
+       "abstand": "klein, unten groß",
+       "einzug": "breit",
+       "hintergrund": "keine"
+      },
+      {
+       "_version": 1,
+       "_key": "karriere-005d",
+       "_type": "b_benefits",
+       "titel": "Was es sonst\nnoch gibt:"
+      },
+      {
+       "_version": 1,
+       "_key": "karriere-005e",
+       "_type": "b_stellen",
+       "kicker": "Offene Stellen",
+       "titel": "Das klingt gut für euch?",
+       "text": "Dann bewerbt euch und werdet Teil von the peak lab. Falls wir gerade niemanden suchen, bewerbt euch gern initiativ. Vielleicht wissen wir ja noch gar nicht, dass wir euch brauchen."
+      },
+      {
+       "_version": 1,
+       "_key": "karriere-005f",
+       "_type": "b_punkte_raster",
+       "titel": "Was erwartet dich nun\nnach deiner Bewerbung?",
+       "punkte": [
+        {
+         "_key": "karriere-005g",
+         "text": "Sichtung: Nach Eingang eurer Unterlagen nehmen wir uns Zeit, diese in Ruhe durchzusehen. Macht uns euer Profil neugierig, melden wir uns zeitnah per E-Mail bei euch, um einen Termin für ein erstes Gespräch zu vereinbaren."
+        },
+        {
+         "_key": "karriere-005h",
+         "text": "Erstes Kennenlernen: Hier geht es um den gegenseitigen Vibe-Check. Dieses Gespräch führen wir meist in kleiner Runde: Ein Teammitglied aus eurer künftigen Unit und unsere People & Culture Kollegin nehmen sich Zeit, euch kennenzulernen. Den Kanal wählen wir individuell – egal ob per Video-Call, Telefon oder bei einem persönlichen Treffen direkt bei uns im Lab.\n"
+        },
+        {
+         "_key": "karriere-005i",
+         "text": "Werte & Vision: Im zweiten Gespräch schauen wir genauer, ob unsere Vorstellungen von Zusammenarbeit und Kultur zusammenpassen. Wir sprechen über eure Erwartungen, unsere Vision und wie wir gemeinsam wachsen können. Für uns zählt dabei eure Persönlichkeit, nicht eure Kleidung – kommt also zum Termin einfach so, wie ihr euch wohlfühlt."
+        },
+        {
+         "_key": "karriere-005j",
+         "text": "Deep Dive: Hier nehmen wir uns Zeit für einen detaillierten fachlichen Austausch. Gemeinsam mit weiteren Teammitgliedern aus eurer Unit besprechen wir eure Arbeitsweise und konkrete Projekte. Eventuell bekommt ihr im Vorfeld eine kleine Testaufgabe zugesandt, die wir in diesem Termin gemeinsam durchgehen."
+        },
+        {
+         "_key": "karriere-005k",
+         "text": "Willkommen im Lab: Wenn für beide Seiten alles passt und das Bauchgefühl stimmt: Herzlich willkommen im Team!"
+        }
+       ]
+      }
+     ],
+     "seo_titel": "Karriere: Gib deinem Talent Relevanz | the peak lab",
+     "seo_beschreibung": "Wir verbinden Weitsicht mit Umsetzungsstärke. Lernt das Team von the peak lab im CORE Oldenburg kennen.",
+     "weiter_navigation": true,
+     "trennlinie": true,
+     "wf_page": "64b6f43b7d860df2917ff7d0"
     }
    }
   ],

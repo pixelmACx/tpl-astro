@@ -1,0 +1,5 @@
+---
+// Hilfskomponente: umschließt den Inhalt mit <div class={cls}>, ohne cls bleibt er unverpackt
+const { cls } = Astro.props as { cls?: string };
+---
+{cls ? <div class={cls}><slot /></div> : <slot />}

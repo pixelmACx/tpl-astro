@@ -194,4 +194,24 @@ export const seiten = [
 			{ _type: "b_text_bild", titel: T.text(38), text: T.text(39), bild: T.img(37), bildseite: "links außen", abstand: "klein, unten groß", hintergrund: "keine" },
 		],
 	},
+	{
+		collection: "pages", slug: "karriere", quelle: "karriere", datei: "src/pages/karriere.astro",
+		title: "Karriere", wf_page: "64b6f43b7d860df2917ff7d0",
+		abschnitte: (T) => [
+			{ _type: "b_buehne", titel: T.text(1), text: T.pt(2), textbreite: "schmal", button_text: T.text(3), button_link: "#open-jobs" },
+			{ _type: "b_bild", bild: T.img(4), format: "breit", abstand: "groß", uebergang: "keiner" },
+			{ _type: "b_text_bild", titel: T.text(5), text: T.text(6), bild: T.img(7), bildseite: "rechts außen", abstand: "unten groß", hintergrund: "keine" },
+			{ _type: "b_text_zweispaltig", titel: T.text(8), text_links: T.text(9), text_rechts: T.text(10), farbe: "koralle" },
+			{
+				_type: "b_schritte_scroll", titel: T.text(11), schritte: [12, 14, 16].map((n) => ({ titel: T.text(n), text: T.text(n + 1) })),
+				wf_ids: "d292df7d-7af1-2574-e988-8d5f4ee0b4bf, d486c3f7-f19a-3dc7-812a-9b4c6a3ac236, 7e388a72-78c2-332b-f99c-630657d2071e",
+			},
+			{ _type: "b_zitat_bild", bild: T.img(18), zitat: T.text(19), name: T.text(20), rolle: T.text(21) },
+			{ _type: "b_text_bild", titel: T.text(22), text: T.text(23), bild: T.img(24), bildseite: "rechts", bildformat: "quer breit", abstand: "klein", einzug: "keiner", hintergrund: "keine" },
+			{ _type: "b_text_bild", titel: T.text(26), text: T.text(27), bild: T.img(25), bildseite: "links außen", abstand: "klein, unten groß", einzug: "breit", hintergrund: "keine" },
+			{ _type: "b_benefits", titel: T.text(28) },
+			{ _type: "b_stellen", kicker: T.text(29), titel: T.text(30), text: T.text(31) },
+			{ _type: "b_punkte_raster", titel: T.text(32), punkte: [34, 36, 38, 40, 42].map((n) => ({ text: T.text(n) })) },
+		],
+	},
 ];

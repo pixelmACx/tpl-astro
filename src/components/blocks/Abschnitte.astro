@@ -27,6 +27,12 @@ import Zahlen from "./Zahlen.astro";
 import Abschnittskopf from "./Abschnittskopf.astro";
 import TextBild from "./TextBild.astro";
 import BilderVersetzt from "./BilderVersetzt.astro";
+import TextZweispaltig from "./TextZweispaltig.astro";
+import SchritteScroll from "./SchritteScroll.astro";
+import ZitatBild from "./ZitatBild.astro";
+import Benefits from "./Benefits.astro";
+import Stellen from "./Stellen.astro";
+import PunkteRaster from "./PunkteRaster.astro";
 import "../../styles/bausteine.css";
 
 const components = defineBlockComponents<any>({
@@ -53,6 +59,12 @@ const components = defineBlockComponents<any>({
 	b_abschnittskopf: Abschnittskopf,
 	b_text_bild: TextBild,
 	b_bilder_versetzt: BilderVersetzt,
+	b_text_zweispaltig: TextZweispaltig,
+	b_schritte_scroll: SchritteScroll,
+	b_zitat_bild: ZitatBild,
+	b_benefits: Benefits,
+	b_stellen: Stellen,
+	b_punkte_raster: PunkteRaster,
 });
 ---
 <Blocks value={Astro.props.value ?? []} components={components} />

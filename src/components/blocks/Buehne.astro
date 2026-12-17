@@ -19,13 +19,28 @@ const sec = b.abstand === "mit Abstand unten" ? "section-stage margin-btm-10rem"
 </div>
 </div>
 </div>
-{has(b.text) && (
+{(has(b.text) || has(b.button_text)) && (
 <div class="flex karriere">
 <div class="div-block-32">
-<div class="wrapper maxw80">
+<div class={b.textbreite === "schmal" ? "wrapper maxw55" : "wrapper maxw80"}>
 <p class="p3-large-light" set:html={t(b.text)}></p>
 </div>
 </div>
+{has(b.button_text) && (
+<div class="wrapper">
+<div class="margin-top _6rem">
+<a class="btn-medium w-inline-block" data-w-id="ead82154-14d5-e122-0f83-176b6224c5f4" href={b.button_link || "#"}>
+<div class="btn-wrapper-main">
+<div class="btn-content-wrapper">
+<div class="btn-medium-text" set:html={t(b.button_text)}></div>
+<div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
+</div>
+<div class="btn-line-green"></div>
+</div>
+</a>
+</div>
+</div>
+)}
 </div>
 )}
 </div>
