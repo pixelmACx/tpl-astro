@@ -1,0 +1,33 @@
+name: CI
+
+# Prüft jeden Pull Request und jeden Stand auf main.
+# Das Deployment selbst übernimmt Cloudflare Workers Builds (siehe docs/TEAM-WORKFLOW.md).
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build & Typecheck
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Typecheck
+        # Vorerst nur Hinweis: auf main gibt es noch 37 bestehende Typfehler
+        # (CmsList-Props, SVG-viewbox aus Webflow, Env-Cast in middleware.ts).
+        # Sobald behoben, diese Zeile entfernen, dann blockiert der Typecheck.
+        continue-on-error: true
+        run: npm run typecheck
+      - name: Build
+        run: npm run build

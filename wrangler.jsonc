@@ -43,4 +43,25 @@
 			"* * * * *"
 		],
 	},
+	// Branch-Vorschauen (Cloudflare Workers Previews): jeder Branch bekommt beim Push eine
+	// eigene URL. Vorschauen nutzen NIE die Live-Datenbank, sondern die gemeinsame
+	// Vorschau-DB "tpl-website-preview". ID setzt scripts/team/setup-previews.sh.
+	// Cron-Trigger laufen in Vorschauen nicht (Cloudflare-Einschränkung).
+	"previews": {
+		"d1_databases": [
+			{
+				"binding": "DB",
+				"database_name": "tpl-website-preview",
+				"database_id": "dd3bf2fd-f10c-4ad6-8e55-6003b9079dad",
+			},
+		],
+		"durable_objects": {
+			"bindings": [
+				{
+					"name": "EMDASH_ROOMS",
+					"class_name": "EmDashRoom"
+				}
+			],
+		},
+	},
 }
