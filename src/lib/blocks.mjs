@@ -131,7 +131,7 @@ const h2 = (t, cls = "heading-h3") => (t ? `<h2 class="${cls}">${lines(t)}</h2>`
 const REF = {
 	ref_buehne: (b, ctx) =>
 		`<section class="space-section-first"><div class="padding-side"><div class="main-container"><div class="space-stack-2xl">` +
-		`<div class="ref-stage_head"><h3 class="p2-base-light coral is-kicker">${lines(b.kicker)}</h3><h1 class="heading-h1">${lines(b.titel)}</h1></div>` +
+		`<div class="ref-stage_head"><p class="p2-base-light coral is-kicker">${lines(b.kicker)}</p><h1 class="heading-h1">${lines(b.titel)}</h1></div>` +
 		`<div class="space-stack-xl">` +
 		(imgSrc(b.bild, ctx) ? `<div class="ref_media">${img(b.bild, { cls: "ref_image", sizes: "100vw", ctx })}${ki(b.ki_hinweis)}</div>` : "") +
 		`<div class="ref_slot">${b.medium_html ?? ""}</div>` +
@@ -208,7 +208,7 @@ const LSG = {
 		sec(
 			"section-stage",
 			`<div class="padding-top-bottom _21-top"><div class="content-wrapper flex-vertical-center">` +
-				`<div class="content-margin-btm _6rem"><div class="flex"><div class="wrapper"><h2 class="p2-base-light coral">${lines(b.kicker)}</h2><h1 class="heading-h1 solution">${lines(b.titel)}</h1></div></div></div>` +
+				`<div class="content-margin-btm _6rem"><div class="flex"><div class="wrapper"><p class="p2-base-light coral">${lines(b.kicker)}</p><h1 class="heading-h1 solution">${lines(b.titel)}</h1></div></div></div>` +
 				`<div class="flex karriere"><div class="div-block-32"><div class="wrapper">${pt(b.text, "p3-middle-light")}</div></div></div>` +
 				`<div class="spacer-7-5rem"></div><div class="solutions-img-wrapper">${img(b.bild, { cls: "solution-img", ctx })}</div>` +
 				`</div></div>`,

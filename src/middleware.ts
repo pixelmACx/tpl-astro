@@ -1,6 +1,8 @@
 import { defineMiddleware } from "astro:middleware";
 import { NOINDEX, isProductionHost } from "./lib/staging";
 import { isCacheable, readPageCache, writePageCache } from "./lib/page-cache";
+import { addImageDimensions } from "./lib/image-dimensions";
+import { contentSecurityPolicy } from "./lib/csp";
 
 declare const __ASSET_VERSION__: string;
 const ASSET_VERSION = typeof __ASSET_VERSION__ === "string" ? __ASSET_VERSION__ : "dev";
@@ -76,7 +78,8 @@ export const onRequest = defineMiddleware(async (ctx, next) => {
 /** HTML nachbearbeiten: Versionsstempel an CSS/JS, Sicherheits-Header. */
 async function optimizeHtml(response: Response, production: boolean): Promise<Response> {
 	if (!(response.headers.get("content-type") ?? "").includes("text/html") || !response.body) return response;
-	const html = (await response.text()).replace(ASSET_LINK, `$1$2?v=${ASSET_VERSION}$3`);
+	let html = (await response.text()).replace(ASSET_LINK, `$1$2?v=${ASSET_VERSION}$3`);
+	html = addImageDimensions(html);
 	const out = new Response(html, response);
 	const h = out.headers;
 	if (!h.has("X-Frame-Options")) h.set("X-Frame-Options", "SAMEORIGIN");
@@ -84,6 +87,8 @@ async function optimizeHtml(response: Response, production: boolean): Promise<Re
 	if (!h.has("Referrer-Policy")) h.set("Referrer-Policy", "strict-origin-when-cross-origin");
 	if (!h.has("Cross-Origin-Opener-Policy")) h.set("Cross-Origin-Opener-Policy", "same-origin-allow-popups");
 	if (production && !h.has("Strict-Transport-Security")) h.set("Strict-Transport-Security", "max-age=31536000");
+	const csp = contentSecurityPolicy();
+	h.set(csp.header, csp.value);
 	h.delete("content-length");
 	return out;
 }

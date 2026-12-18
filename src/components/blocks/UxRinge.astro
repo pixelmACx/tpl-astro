@@ -10,7 +10,7 @@ const { value: b } = Astro.props as { value: Record<string, any> };
 <div class="content-wrapper">
 <div class="content-margin-btm _6rem">
 <div class="wrapper _80">
-{has(b.kicker) && <h4 class="p2-base-light coral" set:html={t(b.kicker)}></h4>}
+{has(b.kicker) && <p class="p2-base-light coral" set:html={t(b.kicker)}></p>}
 <h2 class="heading-h2" set:html={t(b.titel)}></h2>
 </div>
 </div>

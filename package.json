@@ -9,10 +9,11 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "node scripts/perf/build-image-sizes.mjs && astro build",
     "preview": "astro preview",
-    "deploy": "astro build && wrangler deploy",
-    "typecheck": "astro check"
+    "deploy": "npm run build && wrangler deploy",
+    "typecheck": "astro check",
+    "images:sizes": "node scripts/perf/build-image-sizes.mjs"
   },
   "dependencies": {
     "@astrojs/cloudflare": "^14.3.1",
@@ -26,6 +27,7 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
     "@cloudflare/workers-types": "^5.20260820.1",
+    "image-size": "^2.4.0",
     "wrangler": "^4.125.0"
   }
 }

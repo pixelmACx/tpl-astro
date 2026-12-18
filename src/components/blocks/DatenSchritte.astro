@@ -17,7 +17,7 @@ const nr = (i: number) => String((i % 4) + 1).padStart(2, "0");
 <div class="halfwrapper _6rem">
 <div class="wrapper _39rem">
 <div class="content-margin-btm _3rem">
-{has(b.kicker) && <h4 class="p2-base-light coral" set:html={t(b.kicker)}></h4>}
+{has(b.kicker) && <p class="p2-base-light coral" set:html={t(b.kicker)}></p>}
 <h2 class="heading-h2 white" set:html={t(b.titel)}></h2>
 </div>
 {has(b.text) && <p class="p2-base-light white" set:html={t(b.text)}></p>}

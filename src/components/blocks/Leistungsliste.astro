@@ -24,7 +24,7 @@ const nr = (i: number) => String(i + 1).padStart(2, "0");
 <div class="flex-leistung">
 <div class="image-wrapper-design-konzept"><img class="image-31" loading="lazy" {...img(b.bild, Astro.locals as any, "100vw")}/></div>
 <div class="content-margin-btm">
-{has(b.kicker) && <h3 class="p2-base-light coral" set:html={t(b.kicker)}></h3>}
+{has(b.kicker) && <p class="p2-base-light coral" set:html={t(b.kicker)}></p>}
 <h2 class="heading-h2" set:html={t(b.titel)}></h2>
 </div>
 </div>
@@ -78,7 +78,7 @@ const nr = (i: number) => String(i + 1).padStart(2, "0");
 <div class="content-wrapper">
 <div class="content-margin-btm _6rem">
 <div class="wrapper _60">
-{has(b.kicker) && <h4 class="p2-base-light coral" set:html={t(b.kicker)}></h4>}
+{has(b.kicker) && <p class="p2-base-light coral" set:html={t(b.kicker)}></p>}
 <h2 class={w("heading-h2")} set:html={t(b.titel)}></h2>
 </div>
 </div>
