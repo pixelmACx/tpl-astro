@@ -22,9 +22,11 @@ interface Props {
 	itemsClose: string;
 	item: string;
 	empty: string;
+	/** Nur das erste Bild sofort laden (fetchpriority="high"), alle weiteren lazy – z. B. für Slider in der Bühne */
+	eagerFirst?: boolean;
 }
 
-const { collection, query = {}, outerOpen, outerClose, itemsOpen, itemsClose, item, empty } = Astro.props;
+const { collection, query = {}, outerOpen, outerClose, itemsOpen, itemsClose, item, empty, eagerFirst = false } = Astro.props;
 
 const { entries, cacheHint } = await getEmDashCollection(collection, {
 	status: "published",
@@ -50,8 +52,13 @@ const render = (data: Record<string, any>) =>
 		return esc(value);
 	});
 
+const ladePrioritaet = (h: string, erstes: boolean) =>
+	erstes
+		? h.replace(/<img\b/, '<img fetchpriority="high"').replace(/loading="lazy"/, 'loading="eager"')
+		: h.replace(/loading="eager"/g, 'loading="lazy"').replace(/<img\b(?![^>]*decoding=)/g, '<img decoding="async"');
+
 const html = list.length
-	? outerOpen + itemsOpen + list.map((e: any) => render(e.data)).join("") + itemsClose + outerClose
+	? outerOpen + itemsOpen + list.map((e: any, i: number) => (eagerFirst ? ladePrioritaet(render(e.data), i === 0) : render(e.data))).join("") + itemsClose + outerClose
 	: outerOpen + empty + outerClose;
 ---
 <Fragment set:html={html} />

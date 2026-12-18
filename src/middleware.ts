@@ -48,6 +48,8 @@ const REDIRECTS: Record<string, string> = {
 export const onRequest = defineMiddleware(async (ctx, next) => {
 	const { pathname, search, hostname } = ctx.url;
 	const staging = !isProductionHost(hostname);
+	// Testseiten (/neu/…) auch auf der echten Domain nie indexieren
+	const noindex = staging || pathname === "/neu" || pathname.startsWith("/neu/");
 
 	if (staging && !pathname.startsWith("/_emdash")) {
 		const password = await stagingPassword();
@@ -63,7 +65,7 @@ export const onRequest = defineMiddleware(async (ctx, next) => {
 	const cacheable = isCacheable(ctx.request, ctx.url);
 	if (cacheable) {
 		const hit = await readPageCache(ctx.url);
-		if (hit) return finalize(hit, staging);
+		if (hit) return finalize(hit, noindex);
 	}
 
 	let response = await route(ctx, next, pathname, search);
@@ -72,7 +74,7 @@ export const onRequest = defineMiddleware(async (ctx, next) => {
 		const cf = (ctx.locals as { cfContext?: { waitUntil(p: Promise<unknown>): void } }).cfContext;
 		response = writePageCache(ctx.url, response, cf ? (p) => cf.waitUntil(p) : undefined);
 	}
-	return finalize(response, staging);
+	return finalize(response, noindex);
 });
 
 /** HTML nachbearbeiten: Versionsstempel an CSS/JS, Sicherheits-Header. */
@@ -93,8 +95,8 @@ async function optimizeHtml(response: Response, production: boolean): Promise<Re
 	return out;
 }
 
-function finalize(response: Response, staging: boolean): Response {
-	if (staging) {
+function finalize(response: Response, noindex: boolean): Response {
+	if (noindex) {
 		try {
 			response.headers.set("X-Robots-Tag", NOINDEX);
 		} catch {

@@ -7,6 +7,8 @@ const nr = (i: number) => String(i + 1).padStart(2, "0");
 ---
 <style is:inline>
   /* Section Services – Zustände (Klassen svc-*, Script: src/scripts/svc.js) */
+  /* Nummern: dunkleres Grau für ausreichenden Kontrast (WCAG AA 4.5:1 auf #f4fafc) */
+  .svc-label .lightgrey { color: #656b71; }
   .svc-trigger:focus-visible { outline: 2px solid var(--coral); outline-offset: 4px; }
   .svc-trigger:hover .svc-label { transform: translateX(.375rem); }
   .svc-item.is-open .svc-label { transform: none; }

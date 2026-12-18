@@ -5,6 +5,7 @@
  */
 import type { AstroGlobal } from "astro";
 import { getEmDashEntry } from "emdash";
+import { NOINDEX } from "./staging";
 
 const SITE = "https://www.thepeaklab.com";
 
@@ -18,6 +19,10 @@ export async function loadBausteinSeite(Astro: AstroGlobal, collection: "pages" 
 	const title = data.seo_titel || data.title || "";
 	const description = data.seo_beschreibung || "";
 	const ogImage = data.og_bild || `${SITE}/images/tpl-opengraph.png`;
+	// Testseiten unter /neu/…: nie indexieren (auch nicht auf der echten Domain), Canonical auf die echte Adresse
+	const path = Astro.url.pathname.replace(/\/+$/, "") || "/";
+	const vorschau = path === "/neu" || path.startsWith("/neu/");
+	const echtePfad = vorschau ? path.slice(4) || "/" : path;
 	const seo = {
 		title,
 		description,
@@ -28,8 +33,9 @@ export async function loadBausteinSeite(Astro: AstroGlobal, collection: "pages" 
 		twitterTitle: title,
 		twitterDescription: description,
 		twitterCard: "summary_large_image",
-		canonical: SITE + (Astro.url.pathname.replace(/\/+$/, "") || "/"),
+		canonical: SITE + (echtePfad === "/startseite" ? "/" : echtePfad),
 		...(data.seo_extra && typeof data.seo_extra === "object" ? data.seo_extra : {}),
+		...(vorschau ? { robots: NOINDEX } : {}),
 	};
 
 	return {

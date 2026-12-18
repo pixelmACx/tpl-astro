@@ -6,6 +6,10 @@ import { t, has } from "./lib";
 const { value: b } = Astro.props as { value: Record<string, any> };
 ---
 <script async="" is:inline src="https://cdn.jsdelivr.net/npm/@finsweet/attributes-cmsslider@1/cmsslider.js"></script>
+<script is:inline>
+// Weitere Slider-Bilder erst nach dem Laden der Seite holen (erstes Bild hat Vorrang), aber bevor der Slider weiterschaltet
+addEventListener("load", () => document.querySelectorAll(".slide_wrapper img[loading=lazy]").forEach((i) => (i.loading = "eager")));
+</script>
 <style is:inline>
 .w-slider-dot {
   height: 10px;
@@ -22,7 +26,7 @@ const { value: b } = Astro.props as { value: Record<string, any> };
 <div class="tpl-slider w-slider" data-animation="slide" data-autoplay="true" data-autoplay-limit="0" data-delay="4000" data-disable-swipe="false" data-duration="500" data-easing="ease" data-hide-arrows="false" data-infinite="true" data-nav-spacing="5" fs-cmsslider-element="slider">
 <div class="mask-2 w-slider-mask">
 <div class="image-slide w-slide">
-<CmsList {...listen.team_slider_bilder as any} />
+<CmsList {...listen.team_slider_bilder as any} eagerFirst />
 </div>
 <div class="w-slide"></div>
 </div>
