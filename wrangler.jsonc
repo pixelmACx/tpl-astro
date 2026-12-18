@@ -52,7 +52,7 @@
 			{
 				"binding": "DB",
 				"database_name": "tpl-website-preview",
-				"database_id": "PREVIEW_DB_ID_EINTRAGEN",
+				"database_id": "dd3bf2fd-f10c-4ad6-8e55-6003b9079dad",
 			},
 		],
 		"durable_objects": {
