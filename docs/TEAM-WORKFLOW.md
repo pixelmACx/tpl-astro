@@ -64,14 +64,14 @@ cd .worktrees/<thema> && npm ci && claude
 
 ## Einrichtung durch Max (einmalig)
 
-- [ ] **Repo ins TPL-GitHub verschieben** (Settings → *Transfer ownership*) oder Kollegen als Collaborators zu `pixelmACx/tpl-astro` hinzufügen.
-- [ ] Branch `setup/team-workflow` pushen, PR öffnen, mergen.
-- [ ] **Regeln für `main`** (Settings → Rules → *New branch ruleset*, Ziel `main`): Pull Request erforderlich, 1 Approval, Status-Check „Build & Typecheck“ erforderlich, Force-Push blockieren.
-- [ ] Settings → General: nur *Squash merging* erlauben, *Automatically delete head branches* an.
-- [ ] **Cloudflare Workers Builds** (Worker `tpl-website` → Settings → Build → *Connect* GitHub-Repo):
-  - Production branch: `main` · Build command: `npm run build` · Deploy command: `npx wrangler deploy`
-  - *Builds for non-production branches* an · Preview command: `npx wrangler preview`
-- [ ] **Vorschau-DB einrichten:** `CLOUDFLARE_API_TOKEN=… bash scripts/team/setup-previews.sh --account-id <id>`, danach `wrangler.jsonc` committen.
+- [x] Branch `setup/team-workflow` gepusht, PR #1 offen
+- [x] **Regeln für `main`** (Ruleset „main schützen“): PR mit 1 Approval, Check „Build & Typecheck“, nur Squash, kein Force-Push/Löschen. Repo-Admins dürfen PRs ohne Approval mergen.
+- [x] Nur Squash-Merge, Branches nach Merge automatisch löschen, Auto-Merge an
+- [x] Cloudflare Workers Builds ist mit dem Repo verbunden (`main` → Produktion)
+- [ ] **Vorschau-DB einrichten** (im Terminal, auf dem Branch `setup/team-workflow`): `bash scripts/team/setup-previews.sh`. Das Skript meldet sich per `wrangler login` an, legt die DB an, befüllt sie, setzt die Secrets und pusht `wrangler.jsonc`.
+- [ ] Im Cloudflare-Dashboard prüfen (Worker `tpl-website` → Settings → Build): *Builds for non-production branches* an, Preview command `npx wrangler preview`.
+- [ ] PR #1 mergen.
+- [ ] **Zugriff für Kollegen:** Repo ins TPL-GitHub verschieben (dabei auf privat stellen, aktuell öffentlich) oder Kollegen als Collaborators hinzufügen.
 - [ ] Ab dann nicht mehr manuell `npm run deploy`, Live-Deployments kommen nur noch aus `main`.
 - [ ] Offene Typfehler beheben (nach dem Merge von `perf-optimierung`), dann in `.github/workflows/ci.yml` `continue-on-error` entfernen.
 - [ ] EmDash-Konten (Editor) für die Redaktion anlegen.
