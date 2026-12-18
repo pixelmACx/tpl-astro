@@ -1,6 +1,4 @@
-$(document).ready(function() {
-    $('.menu__btn').click(function() {
-        $('body').toggleClass('overflow-hidden');
-        $('body-black').toggleClass('overflow-hidden');
-    });
+// Mobilmenü: Seite hinter dem offenen Menü nicht scrollen lassen
+document.querySelectorAll(".menu__btn").forEach((btn) => {
+	btn.addEventListener("click", () => document.body.classList.toggle("overflow-hidden"));
 });

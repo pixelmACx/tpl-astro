@@ -11,6 +11,8 @@
   Cache-Control: public, max-age=31536000, immutable
 /js/*
   Cache-Control: public, max-age=31536000, immutable
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
 
 # Bilder und Lottie-Animationen: 30 Tage frisch, danach im Hintergrund erneuern
 /images/*

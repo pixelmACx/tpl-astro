@@ -1,3 +1,5 @@
+import { withGsap } from "./lib/gsap.js";
+
 /*
  * THE PEAK LAB – Data-Intelligence-Hintergrund (Webflow + GSAP)
  *
@@ -329,15 +331,11 @@
     resize();
     applyMotionPreference();
   }
-  // GSAP wiederverwenden, wenn Webflow es schon lädt; nur sonst per CDN nachladen
+  // GSAP wiederverwenden bzw. einmalig lokal nachladen (src/scripts/lib/gsap.js)
   function init() {
-    if (window.gsap) return boot();
-    var s = document.createElement('script');
-    s.src = 'https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js';
-    s.onload = boot;
-    document.head.appendChild(s);
+    withGsap(boot);
   }
-  // Start nach dem DOM-Aufbau: Webflows GSAP-Script am Body-Ende ist dann geladen
+  // Start nach dem DOM-Aufbau
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);
   } else {

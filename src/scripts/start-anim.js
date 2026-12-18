@@ -1,3 +1,5 @@
+import { withGsap } from "./lib/gsap.js";
+
 /*
  * THE PEAK LAB – KI-Partikel-Animation (Webflow + GSAP)
  *
@@ -382,13 +384,9 @@
     applyMotionPreference();
     gsap.to(canvas, { opacity: 1, duration: 0.8, ease: 'power2.out' });
   }
-  // GSAP wiederverwenden, wenn Webflow es schon lädt; nur sonst per CDN nachladen
+  // GSAP wiederverwenden bzw. einmalig lokal nachladen (src/scripts/lib/gsap.js)
   function init() {
-    if (window.gsap) return boot();
-    var s = document.createElement('script');
-    s.src = 'https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js';
-    s.onload = boot;
-    document.head.appendChild(s);
+    withGsap(boot);
   }
   // Start, sobald die Seite geladen ist und der Browser Luft hat: erster Seitenaufbau bleibt frei (LCP/TBT)
   function later() { (window.requestIdleCallback || function (f) { setTimeout(f, 1); })(init, { timeout: 1200 }); }

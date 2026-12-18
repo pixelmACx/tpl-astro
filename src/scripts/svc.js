@@ -1,8 +1,9 @@
 /* Section Services – Accordion mit Bildbühne (GSAP)
    Markup: [data-svc] > [data-svc-stage] + [data-svc-item] > .svc-trigger / .svc-panel > .svc-panel-inner
    Jedes Item trägt sein eigenes Bild (.svc-panel-img); die Desktop-Bühne wird daraus erzeugt. */
+import { withGsap } from "./lib/gsap.js";
+
 (function () {
-  if (!window.gsap) return;
   var EASE_PANEL = 'power3.inOut';
   function init(root) {
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -102,7 +103,8 @@
     });
   }
   function boot() {
-    document.querySelectorAll('[data-svc]').forEach(init);
+    var roots = document.querySelectorAll('[data-svc]');
+    if (roots.length) withGsap(function () { roots.forEach(init); });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();

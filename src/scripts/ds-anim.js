@@ -1,3 +1,5 @@
+import { withGsap } from "./lib/gsap.js";
+
 /*
  * THE PEAK LAB – Data-Science-Teaser (Webflow + GSAP)
  *
@@ -404,12 +406,9 @@
     resize();
     applyMotionPreference();
   }
+  // GSAP wiederverwenden bzw. einmalig lokal nachladen (src/scripts/lib/gsap.js)
   function init() {
-    if (window.gsap) return boot();
-    var s = document.createElement('script');
-    s.src = 'https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js';
-    s.onload = boot;
-    document.head.appendChild(s);
+    withGsap(boot);
   }
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);
