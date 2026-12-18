@@ -1,0 +1,25 @@
+---
+// Text zweispaltig: Überschrift und zwei Textspalten auf farbigem Grund
+import { t, has } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+const farbe = b.farbe === "hellblau" ? "padding-side-color is-6-5rem" : "padding-side-color is-6-5rem coral";
+---
+<div class="section color-padding">
+<div class={farbe}>
+<div class="main-container">
+<div class="padding-top-bottom is-15rem">
+<div class="flex-vertical">
+<div class="content-margin-btm is-5rem">
+<h2 class="heading-h2" set:html={t(b.titel)}></h2>
+</div>
+<div class="scroll-text-box">
+<div class="text-2column">
+<p class="p1-small-light" set:html={t(b.text_links)}></p>
+{has(b.text_rechts) && <p class="p1-small-light" set:html={t(b.text_rechts)}></p>}
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>

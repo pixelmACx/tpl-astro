@@ -1,0 +1,104 @@
+---
+/**
+ * Fußbereich mit Kontakt, Adresse und Links, dazu die „Hi!“-Bubble unten rechts
+ * (Verhalten: src/scripts/ui/chat-bubble.ts).
+ */
+import { isCurrent } from "../../lib/navigation";
+
+const path = Astro.url.pathname;
+const current = (href: string) => isCurrent(href, path);
+const SOCIAL = [
+	{ href: "https://www.linkedin.com/company/the-peak-lab-", label: "Linkedin" },
+	{ href: "https://www.instagram.com/thepeaklab", label: "Instagram" },
+	{ href: "https://medium.com/thepeaklab", label: "Medium" },
+];
+const RECHTLICHES = [
+	{ href: "/impressum", label: "Impressum" },
+	{ href: "/datenschutz", label: "Datenschutz" },
+];
+---
+<footer class="section-footer">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom is-15rem-top">
+<div class="content-wrapper">
+<div class="content-margin-btm is-15rem-btm inner5rem">
+<div class="flex space-between">
+<div class="wrapper">
+<div class="text-wrapper margin-btm-4">
+<h3 class="heading-h3 is-white-text">Ihr sucht Unterstützung <br />für euer Projekt?</h3>
+</div>
+<a href="/kontakt" class:list={["btn-medium-white", { "is-current": current("/kontakt") }]} aria-current={current("/kontakt") ? "page" : undefined}>
+<div class="btn-wrapper">
+<div class="btn-content-wrapper">
+<div class="btn-text-wrapper">
+<div class="btn-medium-text white">Erzählt uns mehr</div>
+</div>
+<div class="btn-arrow white"><img alt="" loading="lazy" src="/images/btn-arrow_white.svg" /></div>
+</div>
+<div class="btn-line-wrapper_alt">
+<div class="btn-next-line-white"></div>
+</div>
+</div>
+</a>
+</div>
+<div class="address-wrapper margin-right-9">
+<div class="image-wrapper logo-footer"><img alt="the peak lab" loading="lazy" src="/images/tpl-logo_white.svg" /></div>
+<div class="text-wrapper margin-btm-1">
+<a class="p1-small-light white" href="mailto:hello@thepeaklab.com">hello@thepeaklab.com</a>
+</div>
+<div class="text-wrapper margin-btm-1">
+<a class="p1-small-light white" href="tel:+4944168309138">+49 441 68 30 91 38</a>
+</div>
+<div class="text-wrapper">
+<address class="p1-small-light grey">
+<a class="footer-link" href="https://www.core-oldenburg.de/">CORE</a><br />Heiligengeiststraße 6-8<br />26121 Oldenburg<br />
+</address>
+</div>
+</div>
+</div>
+</div>
+<div class="wrapper height-8rem footer">
+<div class="footer-links">
+<div class="link-wrapper">
+{RECHTLICHES.map(({ href, label }) => (
+<a href={href} class:list={["p1-small-light", "grey", { "is-current": current(href) }]} aria-current={current(href) ? "page" : undefined}>{label}</a>
+))}
+</div>
+<div class="link-wrapper">
+{SOCIAL.map(({ href, label }) => (
+<a class="p1-small-light grey" href={href} target="_blank" rel="noopener">{label}</a>
+))}
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="hi-stage">
+<div class="hi-bubble-wrapper" role="button" tabindex="0" aria-label="Kontakt öffnen" aria-expanded="false">
+<div class="hi-bubble-bg">
+<div class="hi-bubble-text">Hi!</div>
+</div>
+</div>
+<div class="hi-card">
+<div class="hi-card-wrapper">
+<div class="hi-text-wrapper">
+<h2 class="hi-heading">Hi!</h2>
+<p class="hi-para">Ihr habt Fragen oder würdet gern mit uns arbeiten?</p>
+</div>
+<div class="hi-x-btn" role="button" tabindex="0" aria-label="Schließen"><img alt="" class="hi-close-icon" loading="lazy" src="/images/x-icon.svg" /></div>
+<a href="/kontakt" class:list={["btn-medium", { "is-current": current("/kontakt") }]} aria-current={current("/kontakt") ? "page" : undefined}>
+<div class="btn-wrapper-main">
+<div class="btn-content-wrapper">
+<div class="btn-medium-text">Erzählt uns mehr</div>
+<div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg" /></div>
+</div>
+<div class="btn-line-pink"></div>
+</div>
+</a>
+</div>
+</div>
+</div>
+</footer>

@@ -1,7 +1,6 @@
 # thepeaklab.com – Astro + EmDash
 
-Die Website von the peak lab, migriert von Webflow auf **Astro 7 + EmDash CMS**.
-Sie läuft auf **Cloudflare Workers** mit D1 (Datenbank) und R2 (Medien).
+Die Website von the peak lab auf **Astro 7 + EmDash CMS**, betrieben auf **Cloudflare Workers** mit D1 (Datenbank) und R2 (Medien).
 
 ## Schnellstart
 
@@ -12,55 +11,87 @@ npm run dev
 
 - Website: http://localhost:4321
 - CMS-Admin: http://localhost:4321/_emdash/admin
+- Alle Bausteine auf einer Seite: http://localhost:4321/bausteine (nicht indexiert)
 
 **Beim ersten Start** ist die Datenbank leer. Über den Setup-Assistenten im Admin („Beispielinhalte übernehmen“ aktivieren) oder lokal über
 http://localhost:4321/_emdash/api/setup/dev-bypass?redirect=/_emdash/admin
-werden alle CMS-Inhalte aus `seed/seed.json` eingespielt. Die Bilder werden dabei vom Webflow-CDN geladen und in die Mediathek (R2) übernommen.
+werden alle Inhalte aus `seed/seed.json` eingespielt.
+
+| Befehl | Zweck |
+| --- | --- |
+| `npm run dev` | Entwicklungsserver |
+| `npm run build` | Produktions-Build (misst vorher alle Bilder, siehe unten) |
+| `npm run typecheck` | `astro check` |
+| `bash scripts/smoke-test.sh` | alle Seiten der Sitemap lokal abrufen und prüfen |
 
 ## Aufbau
 
 | Pfad | Inhalt |
 | --- | --- |
-| `src/pages/**.astro` | Eine Datei pro Seite, 1:1 aus Webflow (Markup, Klassen, `data-w-id`) |
-| `src/layouts/WebflowLayout.astro` | Gemeinsamer `<head>`, `data-wf-page`/`data-wf-site` für Webflow-Interactions |
-| `src/components/webflow/Nav.astro`, `Footer.astro` | Navigation (aktiver Menüpunkt automatisch) und Footer |
-| `src/components/CmsList.astro` | Ersatz für Webflow-Collection-Lists; rendert EmDash-Inhalte in das Original-Markup |
-| `src/components/Seo.astro` | Title, Description, Open Graph, Twitter, Canonical, JSON-LD |
-| `src/pages/sitemap.xml.ts`, `robots.txt.ts` | Sitemap und robots.txt |
-| `src/middleware.ts` | 301 von `.html`-URLs und Slash am Ende, Platz für eigene Weiterleitungen |
-| `public/css`, `public/js` | Webflow-CSS und `webflow.js` (Interactions, Navbar, Slider, Lottie) |
-| `public/vendor` | jQuery 3.5.1 und GSAP 3.15.0, selbst gehostet (vorher Webflow-CDN) |
-| `seed/seed.json` | CMS-Schema + Inhalte aus Webflow |
-| `scripts/` | Migrationsskripte (siehe unten) |
+| `src/pages/` | Routen: `/`, `/[slug]`, `/leistungen/[slug]`, `/loesungen/[slug]`, `/referenz/[slug]`, `/review/[slug]`, 404, Sitemap, robots.txt |
+| `src/layouts/BaseLayout.astro` | `<head>` (SEO, Schriften, Consent, Leadfeeder), globale Styles und Scripte |
+| `src/layouts/PageLayout.astro` | Seitenrahmen: Kopfbereich, Inhalt, „Weiter zu …“, Fußbereich |
+| `src/components/CmsSeite.astro` | eine Seite aus dem CMS: Rahmen + Abschnitte |
+| `src/components/bausteine/` | ein Baustein = eine Komponente; Zuordnung in `Abschnitte.astro` |
+| `src/components/listen/` | Listen aus Collections (Projekte, Kundenlogos, Benefits, Stellen) |
+| `src/components/site/` | Kopfbereich, Fußbereich, Logo, Weiter-Navigation |
+| `src/lib/` | Laden von Seiten und Listen, Navigation, SEO-/Staging-Regeln, Cache, CSP, Bausteinschema |
+| `src/scripts/` | Verhalten im Browser (siehe unten) |
+| `src/styles/` | CSS, Einstieg `global.css` (siehe unten) |
+| `public/` | Schriften, Bilder, Lottie-Animationen |
+| `seed/seed.json` | CMS-Schema + Inhalte |
 
-### CMS-Collections (EmDash)
+### Inhalte (EmDash)
 
-**Listen** (wie bisher aus den Webflow-Collections):
-
-| Collection | aus Webflow | genutzt auf |
-| --- | --- | --- |
-| `referenzen` (+ Taxonomie `kategorie`) | Referenzliste, Projekt-Kategorien | Startseite, Projekte, Leistungs-Detailseiten (gefiltert nach Kategorie) |
-| `kunden_logos` | Kunden-Logos | Startseite, Leistungen, Projekte |
-| `benefits` | Benefits | Karriere |
-| `jobs` | Personio Jobs | Karriere |
-| `team_slider` | Team Sliders | Team |
-| `next_nav` | Next site Navigations | „Weiter“-Link unten auf jeder Seite |
-
-**Seiten als Baukasten** – eine Seite = eine Liste von Abschnitten (Feldtyp `blocks`). Neue Seiten lassen sich im Admin anlegen.
+**Seiten aus Bausteinen** – jede Seite ist eine Liste von Abschnitten (Feldtyp `blocks`):
 
 | Collection | URL | Bausteine |
 | --- | --- | --- |
-| `referenz_seiten` | `/referenz/{slug}` | Bühne, Überblick mit Leistungen, Text + Bild, Großes Bild/Video, Merkmale, Abschluss mit Button, Sonderabschnitt |
+| `pages` | `/{slug}`, Startseite = Slug `startseite` | alle Bausteine aus `src/lib/baustein-schema.mjs` |
+| `leistungen` | `/leistungen/{slug}` | wie `pages` |
+| `referenz_seiten` | `/referenz/{slug}` | Bühne, Überblick, Text + Bild, Bild/Video, Merkmale, Abschluss, Sonderabschnitt |
 | `review_seiten` | `/review/{slug}` | wie Referenzen |
-| `loesungen_seiten` | `/loesungen/{slug}` | Bühne, Inhalt mit Punkten, Statement mit Bild, Sonderabschnitt |
+| `loesungen_seiten` | `/loesungen/{slug}` | Bühne, Inhalt mit Punkten, Statement, Sonderabschnitt |
 
-Renderer: `src/lib/blocks.mjs` (erzeugt exakt das Webflow-Markup), Laden: `src/lib/cms-page.ts`, Routen: `src/pages/{referenz,review,loesungen}/[slug].astro`.
-„Sonderabschnitte“ sind einmalige Layouts (Farbpaletten, Typo-Tafeln, Technologie-Tabellen …), die als HTML gespeichert sind; Übersicht in `scripts/data/cms-pages-report.txt`.
+„Sonderabschnitte“ (`html`) sind einmalige Layouts (Farbpaletten, Typo-Tafeln, Technologie-Tabellen …), die als HTML im CMS liegen. Seiteneigene CSS-Regeln einer Referenz stehen im Feld `seiten_css`.
 
-**Texte & Bilder der übrigen Seiten** – Collection `seiten` (Startseite, Leistungen + 4 Detailseiten, Lösungen-Übersicht, Projekte, Team, Karriere, Kontakt, Bestätigung, Impressum, Datenschutz). Das Layout bleibt im Code; jede Überschrift, jeder Text, jedes Bild ist ein Feld. Im Code liest `t.h("<schlüssel>")` bzw. `t.img(...)` den Wert (`src/lib/page-texts.ts`); fehlt er im CMS, gilt der Originalinhalt aus `src/data/seiten/<seite>.json`.
-Neue Texte/Bilder im Layout: Element im Code anlegen und einen Baustein mit eigenem `_key` in `src/data/seiten/<seite>.json` + im CMS ergänzen.
+**Listen**: `referenzen` (+ Taxonomie `kategorie`), `kunden_logos`, `benefits`, `jobs`, `team_slider`, `next_nav` (Kette für „Weiter zu …“, Reihenfolge über das Feld `reihenfolge`).
 
 Alle Seiten-Collections haben Entwürfe und Versionen: Änderungen gehen erst nach „Veröffentlichen“ live.
+
+**Neuer Baustein:** Typ in `src/lib/baustein-schema.mjs` anlegen, `node scripts/sync-seed-schema.mjs` ausführen, Komponente in `src/components/bausteine/` bauen und in `Abschnitte.astro` eintragen.
+
+### Styles
+
+`src/styles/global.css` importiert die Dateien in fester Reihenfolge (sie ist Teil der Kaskade):
+Schriften und Tokens → Basis → Layout → Typografie → Buttons → Kopf-/Fußbereich → Komponenten → Seitenbereiche → Bewegung.
+
+- Farben, Abstände und Easing-Kurven als CSS-Variablen in `tokens.css` und `motion.css`
+- Modifier-Klassen beginnen mit `is-` (z. B. `padding-top-bottom is-15rem`, `ref-split_component is-image-left`)
+- Zustände setzt JavaScript ebenfalls als `is-…` (`is-open`, `is-current`, `is-revealed` …)
+
+### Scripte im Browser
+
+Einstieg `src/scripts/site.ts`; jedes Modul prüft selbst, ob seine Elemente auf der Seite vorkommen.
+
+| Modul | Aufgabe |
+| --- | --- |
+| `ui/header.ts` | Dropdown, Mobilmenü, Kopfbereich beim Scrollen aus- und einblenden |
+| `ui/reveal.ts` | Einblenden beim Scrollen (Liste der betroffenen Elemente an einer Stelle) |
+| `ui/lottie.ts` | Lottie-Animationen (`data-lottie`, `data-lottie-play="loop|view|hover|menu"`), Player wird erst bei Bedarf geladen |
+| `ui/slider.ts` | Bilder-Slider der Team-Bühne |
+| `ui/media.ts` | Videos erst bei Sichtbarkeit laden, Showreel-Popup |
+| `ui/chat-bubble.ts` | „Hi!“-Bubble mit Kontaktkarte |
+| `ui/timeline.ts` | Fortschrittslinie der Prozess-Zeitleiste |
+| `ui/services-accordion.js` | Leistungs-Akkordeon der Startseite (GSAP) |
+| `anim/*.js` | Partikel-Animationen auf Canvas (GSAP, wird bei Bedarf geladen) |
+
+Hover-Effekte sind reines CSS.
+
+### Bilder
+
+`public/images/` enthält jedes Bild in Originalgröße und – wo vorhanden – in Breiten-Varianten (`name-500w.avif`, `name-800w.avif` …). `src/data/image-srcsets.json` ordnet jedem Bild seine Varianten zu (`srcset`), `src/data/image-sizes.json` (vor jedem Build neu erzeugt) liefert width/height gegen Layout-Sprünge.
+Neue Bilder komprimieren: `node scripts/perf/optimize-images.mjs public/images/<datei>`.
 
 ### Bearbeiten per Chat (MCP)
 
@@ -69,38 +100,22 @@ Jede EmDash-Seite hat einen MCP-Server unter `/_emdash/api/mcp`. Damit können R
 - **Claude:** Settings → Connectors → *Add custom connector* → `https://<domain>/_emdash/api/mcp` → anmelden und Rechte freigeben. Bei Team-/Enterprise-Plänen fügt zuerst ein Owner den Connector hinzu.
 - Rechte: Der Chat darf nie mehr als die Rolle der Person (Admin, Editor, Author, Contributor). Für Redaktion: Rolle *Editor*, beim Freigeben nur Inhalts- und Medienrechte anhaken.
 - Empfehlung an die Redaktion: Änderungen als Entwurf machen lassen, im Admin prüfen, dann veröffentlichen.
-- Lokal: `http://localhost:4321/_emdash/api/mcp` (z. B. für Claude Code / Claude Desktop). Der Chat in claude.ai braucht eine öffentlich erreichbare Adresse, also erst nach dem Deployment.
+- Lokal: `http://localhost:4321/_emdash/api/mcp`. Der Chat in claude.ai braucht eine öffentlich erreichbare Adresse.
 
-## Migrationsskripte
+## Datenbank
 
-Einmalig ausgeführt (die Quell-Seiten sind danach durch CMS-Inhalte ersetzt, Stand in Git):
-
-```bash
-python3 scripts/build-cms-pages.py    # Referenz-/Review-/Lösungsseiten -> Bausteine (prüft jeden Baustein per Rückrendering gegen das Original)
-python3 scripts/build-page-texts.py   # übrige Seiten: Texte & Bilder -> Collection "seiten"
-python3 scripts/build-seed.py         # seed/seed.json neu schreiben
-```
-
-**Bestehende Datenbank ergänzen** (der Seed greift sonst nur bei leerer DB): Dev-Server stoppen, dann
+**Bestehende lokale Datenbank ergänzen** (der Seed greift sonst nur bei leerer DB): Dev-Server stoppen, dann
 
 ```bash
 npx emdash seed seed/seed.json --database .wrangler/state/v3/d1/miniflare-D1DatabaseObject/<datei>.sqlite --skip-media --on-conflict skip
 ```
 
-Produktion (D1) bekommt die Inhalte über den Setup-Assistenten beim ersten Start.
-
-Ursprünglicher Webflow-Import:
-
-Neu aus einem Webflow-Export erzeugen (überschreibt `src/pages`, `public/{css,js,fonts,images,documents}`, Layout, Nav, Footer):
+**Live-Datenbank (D1)** direkt befüllen oder aktualisieren:
 
 ```bash
-pip3 install beautifulsoup4
-python3 scripts/convert-webflow.py ./tpl-2023.webflow   # Code-Export aus Webflow
-python3 scripts/build-seed.py                            # seed/seed.json aus scripts/data/webflow-cms.json
-bash scripts/smoke-test.sh                               # alle Seiten lokal abrufen und prüfen
+CLOUDFLARE_API_TOKEN=… node scripts/seed-d1-remote.mjs --account-id <id>                       # fehlende Einträge ergänzen
+CLOUDFLARE_API_TOKEN=… node scripts/seed-d1-remote.mjs --account-id <id> --on-conflict update  # Inhalte aus dem Seed überschreiben
 ```
-
-`scripts/convert-report.txt` listet, was der Konverter erkannt hat.
 
 ## Deployment (Cloudflare)
 
@@ -118,7 +133,7 @@ Danach im Admin (`/_emdash/admin`) den Setup-Assistenten durchlaufen („Beispie
 Gesteuert über den Hostnamen (`src/lib/staging.ts`): Nur `www.thepeaklab.com` / `thepeaklab.com` sind Produktion. Jede andere Adresse (`*.workers.dev`, Preview-URLs, Staging-Domain, localhost) bekommt automatisch
 
 - `X-Robots-Tag: noindex, nofollow, …` auf jeder Antwort (`src/middleware.ts`)
-- `<meta name="robots" content="noindex, …">` (`src/layouts/WebflowLayout.astro`)
+- `<meta name="robots" content="noindex, …">` (`src/layouts/BaseLayout.astro`)
 - `robots.txt` mit `Disallow: /` (`src/pages/robots.txt.ts`)
 - optional Basic-Auth, sobald das Secret `STAGING_PASSWORD` gesetzt ist (Benutzername beliebig). `/_emdash` (Admin, MCP-Chat) ist davon ausgenommen und hat eine eigene Anmeldung.
 
@@ -126,9 +141,6 @@ Beim Umzug auf die echte Domain ist nichts umzustellen; `STAGING_PASSWORD` dann 
 
 ## Offene Punkte
 
-- **Bilder der Listen-Collections:** Der Seed lädt Thumbnails/Logos/Icons vom Webflow-CDN (`cdn.prod.website-files.com`). Vor der Webflow-Kündigung lokal nach `public/images` holen oder in die Mediathek übernehmen.
-- **Navigation und Footer** sind noch im Code (`src/components/webflow/`), nicht im CMS.
-
-- **Sortierung prüfen:** Referenzen auf Startseite/Projekte sind absteigend nach „Sortierung (Startseite)“ sortiert, Leistungsseiten nach Kategorie gefiltert. Das ist aus den Webflow-Feldern abgeleitet. Bitte mit der Live-Seite abgleichen.
-- **Webflow-301-Weiterleitungen:** Sind in Webflow unter *Site settings → Publishing* eingetragen und per API nicht lesbar. Bitte dort ablesen und in `src/middleware.ts` (REDIRECTS) eintragen.
+- **Navigation und Footer** sind im Code (`src/lib/navigation.ts`, `src/components/site/`), nicht im CMS.
+- **Weiterleitungen** alter Adressen in `src/middleware.ts` (REDIRECTS) eintragen.
 - **Lizenzen:** GSAP liegt unter der GSAP Standard License, die seit 2025 kostenlos ist.

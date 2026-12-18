@@ -1,0 +1,38 @@
+---
+// Punkte im Raster: Überschrift und nummerierte Punkte in zwei Spalten, auf hellblauem Grund
+import { t } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+const punkte: any[] = Array.isArray(b.punkte) ? b.punkte : [];
+const nr = (i: number) => String(i + 1).padStart(2, "0");
+---
+<section class="section color-padding">
+<div class="padding-side-color is-6-5rem">
+<div class="main-container">
+<div class="padding-top-bottom is-15rem">
+<div class="content-wrapper">
+<div class="content-margin-btm is-6rem">
+<h2 class="heading-h2" set:html={t(b.titel)}></h2>
+</div>
+<div class="content-margin-btm is-6-5rem-side">
+<div class="steps-grid punkte-raster">
+{punkte.map((p, i) => (
+<div class="steps-grid-cell">
+<div class="bullet">
+<div class="number-wrapper flex-horizontal">
+<div class="heading-h3 medium">{nr(i)}</div>
+<div class="line-container">
+<div class="number-line-h"></div>
+</div>
+</div>
+<p class="p1-small-light" set:html={t(p.text)}></p>
+</div>
+</div>
+))}
+{punkte.length % 2 === 1 && <div class="steps-grid-cell lastcell"></div>}
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>

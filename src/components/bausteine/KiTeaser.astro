@@ -1,0 +1,50 @@
+---
+// KI-Teaser: Bild mit Partikel-Animation, darauf Kicker, Überschrift und Button (Startseite)
+import { t, img } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+---
+<section class="section data-science">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom normal">
+<div class="content-wrapper is-tall-mobile">
+<div class="stage-img"><img class="ki-image" loading="lazy" {...img(b.bild, Astro.locals as any, "(max-width: 767px) 93vw, (max-width: 991px) 94vw, 87vw")}/>
+<div aria-hidden="true" class="ds-anim" data-ds-anim data-offset-right="9.3%" data-offset-top="-2.4%" data-scale="0.514">
+</div>
+</div>
+<div class="stage-flex is-7-5rem">
+<div class="stage-head-wrapper">
+<div class="stage-head-stack">
+<div>
+<p class="p2-base-light coral" set:html={t(b.kicker)}></p>
+<h2 class="heading-h2 white" set:html={t(b.titel)}></h2>
+</div>
+<a class="btn-medium mobile-off" href={b.button_link || "/leistungen/data-intelligence-ki"}>
+<div class="btn-content-wrapper">
+<div class="btn-p2-text white" set:html={t(b.button_text)}></div>
+<div class="btn-arrow white"><img alt="" class="arrow-up white" loading="lazy" src="/images/btn-arrow_white.svg"/></div>
+</div>
+<div class="btn-line-wrapper">
+<div class="btn-next-line coral"></div>
+</div>
+</a>
+<a class="btn-small mobile-on" href={b.button_link || "/leistungen/data-intelligence-ki"}>
+<div class="btn-content-wrapper-small">
+<div class="btn-small-label white" set:html={t(b.button_text_mobil || b.button_text)}></div>
+<div class="btn-arrow-small"><img alt="" class="arrow-up white" loading="lazy" src="/images/btn-arrow_white.svg"/></div>
+</div>
+<div class="btn-line-wrapper">
+<div class="btn-next-line coral mobile"></div>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<script>
+import "../../scripts/anim/ds-anim.js";
+</script>

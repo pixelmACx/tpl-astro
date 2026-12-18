@@ -1,0 +1,151 @@
+/* Video-Popup (Showreel) */
+
+.popup-close-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.popup-content-wrapper {
+	z-index: 1;
+	background-color: #fff;
+	border-radius: 1.2em;
+	width: 90vw;
+	max-width: 55em;
+	max-height: 90%;
+	position: relative;
+	overflow: auto;
+}
+
+.popup-content-wrapper.video {
+	background-color: #0000;
+	border-radius: 0;
+	justify-content: center;
+	align-items: center;
+	max-width: 100rem;
+	height: 90vh;
+	max-height: 56rem;
+	display: flex;
+	overflow: visible;
+}
+
+.popup-close {
+	z-index: 2;
+	color: #000;
+	cursor: pointer;
+	background-color: #e9e9e9;
+	border-radius: 999em;
+	justify-content: center;
+	align-items: center;
+	width: 3.5em;
+	height: 3.5em;
+	display: flex;
+	position: absolute;
+	inset: 1em 1em auto auto;
+}
+
+.popup-inner {
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	height: 100%;
+	display: flex;
+}
+
+.popup-toggle {
+	width: 100%;
+	height: 100%;
+	color: var(--color-white);
+	justify-content: center;
+	align-items: center;
+	display: flex;
+}
+
+.popup-background {
+	z-index: 0;
+	background-color: #000000a6;
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	inset: 0%;
+}
+
+.popup-video {
+	width: 100%;
+	height: 100%;
+	position: relative;
+	overflow: hidden;
+}
+
+.popup-content {
+	margin: 2.5em 3em;
+}
+
+.popup-content.has-video {
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	display: flex;
+	overflow: hidden;
+}
+
+.popup-video-group {
+	width: 100%;
+	position: static;
+}
+
+.popup-wrapper {
+	z-index: 1018;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	height: 100%;
+	display: none;
+	position: fixed;
+	inset: 0%;
+}
+
+@media screen and (max-width: 991px) {
+
+	.popup-content-wrapper {
+		max-height: 92%;
+	}
+}
+
+@media screen and (max-width: 767px) {
+
+	.popup-video {
+		margin-top: -12em;
+	}
+
+	.popup-content {
+		margin: 3em 2em;
+	}
+}
+
+@media screen and (max-width: 479px) {
+
+	.popup-toggle {
+		padding-left: .45rem;
+	}
+
+	.popup-video {
+		margin-top: -5.8em;
+	}
+}
+
+/* Hintergrundvideo füllt die Fläche */
+.cover-video {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.popup-video iframe {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	border: 0;
+}

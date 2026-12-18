@@ -1,0 +1,64 @@
+---
+// Team-Bühne: Bilder-Slider (Collection „Team-Slider“) mit Hauptüberschrift, darunter Einleitung und Button
+import { loadList } from "../../lib/cms";
+import { mediaSrc } from "../../lib/media";
+import { t, has } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+type Slide = { title?: string; image?: any };
+const slides = await loadList<Slide>(Astro, "team_slider", { orderBy: { sortierung: "asc" } });
+---
+<section class="section is-viewport-height">
+<div class="padding-side stage">
+<div class="main-container">
+<div class="padding-top-bottom is-9rem">
+<div class="team-stage-wrapper">
+<div class="stage-bg">
+<div class="team-slider slider" data-slider data-autoplay="4000" role="region" aria-roledescription="Karussell" aria-label="Bilder aus dem Team">
+<div class="team-slider-track slider-track">
+{slides.map((s, i) => (
+<div class="team-slide slider-slide">
+<div class="team-slide-inner"><img alt={s.image?.alt || s.title || ""} class="jobs_stage_bg" loading={i === 0 ? "eager" : "lazy"} fetchpriority={i === 0 ? "high" : undefined} decoding="async" src={mediaSrc(s.image, Astro.locals)} />
+<div class="darken"></div>
+</div>
+</div>
+))}
+</div>
+<button type="button" class="team-slider-prev slider-prev" aria-label="Vorheriges Bild"><img alt="" class="slider-prev-icon" loading="lazy" src="/images/slider-btn-left.svg" /></button>
+<button type="button" class="team-slider-next slider-next" aria-label="Nächstes Bild"><img alt="" class="slider-next-icon" loading="lazy" src="/images/slider-btn-right.svg" /></button>
+<div class="team-slider-dots slider-dots"></div>
+</div>
+</div>
+<div class="team-stage-flex">
+<div class="stage-head-wrapper">
+<h1 class="heading-h1 white" set:html={t(b.titel)}></h1>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="section">
+<div class="padding-side is-16-5rem">
+<div class="main-container">
+<div class="padding-top-bottom is-15rem">
+<div class="content-wrapper">
+<div class="content-margin-btm is-7-5rem">
+<p class="p3-large-light padding-r1rem" set:html={t(b.text)}></p>
+</div>
+{has(b.button_text) && (
+<a class="btn-medium" href={b.button_link || "/karriere"}>
+<div class="btn-wrapper-main">
+<div class="btn-content-wrapper">
+<div class="btn-medium-text" set:html={t(b.button_text)}></div>
+<div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
+</div>
+<div class="btn-line-green"></div>
+</div>
+</a>
+)}
+</div>
+</div>
+</div>
+</div>
+</div>

@@ -1,0 +1,17 @@
+---
+// Kundenlogos aus der Collection „Kunden-Logos“
+import { loadList } from "../../lib/cms";
+import { mediaSrc } from "../../lib/media";
+
+type Logo = { title?: string; logo?: any };
+const logos = await loadList<Logo>(Astro, "kunden_logos", { orderBy: { sortierung: "asc" } });
+---
+<div>
+<div class="clientwall-grid" role="list">
+{logos.map((l) => (
+<div role="listitem">
+<div class="clientlogo-wrapper"><img alt={l.logo?.alt || l.title || ""} class="client-logo" loading="lazy" src={mediaSrc(l.logo, Astro.locals)} /></div>
+</div>
+))}
+</div>
+</div>

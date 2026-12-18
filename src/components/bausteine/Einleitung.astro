@@ -1,0 +1,29 @@
+---
+// Einleitung: großer Text mit Button, eingerückt
+import { t, has } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+---
+<section class="section-intro">
+<div class="padding-side is-16-5rem">
+<div class="main-container">
+<div class="padding-top-bottom is-15rem">
+<div class="content-wrapper">
+<div class="content-margin-btm is-7-5rem">
+<p class="p3-large-light padding-r1rem" set:html={t(b.text)}></p>
+</div>
+{has(b.button_text) && (
+<a class="btn-medium" href={b.button_link || "/projekte"}>
+<div class="btn-wrapper-main">
+<div class="btn-content-wrapper">
+<div class="btn-medium-text" set:html={t(b.button_text)}></div>
+<div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
+</div>
+<div class="btn-line-green"></div>
+</div>
+</a>
+)}
+</div>
+</div>
+</div>
+</div>
+</section>

@@ -1,0 +1,48 @@
+---
+/**
+ * „Weiter zu …“ am Seitenende: verlinkt die nächste Seite aus der Collection „Weiter-Navigation“.
+ * Die Kette folgt dem Feld „reihenfolge“; Einträge auf (noch) nicht veröffentlichte Seiten werden übersprungen.
+ */
+import { loadList, publishedPaths } from "../../lib/cms";
+
+interface Props {
+	dark?: boolean;
+	/** Trennlinie unter dem Link */
+	line?: boolean;
+}
+const { dark = false, line = true } = Astro.props;
+
+type Eintrag = { url?: string; button_text?: string; reihenfolge?: number | null };
+const norm = (p = "/") => decodeURI(p).toLowerCase().replace(/\/+$/, "") || "/";
+const kette = (await loadList<Eintrag>(Astro, "next_nav", { orderBy: { reihenfolge: "asc" } })).filter((e) => typeof e.reihenfolge === "number" && e.url);
+const vorhanden = await publishedPaths(Astro);
+const hier = norm(Astro.url.pathname);
+const start = kette.findIndex((e) => norm(e.url) === hier);
+let weiter: Eintrag | undefined;
+for (let n = 1; n <= kette.length && !weiter; n++) {
+	const kandidat = kette[(start + n + kette.length) % kette.length];
+	const pfad = norm(kandidat.url);
+	if (pfad !== hier && vorhanden.has(pfad)) weiter = kandidat;
+}
+---
+{weiter && (
+<section class="section">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom is-11rem">
+<div class="content-wrapper">
+<div class="wrapper">
+<a class="btn-underline" href={weiter.url}>
+<div class="btn-underline-big">
+<div class:list={["btn-text-big", { "is-inverted": dark }]}>{weiter.button_text}</div>
+<div class:list={["btn-text-big-arrow", { "is-inverted": dark }]} aria-hidden="true">↗</div>
+</div>
+</a>
+</div>
+</div>
+{line && <div class="big-link-line"></div>}
+</div>
+</div>
+</div>
+</section>
+)}

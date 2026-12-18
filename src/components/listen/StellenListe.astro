@@ -1,0 +1,31 @@
+---
+// Offene Stellen aus der Collection „Jobs“ (Links führen zu Personio)
+import { loadList } from "../../lib/cms";
+
+type Job = { title?: string; link?: string };
+const jobs = await loadList<Job>(Astro, "jobs", { orderBy: { sortierung: "asc" } });
+---
+<div>
+<div class="job-list" role="list">
+{jobs.map((j) => (
+<div class="job-item" role="listitem">
+<a class="job-bg" href={j.link}>
+<div class="job-title">
+<h3 class="h3-jobs">{j.title}</h3>
+</div>
+<div class="job-action">
+<div class="medium">
+<div class="btn-wrapper-main">
+<div class="btn-content-wrapper-white">
+<div class="job-btn-medium-text">Mehr erfahren</div>
+<div class="btn-arrow white"><img alt="" class="btn-arrow-icon" loading="lazy" src="/images/btn-arrow.svg" /></div>
+</div>
+<div class="btn-line-color"></div>
+</div>
+</div>
+</div>
+</a>
+</div>
+))}
+</div>
+</div>

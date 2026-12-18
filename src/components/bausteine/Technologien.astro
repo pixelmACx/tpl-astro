@@ -1,0 +1,43 @@
+---
+// Logo-Wand: Logos in Gruppen (z. B. Technologien). Gleiche Gruppe = gleiche Zeile mit Überschrift.
+import { t, has, img } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+const gruppen: { name: string; logos: any[] }[] = [];
+for (const l of Array.isArray(b.logos) ? b.logos : []) {
+	const name = String(l.gruppe ?? "").trim();
+	const last = gruppen[gruppen.length - 1];
+	if (last && last.name === name) last.logos.push(l);
+	else gruppen.push({ name, logos: [l] });
+}
+---
+<section class="section color-padding">
+<div class="padding-side-color">
+<div class="main-container">
+<div class="padding-top-bottom is-0-13rem">
+<div class="content-wrapper">
+<div class="content-margin-btm is-12-5rem">
+<div class="wrapper is-70">
+{has(b.kicker) && <p class="p2-base-light coral" set:html={t(b.kicker)}></p>}
+<h2 class="heading-h2" set:html={t(b.titel)}></h2>
+</div>
+</div>
+{gruppen.map((g) => (
+<div class="content-margin-btm is-6-25rem">
+{g.name && (
+<div class="wrapper flex-vertical is-3rem">
+<h4 class="heading-h4" set:html={t(g.name)}></h4>
+<div class="divider-line"></div>
+</div>
+)}
+<div class="grid">
+{g.logos.map((l) => (
+<div class="tech-stack"><img class={l.gross ? "logo-image-bigger" : "service-logo"} loading="lazy" {...img(l.logo, Astro.locals as any)}/></div>
+))}
+</div>
+</div>
+))}
+</div>
+</div>
+</div>
+</div>
+</section>

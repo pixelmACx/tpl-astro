@@ -1,0 +1,5 @@
+---
+// Sonderabschnitt: einmaliges Layout, als HTML im CMS gepflegt
+const { value: b } = Astro.props as { value: { html?: string } };
+---
+<Fragment set:html={b.html ?? ""} />

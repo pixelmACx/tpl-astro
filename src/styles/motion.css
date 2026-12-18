@@ -1,0 +1,48 @@
+/* Bewegung: Easing-Kurven und Einblenden beim Scrollen (Script: src/scripts/ui/reveal.ts) */
+
+:root {
+	--ease-in-cubic: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+	--ease-out-cubic: cubic-bezier(0.215, 0.61, 0.355, 1);
+	--ease-in-out-cubic: cubic-bezier(0.645, 0.045, 0.355, 1);
+	--ease-in-quad: cubic-bezier(0.55, 0.085, 0.68, 0.53);
+	--ease-out-quad: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+	--ease-in-out-quad: cubic-bezier(0.455, 0.03, 0.515, 0.955);
+	--ease-in-quart: cubic-bezier(0.895, 0.03, 0.685, 0.22);
+	--ease-out-quart: cubic-bezier(0.165, 0.84, 0.44, 1);
+	--ease-back-out: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+	--ease-menu: cubic-bezier(0.386, 0.252, 0.427, 0.96);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	/* Bis das Script läuft, keine Elemente aufblitzen lassen (Liste wie REVEAL_TARGETS) */
+	.js:not(.reveal-ready) :is(.heading-h1, .heading-h2, .p2-base-light.coral, .p3-large-light.padding-r1rem, .scroll-text-box, .wrapper.maxw55, .flex.end.data, .howwework-item, .clientwall-grid > *, .solutions-list-img-wrapper) {
+		opacity: 0;
+	}
+
+	[data-reveal] {
+		--reveal-distance: 25px;
+		--reveal-duration: 1s;
+		transition:
+			opacity var(--reveal-duration) var(--ease-in-out-cubic),
+			transform var(--reveal-duration) var(--ease-in-out-cubic);
+	}
+
+	[data-reveal="short"] {
+		--reveal-distance: 15px;
+	}
+
+	[data-reveal="kicker"] {
+		--reveal-duration: 0.75s;
+	}
+
+	[data-reveal="far"] {
+		--reveal-distance: 3rem;
+		--reveal-duration: 0.8s;
+	}
+
+	[data-reveal]:not(.is-revealed) {
+		opacity: 0;
+		transform: translateY(var(--reveal-distance));
+		transition: none;
+	}
+}

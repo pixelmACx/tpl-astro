@@ -14,8 +14,7 @@ data.db-*
 .dev.vars
 .dev.vars.*
 
-# Migration
-/tpl-2023.webflow/
+# Smoke-Test-Ausgabe
 /.smoke/
 
 # macOS

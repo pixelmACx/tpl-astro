@@ -1,11 +1,15 @@
 import { defineMiddleware } from "astro:middleware";
 import { NOINDEX, isProductionHost } from "./lib/staging";
+import { isCacheable, readPageCache, writePageCache } from "./lib/page-cache";
+import { addImageDimensions } from "./lib/image-dimensions";
+import { contentSecurityPolicy } from "./lib/csp";
+
 
 /** Optionaler Passwortschutz der Testumgebung: Secret STAGING_PASSWORD setzen (Benutzername beliebig). */
 async function stagingPassword(): Promise<string | undefined> {
 	try {
 		const { env } = await import("cloudflare:workers");
-		return (env as Record<string, string | undefined>).STAGING_PASSWORD || undefined;
+		return (env as unknown as Record<string, string | undefined>).STAGING_PASSWORD || undefined;
 	} catch {
 		return undefined;
 	}
@@ -23,10 +27,10 @@ function hasPassword(request: Request, password: string): boolean {
 }
 
 /**
- * URL-Kompatibilität zur Webflow-Seite:
+ * Saubere URLs:
  *  - /seite.html und /seite/index.html  -> 301 auf /seite
  *  - /seite/ (Slash am Ende)            -> 301 auf /seite
- *  - Weitere feste Weiterleitungen in REDIRECTS (z.B. aus Webflow übernehmen)
+ *  - Weitere feste Weiterleitungen in REDIRECTS
  *
  * Testumgebung (jeder Host außer www.thepeaklab.com):
  *  - X-Robots-Tag: noindex auf jeder Antwort (zusätzlich Meta-Tag + robots.txt "Disallow: /")
@@ -40,6 +44,8 @@ const REDIRECTS: Record<string, string> = {
 export const onRequest = defineMiddleware(async (ctx, next) => {
 	const { pathname, search, hostname } = ctx.url;
 	const staging = !isProductionHost(hostname);
+	// Bausteinübersicht auch auf der echten Domain nie indexieren
+	const noindex = staging || pathname === "/bausteine";
 
 	if (staging && !pathname.startsWith("/_emdash")) {
 		const password = await stagingPassword();
@@ -51,8 +57,41 @@ export const onRequest = defineMiddleware(async (ctx, next) => {
 		}
 	}
 
-	const response = await route(ctx, next, pathname, search);
-	if (staging) {
+	// Edge-Cache: öffentliche Seiten direkt aus dem Rechenzentrum ausliefern
+	const cacheable = isCacheable(ctx.request, ctx.url);
+	if (cacheable) {
+		const hit = await readPageCache(ctx.url);
+		if (hit) return finalize(hit, noindex);
+	}
+
+	let response = await route(ctx, next, pathname, search);
+	if (!pathname.startsWith("/_emdash")) response = await optimizeHtml(response, !staging);
+	if (cacheable) {
+		const cf = (ctx.locals as { cfContext?: { waitUntil(p: Promise<unknown>): void } }).cfContext;
+		response = writePageCache(ctx.url, response, cf ? (p) => cf.waitUntil(p) : undefined);
+	}
+	return finalize(response, noindex);
+});
+
+/** HTML nachbearbeiten: Bildmaße ergänzen, Sicherheits-Header setzen. */
+async function optimizeHtml(response: Response, production: boolean): Promise<Response> {
+	if (!(response.headers.get("content-type") ?? "").includes("text/html") || !response.body) return response;
+	const html = addImageDimensions(await response.text());
+	const out = new Response(html, response);
+	const h = out.headers;
+	if (!h.has("X-Frame-Options")) h.set("X-Frame-Options", "SAMEORIGIN");
+	if (!h.has("X-Content-Type-Options")) h.set("X-Content-Type-Options", "nosniff");
+	if (!h.has("Referrer-Policy")) h.set("Referrer-Policy", "strict-origin-when-cross-origin");
+	if (!h.has("Cross-Origin-Opener-Policy")) h.set("Cross-Origin-Opener-Policy", "same-origin-allow-popups");
+	if (production && !h.has("Strict-Transport-Security")) h.set("Strict-Transport-Security", "max-age=31536000");
+	const csp = contentSecurityPolicy();
+	h.set(csp.header, csp.value);
+	h.delete("content-length");
+	return out;
+}
+
+function finalize(response: Response, noindex: boolean): Response {
+	if (noindex) {
 		try {
 			response.headers.set("X-Robots-Tag", NOINDEX);
 		} catch {
@@ -63,7 +102,7 @@ export const onRequest = defineMiddleware(async (ctx, next) => {
 		}
 	}
 	return response;
-});
+}
 
 async function route(ctx: Parameters<Parameters<typeof defineMiddleware>[0]>[0], next: () => Promise<Response>, pathname: string, search: string) {
 	if (pathname.startsWith("/_emdash") || pathname.startsWith("/_astro")) return next();

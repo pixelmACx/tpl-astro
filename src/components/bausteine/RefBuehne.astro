@@ -1,0 +1,15 @@
+---
+// Referenz: Seitenanfang mit Kicker, Titel, Bild (oder eigenem Medium) und Einleitung
+import KiHinweis from "./KiHinweis.astro";
+import { t, rich, img } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+const bild = img(b.bild, Astro.locals as any, "100vw");
+---
+<section class="space-section-first"><div class="padding-side"><div class="main-container"><div class="space-stack-2xl">
+<div class="ref-stage_head"><p class="p2-base-light coral is-kicker" set:html={t(b.kicker)}></p><h1 class="heading-h1" set:html={t(b.titel)}></h1></div>
+<div class="space-stack-xl">
+{bild.src && <div class="ref_media"><img class="ref_image" loading="lazy" {...bild} /><KiHinweis position={b.ki_hinweis} /></div>}
+<div class="ref_slot" set:html={b.medium_html ?? ""}></div>
+<div class="ref-stage_intro"><div class="p3-large-light rich-text" set:html={rich(b.intro)}></div></div>
+</div>
+</div></div></div></section>

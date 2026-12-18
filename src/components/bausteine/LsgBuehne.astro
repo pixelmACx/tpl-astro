@@ -1,0 +1,13 @@
+---
+// Lösung: Seitenanfang mit Kicker, Titel, Text und Bild
+import Abschnitt from "./Abschnitt.astro";
+import { t, paras, img } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+---
+<Abschnitt class="section-stage">
+<div class="padding-top-bottom is-21-top"><div class="content-wrapper flex-vertical-center">
+<div class="content-margin-btm is-6rem"><div class="flex"><div class="wrapper"><p class="p2-base-light coral" set:html={t(b.kicker)}></p><h1 class="heading-h1 solution" set:html={t(b.titel)}></h1></div></div></div>
+<div class="flex karriere"><div class="stage-text"><div class="wrapper" set:html={paras(b.text, "p3-middle-light")}></div></div></div>
+<div class="spacer-7-5rem"></div><div class="solutions-img-wrapper"><img class="solution-img" loading="lazy" {...img(b.bild, Astro.locals as any)} /></div>
+</div></div>
+</Abschnitt>

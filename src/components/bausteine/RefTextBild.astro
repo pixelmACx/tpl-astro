@@ -1,0 +1,22 @@
+---
+// Referenz: Text neben Bild; die Variante bestimmt Bildseite und Hintergrundbox
+import Abschnitt from "./Abschnitt.astro";
+import KiHinweis from "./KiHinweis.astro";
+import { t, paras, has, img } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+const VARIANTEN: Record<string, string> = {
+	"bild-links": "is-image-left",
+	"bild-links-mobil-bild-oben": "is-image-left-mobile-top",
+	"bild-rechts": "",
+	"box-1-bild-links": "is-box1-image-left",
+	"box-1-bild-rechts": "is-box1-image-right",
+	"box-2-bild-links": "is-box2-image-left",
+};
+const variante = VARIANTEN[b.variante || "bild-links"] ?? "";
+---
+<Abschnitt>
+<div class:list={["ref-split_component", variante]}>
+<div class="ref-split_text">{has(b.titel) && <h2 class="heading-h3" set:html={t(b.titel)}></h2>}<Fragment set:html={paras(b.text, "p1-small-light is-ref-copy")} /></div>
+<div class="ref-split_media"><div class="ref-split_figure"><img class="ref_image is-split" loading="lazy" {...img(b.bild, Astro.locals as any, "100vw")} /><KiHinweis position={b.ki_hinweis} /></div></div>
+</div>
+</Abschnitt>

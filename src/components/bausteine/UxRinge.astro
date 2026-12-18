@@ -1,0 +1,66 @@
+---
+// Zwei Kreise: Grafik aus zwei überlappenden Ringen mit je einer Liste darunter (UX Engineering)
+import { t, has, list } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+---
+<section class="section color-padding">
+<div class="padding-side" id="leistungen">
+<div class="main-container">
+<div class="padding-top-bottom normal both">
+<div class="content-wrapper">
+<div class="content-margin-btm is-6rem">
+<div class="wrapper is-80">
+{has(b.kicker) && <p class="p2-base-light coral" set:html={t(b.kicker)}></p>}
+<h2 class="heading-h2" set:html={t(b.titel)}></h2>
+</div>
+</div>
+{has(b.text) && (
+<div class="content-margin-btm is-10rem">
+<div class="wrapper is-80">
+<p class="p2-base-light" set:html={t(b.text)}></p>
+</div>
+</div>
+)}
+<div class="content-margin-btm padding-side is-6-5rem">
+<div class="ux-gfx-center">
+<div class="design-container">
+<div class="ux-gfx-wrapper">
+<div class="middle-text-wrapper">
+<div class="grx-middle-text">
+<div class="gfx-middle-label" set:html={t(b.mitte)}></div>
+</div>
+</div>
+<div class="gfx-ring">
+<div class="gfx-text-wrapper">
+<div class="hfx-head" set:html={t(b.ring1_titel)}></div>
+<div class="gfx-ring-label" set:html={t(b.ring1_text)}></div>
+</div>
+</div>
+<div class="gfx-ring blue">
+<div class="gfx-text-wrapper">
+<div class="hfx-head" set:html={t(b.ring2_titel)}></div>
+<div class="gfx-ring-label" set:html={t(b.ring2_text)}></div>
+</div>
+</div>
+</div>
+<div>
+<h4 class="p2-base-bold black" set:html={t(b.liste1_titel)}></h4>
+<ul class="list-reset" role="list">
+{list(b.liste1).map((l) => <li class="ux-list">{l}</li>)}
+</ul>
+</div>
+<div>
+<h4 class="p2-base-bold black" set:html={t(b.liste2_titel)}></h4>
+<ul class="list-reset" role="list">
+{list(b.liste2).map((l) => <li class="ux-list blue">{l}</li>)}
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="section-bg-light-blue"></div>
+</div>
+</section>

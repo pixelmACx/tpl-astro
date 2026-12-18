@@ -1,0 +1,39 @@
+---
+/**
+ * Projektkacheln aus der Collection „Referenzen“.
+ * auswahl: "startseite" (eigene Sortierung), "alle" oder eine Kategorie
+ */
+import { loadList } from "../../lib/cms";
+import { mediaSrc } from "../../lib/media";
+
+interface Props {
+	auswahl?: string;
+}
+const { auswahl = "alle" } = Astro.props;
+type Referenz = { title?: string; subline?: string; link?: string; thumbnail?: any };
+const projekte = await loadList<Referenz>(Astro, "referenzen", {
+	orderBy: auswahl === "startseite" ? { sort_home: "desc" } : { sort: "desc" },
+	...(auswahl !== "alle" && auswahl !== "startseite" ? { where: { kategorie: auswahl } } : {}),
+});
+---
+<div class="work_wrapper desktop">
+{projekte.length ? (
+<div class="work_list" role="list">
+{projekte.map((p) => (
+<div class="work_item" role="listitem">
+<a class="work-link" href={p.link}>
+<div class="text-wrapper margin-btm-0-625">
+<h3 class="p2-base-regular ref-title">{p.title}</h3>
+</div>
+<div class="text-wrapper margin-btm-1-5rem">
+<div class="p1-small-light">{p.subline}</div>
+</div>
+<div class="ref-img-wrapper"><img alt={p.thumbnail?.alt || p.title || ""} class="ref-img" loading="lazy" src={mediaSrc(p.thumbnail, Astro.locals)} />
+<div class="plus-lottie" data-lottie="/animations/plus.json" data-lottie-play="hover" data-lottie-trigger=".ref-img-wrapper"></div>
+</div>
+</a>
+</div>
+))}
+</div>
+) : <div class="list-empty"><div>Noch keine Projekte.</div></div>}
+</div>

@@ -1,0 +1,15 @@
+---
+// Referenz: Abschluss mit Text und Button
+import Abschnitt from "./Abschnitt.astro";
+import { t, paras, has } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+---
+<Abschnitt>
+<div class="ref-cta_component">
+<div class="ref_text">{has(b.titel) && <h2 class="heading-h3" set:html={t(b.titel)}></h2>}<Fragment set:html={paras(b.text, "p1-small-light is-ref-copy")} /></div>
+{b.button_text && (
+<div><a class:list={["btn-small-underline", { "is-green": (b.button_variante || "green") === "green" }]} href={b.button_link}>
+<div class="btn-small-text">{b.button_text}</div><div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg" /></div></a></div>
+)}
+</div>
+</Abschnitt>

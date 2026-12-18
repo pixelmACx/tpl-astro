@@ -1,0 +1,5 @@
+---
+// Hinweis „KI-generiert“ auf einem Bild: "rechts" (Standard) oder "links"
+const { position } = Astro.props as { position?: string };
+---
+{position && <div class:list={["ki-generiert-batch", { "is-left": position === "links" }]}><img alt="KI-generiert" loading="lazy" src="/images/ki-generiert.svg" /></div>}

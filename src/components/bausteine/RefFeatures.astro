@@ -1,0 +1,13 @@
+---
+// Referenz: Merkmale in drei oder vier Spalten
+import Abschnitt from "./Abschnitt.astro";
+import { t } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+---
+<Abschnitt>
+<div class:list={["ref-features_grid", { "is-4-columns": b.spalten === "4-spalten" }]}><div class="ref_slot">
+{(b.punkte || []).map((p: any) => (
+<div class="ref-features_item"><h3 class="p1-small-bold" set:html={t(p.titel)}></h3><p class="p1-small-light is-ref-copy" set:html={t(p.text)}></p></div>
+))}
+</div></div>
+</Abschnitt>

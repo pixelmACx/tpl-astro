@@ -1,0 +1,23 @@
+/*
+ * Globale Styles in fester Reihenfolge (die Reihenfolge ist Teil der Kaskade):
+ * Grundlagen → Layout → Typografie → Komponenten → Seitenbereiche → Bewegung.
+ */
+@import "./fonts.css";
+@import "./tokens.css";
+@import "./base.css";
+@import "./layout.css";
+@import "./typography.css";
+@import "./buttons.css";
+@import "./header.css";
+@import "./footer.css";
+@import "./slider.css";
+@import "./popup.css";
+@import "./chat-bubble.css";
+@import "./work.css";
+@import "./jobs.css";
+@import "./services.css";
+@import "./solutions.css";
+@import "./animations.css";
+@import "./references.css";
+@import "./placements.css";
+@import "./motion.css";

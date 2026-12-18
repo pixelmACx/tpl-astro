@@ -1,0 +1,54 @@
+/* Fußbereich */
+
+.address-wrapper.margin-right-9 {
+	margin-right: 9rem;
+}
+
+.footer-links {
+	border-top: 1px solid #4d5255;
+	justify-content: space-between;
+	align-items: center;
+	height: 100%;
+	display: flex;
+}
+
+.footer-link {
+	color: var(--color-slate-grey);
+}
+
+.kontakt-card-wrapper {
+	justify-content: flex-end;
+	align-items: flex-start;
+	display: flex;
+}
+
+.logo-image-bigger {
+	max-width: 12rem;
+	max-height: 7rem;
+}
+
+@media screen and (max-width: 991px) {
+
+	.address-wrapper.margin-right-9 {
+		margin-right: 0;
+	}
+}
+
+@media screen and (max-width: 767px) {
+
+	.footer-links {
+		grid-row-gap: .6rem;
+		flex-direction: column;
+		justify-content: center;
+		align-items: flex-start;
+	}
+}
+
+@media screen and (max-width: 479px) {
+
+	.logo-image-bigger {
+		width: 100%;
+		padding-left: 10px;
+		padding-right: 10px;
+	}
+}

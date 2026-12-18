@@ -1,0 +1,126 @@
+---
+// Projekte-Raster: Referenzen kommen automatisch aus der Collection "Referenzen"
+// Darstellung "seitenanfang": Hauptüberschrift + Text (Projekte-Seite), sonst Abschnitt mit Kicker
+import ProjektListe from "../listen/ProjektListe.astro";
+import { t, has, dunkel } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+const kat = b.auswahl || "alle";
+const dk = dunkel(Astro.locals);
+const anfang = b.darstellung === "seitenanfang";
+// Startseite: Kicker, Überschrift und Text nebeneinander, eigener Button-Stil
+const start = b.darstellung === "startseite";
+const pad = anfang ? "padding-top-bottom is-21-15rem" : b.abstand === "normal" ? "padding-top-bottom normal both" : "padding-top-bottom is-15rem";
+---
+{dk ? (
+<section class="section">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom is-15rem">
+<div class="content-wrapper">
+<div class="content-margin-btm">
+<div class="wrapper">
+{has(b.kicker) && <p class="p2-base-light coral" set:html={t(b.kicker)}></p>}
+<h2 class="heading-h2 white" set:html={t(b.titel)}></h2>
+</div>
+</div>
+<div class="ref-wrapper padding-side-6-5rem">
+<div class="ref-container">
+<ProjektListe auswahl={kat} />
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+) : start ? (
+<section class="section-work">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom is-15rem">
+<div class="content-wrapper gap-2rem">
+<div class="content-margin-btm">
+<div class="wrapper ref-gap-6rem">
+<div class="content-margin-btm">
+{has(b.kicker) && <p class="p2-base-light coral" set:html={t(b.kicker)}></p>}
+<h2 class="heading-h2" set:html={t(b.titel)}></h2>
+</div>
+{has(b.text) && (
+<div class="sub-line-wrapper is-50">
+<p class="p2-base-light" set:html={t(b.text)}></p>
+</div>
+)}
+</div>
+</div>
+<div class="ref-wrapper padding-side-6-5rem is-7-5rembtm">
+<div class="ref-container">
+<ProjektListe auswahl={kat} />
+</div>
+</div>
+{has(b.button_text) && (
+<div class="wrapper flex-center">
+<a class="tpl-btn-medium" href={b.button_link || "/projekte"}>
+<div class="tpl-btn-content-wrapper">
+<div class="tpl-btn-medium-text" set:html={t(b.button_text)}></div>
+<div class="tpl-btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
+</div>
+<div class="tpl-btn-line"></div>
+</a>
+</div>
+)}
+</div>
+</div>
+</div>
+</div>
+</section>
+) : (
+<section class="section-work">
+<div class="padding-side">
+<div class="main-container">
+<div class={pad}>
+<div class={anfang ? "content-wrapper projekte" : "content-wrapper"}>
+<div class="content-margin-btm">
+{anfang ? (
+<div class="wrapper ref-gap-6rem">
+<div class="content-margin-btm">
+<h1 class="heading-h1" set:html={t(b.titel)}></h1>
+</div>
+{has(b.text) && (
+<div class="sub-line-wrapper is-50">
+<p class="p2-base-light" set:html={t(b.text)}></p>
+</div>
+)}
+</div>
+) : (
+<div class="wrapper">
+<div class={b.abstand === "normal" ? "content-margin-btm is-6rem side" : "content-margin-btm is-6rem"}>
+{has(b.kicker) && <p class="p2-base-light coral" set:html={t(b.kicker)}></p>}
+<h2 class="heading-h2" set:html={t(b.titel)}></h2>
+</div>
+</div>
+)}
+</div>
+<div class={anfang ? "ref-wrapper padding-side-6-5rem" : "ref-wrapper padding-side-6-5rem is-7-5rembtm"}>
+<div class="ref-container">
+<ProjektListe auswahl={kat} />
+</div>
+</div>
+{has(b.button_text) && (
+<div class="wrapper flex-center">
+<a class="btn-medium" href={b.button_link || "/projekte"}>
+<div class="btn-wrapper-main">
+<div class="btn-content-wrapper">
+<div class="btn-medium-text" set:html={t(b.button_text)}></div>
+<div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
+</div>
+<div class="btn-line-green"></div>
+</div>
+</a>
+</div>
+)}
+</div>
+</div>
+</div>
+</div>
+</section>
+)}

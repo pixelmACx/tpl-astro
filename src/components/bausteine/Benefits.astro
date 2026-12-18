@@ -1,0 +1,22 @@
+---
+// Benefits: Überschrift und Liste aus der Collection „Benefits“, auf hellblauem Grund
+import BenefitListe from "../listen/BenefitListe.astro";
+import { t } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+---
+<section class="section color-padding">
+<div class="padding-side-color is-6-5rem">
+<div class="main-container">
+<div class="padding-top-bottom is-15rem">
+<div class="content-wrapper">
+<div class="content-margin-btm is-6rem">
+<h2 class="heading-h2" set:html={t(b.titel)}></h2>
+</div>
+<div class="content-margin-btm is-6-5rem-side">
+<BenefitListe />
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>

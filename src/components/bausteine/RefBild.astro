@@ -1,0 +1,16 @@
+---
+// Referenz: großes Bild oder Video über die volle Breite
+import Abschnitt from "./Abschnitt.astro";
+import KiHinweis from "./KiHinweis.astro";
+import { img } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+---
+<Abschnitt>
+<div class="ref_media">
+{b.video_url ? (
+<video class="ref_video" data-lazy-video data-src={b.video_url} loop muted playsinline preload="none"></video>
+) : (
+<><img class="ref_image" loading="lazy" {...img(b.bild, Astro.locals as any, "100vw")} /><KiHinweis position={b.ki_hinweis} /></>
+)}
+</div>
+</Abschnitt>

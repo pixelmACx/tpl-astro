@@ -1,0 +1,34 @@
+---
+// Offene Stellen: Überschrift, Text und Liste aus der Collection „Jobs“ (Sprungziel #open-jobs)
+import StellenListe from "../listen/StellenListe.astro";
+import { t, has } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+---
+<section class="section-stellen" id="stellen">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom is-15rem" id="open-jobs">
+<div class="content-wrapper">
+<div class="content-margin-btm is-6rem">
+{has(b.kicker) && <p class="p2-base-light coral" set:html={t(b.kicker)}></p>}
+<h2 class="heading-h2" set:html={t(b.titel)}></h2>
+</div>
+{has(b.text) && (
+<div class="content-margin-btm is-12-5rem">
+<div class="flex karriere">
+<div class="grid">
+<div class="wrapper stellen-text">
+<p class="p2-base-light" set:html={t(b.text)}></p>
+</div>
+</div>
+</div>
+</div>
+)}
+<div class="content-margin-btm is-6-5rem-side">
+<StellenListe />
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>

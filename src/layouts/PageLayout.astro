@@ -1,0 +1,36 @@
+---
+/**
+ * Seitenrahmen: Kopfbereich, Inhalt, „Weiter zu …“, Fußbereich.
+ */
+import BaseLayout from "./BaseLayout.astro";
+import Header from "../components/site/Header.astro";
+import Footer from "../components/site/Footer.astro";
+import WeiterNavigation from "../components/site/WeiterNavigation.astro";
+import type { SeoProps } from "../components/Seo.astro";
+
+interface Props {
+	seo: SeoProps;
+	dark?: boolean;
+	/** zusätzliche Klasse am <main> (z. B. Seitenfarben einer Referenz) */
+	mainClass?: string;
+	/** „Weiter zu …“ zeigen */
+	weiter?: boolean;
+	/** Trennlinie unter „Weiter zu …“ */
+	trennlinie?: boolean;
+	/** Attribute für den Bearbeitungsmodus (Klick öffnet den Eintrag im Admin) */
+	edit?: Record<string, string>;
+	/** Fußbereich zeigen */
+	footer?: boolean;
+}
+const { seo, dark = false, mainClass, weiter = true, trennlinie = true, edit = {}, footer = true } = Astro.props;
+---
+<BaseLayout seo={seo} dark={dark}>
+<div class="page-wrapper">
+<Header dark={dark} />
+<main class:list={["main-wrapper", mainClass]} {...edit}>
+<slot />
+</main>
+{weiter && <WeiterNavigation dark={dark} line={trennlinie} />}
+</div>
+{footer && <Footer />}
+</BaseLayout>
