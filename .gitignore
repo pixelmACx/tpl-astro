@@ -20,3 +20,10 @@ data.db-*
 
 # macOS
 .DS_Store
+
+# Claude Code – persönliche Einstellungen (geteilte liegen in .claude/settings.json)
+.claude/settings.local.json
+.claude/.cc-writes/
+
+# Git-Worktrees für parallele Claude-Sessions
+.worktrees/

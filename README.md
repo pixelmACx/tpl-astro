@@ -17,6 +17,10 @@ npm run dev
 http://localhost:4321/_emdash/api/setup/dev-bypass?redirect=/_emdash/admin
 werden alle CMS-Inhalte aus `seed/seed.json` eingespielt. Die Bilder werden dabei vom Webflow-CDN geladen und in die Mediathek (R2) übernommen.
 
+## Im Team arbeiten
+
+Branches, Pull Requests, Vorschau-URLs und Regeln für Claude: siehe [`docs/TEAM-WORKFLOW.md`](docs/TEAM-WORKFLOW.md) und [`CLAUDE.md`](CLAUDE.md).
+
 ## Aufbau
 
 | Pfad | Inhalt |
