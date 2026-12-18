@@ -11,14 +11,17 @@
  * Live (Cloudflare-API, Token mit D1 Edit):
  *   CLOUDFLARE_API_TOKEN=… node scripts/seed-d1-remote.mjs --account-id <id>
  * Bestehende Einträge überschreiben (z. B. für seed/bausteine.json): --on-conflict update
+ * Leere Datenbank (z. B. neue Vorschau-DB): --migrate legt vorher die EmDash-Tabellen an.
+ *   Nicht gegen die Live-DB verwenden: dort migriert der Worker selbst.
  * Test gegen eine lokale SQLite-Datei:
  *   node scripts/seed-d1-remote.mjs --sqlite pfad/zur/kopie.db
  */
 import { readFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { parseArgs } from "node:util";
-import { Kysely, SqliteAdapter, SqliteIntrospector, SqliteQueryCompiler } from "kysely";
+import { Kysely, SqliteAdapter, SqliteQueryCompiler, sql } from "kysely";
 import { applySeed, validateSeed } from "emdash";
+import { runMigrations } from "emdash/db";
 
 const { values: args } = parseArgs({
 	options: {
@@ -27,6 +30,7 @@ const { values: args } = parseArgs({
 		sqlite: { type: "string" },
 		seed: { type: "string", default: "seed/seed.json" },
 		"on-conflict": { type: "string", default: "skip" },
+		migrate: { type: "boolean", default: false },
 	},
 });
 
@@ -69,6 +73,51 @@ function d1RestRunner(accountId, databaseId, token) {
 	};
 }
 
+// ---------- Introspector wie in @emdash-cms/cloudflare (D1 verbietet den Cross-Join
+// "FROM sqlite_master, pragma_table_info(name)" des Kysely-Standards) ----------
+
+class D1Introspector {
+	constructor(db) {
+		this.db = db;
+	}
+	async getSchemas() {
+		return [];
+	}
+	async getMetadata(options) {
+		return { tables: await this.getTables(options) };
+	}
+	async getTables(options = {}) {
+		let q = this.db
+			.selectFrom("sqlite_master")
+			.where("type", "in", ["table", "view"])
+			.where("name", "not like", "sqlite_%")
+			.where("name", "not like", "_cf_%")
+			.select(["name", "type"])
+			.orderBy("name");
+		if (!options.withInternalKyselyTables) {
+			q = q.where("name", "!=", "kysely_migration").where("name", "!=", "kysely_migration_lock");
+		}
+		const tables = await q.execute();
+		const result = [];
+		for (const t of tables) {
+			const cols = await sql`SELECT * FROM pragma_table_info('${sql.raw(t.name.replaceAll("'", "''"))}')`.execute(this.db);
+			result.push({
+				name: t.name,
+				isView: t.type === "view",
+				isForeign: false,
+				columns: cols.rows.map((c) => ({
+					name: c.name,
+					dataType: c.type,
+					isNullable: !c.notnull,
+					isAutoIncrementing: false,
+					hasDefaultValue: c.dflt_value != null,
+				})),
+			});
+		}
+		return result;
+	}
+}
+
 // ---------- Minimaler Kysely-Dialekt um den Runner (ohne Transaktionen, wie D1) ----------
 
 class RunnerDialect {
@@ -82,7 +131,7 @@ class RunnerDialect {
 		return new SqliteQueryCompiler();
 	}
 	createIntrospector(db) {
-		return new SqliteIntrospector(db);
+		return new D1Introspector(db);
 	}
 	createDriver() {
 		const run = this.run;
@@ -140,6 +189,11 @@ const validation = validateSeed(seed);
 if (!validation.valid) throw new Error(`Seed ungültig: ${validation.errors.join(", ")}`);
 
 const db = new Kysely({ dialect: new RunnerDialect(run) });
+if (args.migrate) {
+	console.log("Migrationen ausführen …");
+	const { applied } = await runMigrations(db);
+	console.log(`  ${applied.length} Migrationen angewendet.`);
+}
 const result = await applySeed(db, seed, {
 	includeContent: true,
 	onConflict: args["on-conflict"],

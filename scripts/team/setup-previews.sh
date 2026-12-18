@@ -45,7 +45,7 @@ grep -q "$ID" wrangler.jsonc && echo "     ok"
 
 echo "3/5  Schema + Startinhalte aus seed/ einspielen (nur in die Vorschau-DB) …"
 TOKEN="${CLOUDFLARE_API_TOKEN:-$(npx wrangler auth token 2>/dev/null | tail -1)}"
-CLOUDFLARE_API_TOKEN="$TOKEN" node scripts/seed-d1-remote.mjs --account-id "$ACCOUNT_ID" --database-id "$ID"
+CLOUDFLARE_API_TOKEN="$TOKEN" node scripts/seed-d1-remote.mjs --account-id "$ACCOUNT_ID" --database-id "$ID" --migrate
 if [ -f seed/bausteine.json ]; then
   CLOUDFLARE_API_TOKEN="$TOKEN" node scripts/seed-d1-remote.mjs --account-id "$ACCOUNT_ID" --database-id "$ID" --seed seed/bausteine.json --on-conflict update
 fi
