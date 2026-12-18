@@ -1,0 +1,22 @@
+---
+/**
+ * Eine Seite aus dem CMS: Rahmen + Abschnitte.
+ * Seiteneigenschaften (dunkel, Weiter-Navigation, Trennlinie, Seitenfarben) kommen aus dem Eintrag.
+ */
+import PageLayout from "../layouts/PageLayout.astro";
+import Abschnitte from "./bausteine/Abschnitte.astro";
+import type { LoadedPage } from "../lib/page";
+
+interface Props {
+	page: LoadedPage;
+}
+const { page } = Astro.props;
+const d = page.data;
+const dark = !!d.dunkel;
+// Bausteine fragen das für ihre dunkle Variante ab (bausteine/lib.ts: dunkel())
+(Astro.locals as any).bausteinDunkel = dark;
+---
+<PageLayout seo={page.seo} dark={dark} mainClass={d.seitenklasse} weiter={d.weiter_navigation !== false} trennlinie={!!d.trennlinie} edit={page.edit}>
+{d.seiten_css && <style is:inline set:html={d.seiten_css}></style>}
+<Abschnitte value={page.abschnitte} />
+</PageLayout>

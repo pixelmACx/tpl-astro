@@ -1,0 +1,25 @@
+---
+// Benefits aus der Collection „Benefits“
+import { loadList } from "../../lib/cms";
+import { mediaSrc } from "../../lib/media";
+
+type Benefit = { title?: string; text?: string; icon?: any };
+const benefits = await loadList<Benefit>(Astro, "benefits", { orderBy: { sortierung: "asc" } });
+---
+<div>
+<div class="benefit-list" role="list">
+{benefits.map((b) => (
+<div role="listitem">
+<div class="benefit-wrapper">
+<div class="benefit-icon-wrapper"><img alt={b.icon?.alt || b.title || ""} class="benefit-icon" loading="lazy" src={mediaSrc(b.icon, Astro.locals)} /></div>
+<div class="benefit-text-wrapper">
+<div class="content-margin-btm is-1rem">
+<h4 class="heading-h5">{b.title}</h4>
+</div>
+<p class="p1-small-light">{b.text}</p>
+</div>
+</div>
+</div>
+))}
+</div>
+</div>

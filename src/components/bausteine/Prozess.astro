@@ -1,0 +1,64 @@
+---
+// Prozess-Schritte: Zeitleiste, Schritte abwechselnd links und rechts
+import { t, has } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+const BREITE: Record<string, string> = { schmal: "is-60", mittel: "is-70", breit: "is-80" };
+const schritte: any[] = Array.isArray(b.schritte) ? b.schritte : [];
+const n = schritte.length;
+---
+<section class="section">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom">
+<div class="content-wrapper">
+<div class="content-margin-btm is-6rem">
+<div class="wrapper is-60">
+{has(b.kicker) && <p class="p2-base-light coral" set:html={t(b.kicker)}></p>}
+<h2 class="heading-h2" set:html={t(b.titel)}></h2>
+</div>
+</div>
+{has(b.text) && (
+<div class="content-margin-btm is-10rem">
+<div class={`wrapper ${BREITE[b.textbreite] ?? "is-70"}`}>
+<p class="p2-base-light" set:html={t(b.text)}></p>
+</div>
+</div>
+)}
+<div class="content-margin-btm">
+<div class="timeline-grid-wrap">
+<div class="timeline-progress">
+<div class="timeline-dot"><img alt="" class="timeline-dot-img" loading="lazy" src="/images/timeline-pin.svg"/></div>
+<div class="timeline-top-overlay"></div>
+</div>
+<div class="timeline-grid">
+{schritte.map((s, i) => {
+	const item = (
+		<div class={`timeline-item-wrap tl-i${i + 1}`}>
+		<div class="timeline-item">
+		<div class="text-wrapper is-2rem-right">
+		<div class="wrapper is-1-5rem">
+		<h3 class="heading-h3" set:html={t(s.titel)}></h3>
+		</div>
+		<p class="p1-small-light" set:html={t(s.text)}></p>
+		</div>
+		<div class={`active-bg is-0${Math.min(i + 1, 6)}`}></div>
+		</div>
+		</div>
+	);
+	const track = (
+		<div class="timeline-track">
+		<div class="timetrack"></div>
+		{i === n - 1 && <div class="timeline-btm-overlay"></div>}
+		</div>
+	);
+	const leer = <div class="timeline-item-wrap is-hidden"></div>;
+	return i % 2 === 0 ? <>{item}{track}{leer}</> : <>{leer}{track}{item}</>;
+})}
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>

@@ -1,0 +1,72 @@
+---
+/**
+ * Grundgerüst jeder Seite: <head> mit SEO-Angaben, Schriften und Drittanbietern
+ * (Consent-Banner, Leadfeeder), globale Styles und Scripte.
+ */
+import { EmDashBodyStart, EmDashBodyEnd } from "emdash/ui";
+import { createPublicPageContext } from "emdash/page";
+import Seo, { type SeoProps } from "../components/Seo.astro";
+import { NOINDEX, isProductionHost } from "../lib/staging";
+import "../styles/global.css";
+
+interface Props {
+	seo: SeoProps;
+	/** dunkle Seite (z. B. Data Intelligence & KI) */
+	dark?: boolean;
+}
+const { seo: seoProp, dark = false } = Astro.props;
+// Testumgebung: nie indexieren
+const seo = isProductionHost(Astro.url.hostname) ? seoProp : { ...seoProp, robots: NOINDEX };
+const pageCtx = createPublicPageContext({
+	Astro,
+	kind: "custom",
+	pageType: "website",
+	title: seo.title,
+	pageTitle: seo.title,
+	description: seo.description,
+	canonical: seo.canonical,
+	image: seo.ogImage,
+	siteName: "the peak lab",
+});
+const LEADFEEDER_ID = "p1e024BRLzX4GB6d";
+const USERCENTRICS_ID = "roWNZjJ1I6t19F";
+---
+<!doctype html>
+<html lang="de-DE">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<Seo {...seo} />
+		<script is:inline>document.documentElement.classList.add("js");</script>
+		<link rel="preload" href="/fonts/pangea-variable.woff2" as="font" type="font/woff2" crossorigin />
+		<link rel="preconnect" href="https://app.usercentrics.eu" />
+		<link rel="preconnect" href="https://api.usercentrics.eu" crossorigin />
+		<link rel="icon" href="/images/favicon.png" type="image/png" />
+		<link rel="apple-touch-icon" href="/images/webclip.png" />
+		<script is:inline async id="usercentrics-cmp" data-settings-id={USERCENTRICS_ID} src="https://app.usercentrics.eu/browser-ui/latest/loader.js"></script>
+		<script is:inline define:vars={{ id: LEADFEEDER_ID }}>
+			// Leadfeeder erst nach dem Laden der Seite (blockiert nichts)
+			window.ldfdr ??= function () {
+				(window.ldfdr._q = window.ldfdr._q || []).push([].slice.call(arguments));
+			};
+			const loadTracker = () => {
+				const s = document.createElement("script");
+				s.async = true;
+				s.src = `https://sc.lfeeder.com/lftracker_v1_${id}.js`;
+				document.head.appendChild(s);
+			};
+			const idle = () => (window.requestIdleCallback || ((f) => setTimeout(f, 1)))(loadTracker, { timeout: 3000 });
+			if (document.readyState === "complete") idle();
+			else addEventListener("load", idle);
+		</script>
+		<slot name="head" />
+	</head>
+	<body class:list={[dark && "is-dark"]}>
+		<EmDashBodyStart page={pageCtx} />
+		<slot />
+		<EmDashBodyEnd page={pageCtx} />
+		<script>
+			import "../scripts/site";
+		</script>
+	</body>
+</html>

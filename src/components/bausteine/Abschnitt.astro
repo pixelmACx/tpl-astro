@@ -1,0 +1,5 @@
+---
+// Rahmen eines Abschnitts der Referenz- und Lösungsseiten
+const { class: cls = "space-section" } = Astro.props as { class?: string };
+---
+<section class={cls}><div class="padding-side"><div class="main-container"><slot /></div></div></section>

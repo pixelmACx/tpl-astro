@@ -1,0 +1,50 @@
+---
+// Über uns mit Zahlen: Überschrift, Text und Kennzahlen links, Bild rechts
+import { t, has, img } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+const zahlen: any[] = Array.isArray(b.zahlen) ? b.zahlen : [];
+---
+<section class="section-aboutus color-padding">
+<div class="padding-side-team">
+<div class="main-container">
+<div class="padding-top-bottom is-15rem-top">
+<div class="content-wrapper">
+<div class="content-margin-btm is-3-5rem">
+<div class="wrapper is-50">
+{has(b.kicker) && <p class="p2-base-light coral" set:html={t(b.kicker)}></p>}
+<h2 class="heading-h2" set:html={t(b.titel)}></h2>
+</div>
+</div>
+<div class="content-margin-btm">
+<div class="flex-horizontal">
+<div class="column-one width-50">
+<div class="intro-text">
+<div class="wrapper margin-btm-9">
+<p class="p2-base-light" set:html={t(b.text)}></p>
+</div>
+<div class="flex padding-left-6rem">
+{zahlen.map((z) => (
+<div class="number-block">
+<div class="numbers-wrapper">
+<div class="numbers" set:html={t(z.zahl)}></div>
+{has(z.zusatz) && <div class="numbers-light" set:html={t(z.zusatz)}></div>}
+</div>
+<div class="number-line-v"></div>
+<div class="number-label" set:html={t(z.text)}></div>
+</div>
+))}
+</div>
+</div>
+</div>
+<div class="column-two width-50">
+<div class="flex end">
+<div class="image-wrapper who01"><img class="full-image" loading="lazy" width="550" {...img(b.bild, Astro.locals as any, "(max-width: 767px) 100vw, 550px")}/></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>

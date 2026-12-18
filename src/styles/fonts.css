@@ -1,0 +1,57 @@
+/* Schriften (selbst gehostet) */
+
+@font-face {
+	font-family: PangeaVariable;
+	src: url("/fonts/pangea-variable.woff2") format("woff2");
+	font-weight: 300 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: Inter;
+	src: url("/fonts/inter-light.woff2") format("woff2");
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: HelveticaNeue;
+	src: url("/fonts/helvetica-neue-thin.woff2") format("woff2");
+	font-weight: 100;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: HelveticaNeue;
+	src: url("/fonts/helvetica-neue-light.woff2") format("woff2");
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: HelveticaNeue;
+	src: url("/fonts/helvetica-neue-regular.woff2") format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: HelveticaNeue;
+	src: url("/fonts/helvetica-neue-medium.woff2") format("woff2");
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: HelveticaNeue;
+	src: url("/fonts/helvetica-neue-bold.woff2") format("woff2");
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}

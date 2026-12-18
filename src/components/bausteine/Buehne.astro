@@ -1,0 +1,50 @@
+---
+// Bühne: Seitenanfang mit Kicker, Hauptüberschrift und Einleitung
+import { t, has } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+// Abstand: "standard" | "kompakt" (weniger Luft unten) | "mit Abstand unten"
+const pad = b.abstand === "kompakt" ? "padding-top-bottom ref-first" : "padding-top-bottom is-21-15rem";
+const sec = b.abstand === "mit Abstand unten" ? "section-stage margin-btm-10rem" : "section-stage";
+---
+<section class={sec}>
+<div class="padding-side">
+<div class="main-container">
+<div class={pad}>
+<div class="content-wrapper flex-vertical-center">
+<div class="content-margin-btm is-6rem">
+<div class="flex">
+<div class="wrapper maxw80">
+{has(b.kicker) && <p class="p2-base-light coral" set:html={t(b.kicker)}></p>}
+<h1 class="heading-h1" set:html={t(b.titel)}></h1>
+</div>
+</div>
+</div>
+{(has(b.text) || has(b.button_text)) && (
+<div class="flex karriere">
+<div class="stage-text">
+<div class={b.textbreite === "schmal" ? "wrapper maxw55" : "wrapper maxw80"}>
+<p class="p3-large-light" set:html={t(b.text)}></p>
+</div>
+</div>
+{has(b.button_text) && (
+<div class="wrapper">
+<div class="margin-top is-6rem">
+<a class="btn-medium" href={b.button_link || "#"}>
+<div class="btn-wrapper-main">
+<div class="btn-content-wrapper">
+<div class="btn-medium-text" set:html={t(b.button_text)}></div>
+<div class="btn-arrow"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
+</div>
+<div class="btn-line-green"></div>
+</div>
+</a>
+</div>
+</div>
+)}
+</div>
+)}
+</div>
+</div>
+</div>
+</div>
+</section>

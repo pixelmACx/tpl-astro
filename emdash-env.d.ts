@@ -127,7 +127,6 @@ export interface LeistungenAbschnitteBProzessV1Block {
   "text"?: PortableTextBlock[] | null;
   "textbreite"?: "schmal" | "mittel" | "breit" | null;
   "schritte"?: { "titel"?: string | null; "text"?: string | null }[] | null;
-  "wf_ids"?: string | null;
 }
 
 export type LeistungenAbschnitteBProzessBlock = LeistungenAbschnitteBProzessV1Block;
@@ -172,7 +171,6 @@ export interface LeistungenAbschnitteBStatementV1Block {
   "person1_rolle"?: string | null;
   "person2_name"?: string | null;
   "person2_rolle"?: string | null;
-  "wf_ids"?: string | null;
 }
 
 export type LeistungenAbschnitteBStatementBlock = LeistungenAbschnitteBStatementV1Block;
@@ -225,7 +223,6 @@ export interface LeistungenAbschnitteBSchritteAnimiertV1Block {
   "kicker"?: string | null;
   "titel"?: string | null;
   "schritte"?: { "titel"?: string | null; "text"?: string | null; "animation"?: "Analyse" | "Konzept" | "Umsetzung" | "Betrieb" | null }[] | null;
-  "wf_ids"?: string | null;
 }
 
 export type LeistungenAbschnitteBSchritteAnimiertBlock = LeistungenAbschnitteBSchritteAnimiertV1Block;
@@ -252,7 +249,6 @@ export interface LeistungenAbschnitteBDatenSchritteV1Block {
   "titel"?: string | null;
   "text"?: string | null;
   "schritte"?: { "titel"?: string | null; "text"?: string | null }[] | null;
-  "wf_ids"?: string | null;
 }
 
 export type LeistungenAbschnitteBDatenSchritteBlock = LeistungenAbschnitteBDatenSchritteV1Block;
@@ -362,7 +358,6 @@ export interface LeistungenAbschnitteBSchritteScrollV1Block {
   _key: string;
   "titel"?: string | null;
   "schritte"?: { "titel"?: string | null; "text"?: string | null }[] | null;
-  "wf_ids"?: string | null;
 }
 
 export type LeistungenAbschnitteBSchritteScrollBlock = LeistungenAbschnitteBSchritteScrollV1Block;
@@ -527,7 +522,6 @@ export interface Leistungen {
   dunkel?: boolean;
   weiter_navigation?: boolean;
   trennlinie?: boolean;
-  wf_page?: string;
   seo_extra?: unknown;
   createdAt: Date;
   updatedAt: Date;
@@ -596,7 +590,6 @@ export interface LoesungenSeiten {
   abschnitte?: LoesungenSeitenAbschnitteBlock[];
   og_bild?: string;
   seitenklasse?: string;
-  wf_page?: string;
   seiten_css?: string;
   seo_extra?: unknown;
   createdAt: Date;
@@ -696,7 +689,6 @@ export interface PageAbschnitteBProzessV1Block {
   "text"?: PortableTextBlock[] | null;
   "textbreite"?: "schmal" | "mittel" | "breit" | null;
   "schritte"?: { "titel"?: string | null; "text"?: string | null }[] | null;
-  "wf_ids"?: string | null;
 }
 
 export type PageAbschnitteBProzessBlock = PageAbschnitteBProzessV1Block;
@@ -741,7 +733,6 @@ export interface PageAbschnitteBStatementV1Block {
   "person1_rolle"?: string | null;
   "person2_name"?: string | null;
   "person2_rolle"?: string | null;
-  "wf_ids"?: string | null;
 }
 
 export type PageAbschnitteBStatementBlock = PageAbschnitteBStatementV1Block;
@@ -794,7 +785,6 @@ export interface PageAbschnitteBSchritteAnimiertV1Block {
   "kicker"?: string | null;
   "titel"?: string | null;
   "schritte"?: { "titel"?: string | null; "text"?: string | null; "animation"?: "Analyse" | "Konzept" | "Umsetzung" | "Betrieb" | null }[] | null;
-  "wf_ids"?: string | null;
 }
 
 export type PageAbschnitteBSchritteAnimiertBlock = PageAbschnitteBSchritteAnimiertV1Block;
@@ -821,7 +811,6 @@ export interface PageAbschnitteBDatenSchritteV1Block {
   "titel"?: string | null;
   "text"?: string | null;
   "schritte"?: { "titel"?: string | null; "text"?: string | null }[] | null;
-  "wf_ids"?: string | null;
 }
 
 export type PageAbschnitteBDatenSchritteBlock = PageAbschnitteBDatenSchritteV1Block;
@@ -931,7 +920,6 @@ export interface PageAbschnitteBSchritteScrollV1Block {
   _key: string;
   "titel"?: string | null;
   "schritte"?: { "titel"?: string | null; "text"?: string | null }[] | null;
-  "wf_ids"?: string | null;
 }
 
 export type PageAbschnitteBSchritteScrollBlock = PageAbschnitteBSchritteScrollV1Block;
@@ -1096,7 +1084,6 @@ export interface Page {
   dunkel?: boolean;
   weiter_navigation?: boolean;
   trennlinie?: boolean;
-  wf_page?: string;
   seo_extra?: unknown;
   createdAt: Date;
   updatedAt: Date;
@@ -1201,7 +1188,6 @@ export interface ReferenzSeiten {
   trennlinie?: boolean;
   og_bild?: string;
   seitenklasse?: string;
-  wf_page?: string;
   seiten_css?: string;
   seo_extra?: unknown;
   createdAt: Date;
@@ -1326,77 +1312,8 @@ export interface ReviewSeiten {
   trennlinie?: boolean;
   og_bild?: string;
   seitenklasse?: string;
-  wf_page?: string;
   seiten_css?: string;
   seo_extra?: unknown;
-  createdAt: Date;
-  updatedAt: Date;
-  publishedAt: Date | null;
-  byline?: BylineSummary | null;
-  bylines?: ContentBylineCredit[];
-  terms?: Record<string, TaxonomyTerm[]>;
-}
-
-export interface SeitenInhalteTextV1Block {
-  _type: "text";
-  _version: 1;
-  _key: string;
-  "bereich"?: string | null;
-  "text"?: string | null;
-}
-
-export type SeitenInhalteTextBlock = SeitenInhalteTextV1Block;
-
-export interface SeitenInhalteTextFormatiertV1Block {
-  _type: "text_formatiert";
-  _version: 1;
-  _key: string;
-  "bereich"?: string | null;
-  "inhalt"?: PortableTextBlock[] | null;
-}
-
-export type SeitenInhalteTextFormatiertBlock = SeitenInhalteTextFormatiertV1Block;
-
-export interface SeitenInhalteTextHtmlV1Block {
-  _type: "text_html";
-  _version: 1;
-  _key: string;
-  "bereich"?: string | null;
-  "html"?: string | null;
-}
-
-export type SeitenInhalteTextHtmlBlock = SeitenInhalteTextHtmlV1Block;
-
-export interface SeitenInhalteFliesstextV1Block {
-  _type: "fliesstext";
-  _version: 1;
-  _key: string;
-  "bereich"?: string | null;
-  "inhalt"?: PortableTextBlock[] | null;
-}
-
-export type SeitenInhalteFliesstextBlock = SeitenInhalteFliesstextV1Block;
-
-export interface SeitenInhalteBildV1Block {
-  _type: "bild";
-  _version: 1;
-  _key: string;
-  "bereich"?: string | null;
-  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
-}
-
-export type SeitenInhalteBildBlock = SeitenInhalteBildV1Block;
-
-export type SeitenInhalteBlock = SeitenInhalteTextBlock | SeitenInhalteTextFormatiertBlock | SeitenInhalteTextHtmlBlock | SeitenInhalteFliesstextBlock | SeitenInhalteBildBlock;
-
-export interface Seiten {
-  id: string;
-  slug: string | null;
-  status: string;
-  title: string;
-  seo_titel?: string;
-  seo_beschreibung?: string;
-  inhalte?: SeitenInhalteBlock[];
   createdAt: Date;
   updatedAt: Date;
   publishedAt: Date | null;
@@ -1432,7 +1349,6 @@ declare module "emdash" {
     referenz_seiten: ReferenzSeiten;
     referenzen: Referenzen;
     review_seiten: ReviewSeiten;
-    seiten: Seiten;
     team_slider: TeamSlider;
   }
 }

@@ -1,0 +1,14 @@
+---
+// Referenz: Überblick mit Text und Leistungs-Labels
+import Abschnitt from "./Abschnitt.astro";
+import { t, paras, list, has } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+---
+<Abschnitt>
+<div class="ref-overview_component">
+<div class="ref_text">{has(b.titel) && <h2 class="heading-h3" set:html={t(b.titel)}></h2>}<Fragment set:html={paras(b.text, "p1-small-light is-ref-copy")} /></div>
+<div class="ref-overview_labels"><div class="ref_slot">
+{list(b.leistungen).map((l) => <div class="label"><div class="label-txt">{l}</div></div>)}
+</div></div>
+</div>
+</Abschnitt>

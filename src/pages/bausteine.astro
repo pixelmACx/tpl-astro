@@ -1,0 +1,64 @@
+---
+/**
+ * Interne Übersicht aller Bausteine (nicht indexiert): jeder Typ erscheint einmal,
+ * mit dem ersten Beispiel aus den bestehenden Seiten (helle Seiten zuerst;
+ * Bausteine, die es nur auf dunklen Seiten gibt, stehen auf dunklem Grund).
+ */
+import { getEmDashCollection } from "emdash";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/site/Header.astro";
+import Abschnitte from "../components/bausteine/Abschnitte.astro";
+import { blockTypes } from "../lib/baustein-schema.mjs";
+
+type Beispiel = { block: any; quelle: string; dunkel: boolean };
+const hell = new Map<string, Beispiel>();
+const dunkel = new Map<string, Beispiel>();
+for (const col of ["pages", "leistungen"] as const) {
+	const { entries } = await getEmDashCollection(col, { status: "published" } as any);
+	for (const e of entries as any[]) {
+		if (e.id === "datenschutz") continue; // sehr langer Fließtext
+		const ziel = e.data.dunkel ? dunkel : hell;
+		const quelle = col === "leistungen" ? `/leistungen/${e.id}` : `/${e.id}`;
+		for (const b of e.data.abschnitte ?? []) if (!ziel.has(b._type)) ziel.set(b._type, { block: b, quelle, dunkel: !!e.data.dunkel });
+	}
+}
+// Kategorien in der Reihenfolge des Schemas
+const liste = (blockTypes as any[]).map((bt) => ({ typ: bt.slug, name: bt.label, beschreibung: bt.description, kategorie: bt.category, ...(hell.get(bt.slug) ?? dunkel.get(bt.slug)) }));
+const kategorien = [...new Set(liste.map((l) => l.kategorie))];
+---
+<BaseLayout seo={{ title: "Bausteine – Übersicht", robots: "noindex" }}>
+<div class="page-wrapper">
+<Header />
+<main class="main-wrapper">
+<div class="bs-toc">
+<h1>Bausteine ({liste.length})</h1>
+{kategorien.map((k) => (
+<>
+<h2>{k}</h2>
+<ul>{liste.filter((l) => l.kategorie === k).map((l) => <li><a href={`#${l.typ}`}>{l.name}</a>{!l.block && " – noch kein Beispiel"}</li>)}</ul>
+</>
+))}
+</div>
+{liste.map((l) => (
+<>
+<p class="bs-label" id={l.typ}>{l.name} <span>{l.typ} · {l.kategorie}</span>{l.quelle && <a href={l.quelle}>Beispiel aus {l.quelle} ↗</a>}<em>{l.beschreibung}</em></p>
+{l.block && (l.dunkel ? <div class="bs-dunkel"><Abschnitte value={[l.block]} /></div> : <Abschnitte value={[l.block]} />)}
+</>
+))}
+</main>
+</div>
+</BaseLayout>
+
+<style is:global>
+.bs-label{position:relative;z-index:50;display:flex;flex-wrap:wrap;gap:.3rem 1rem;align-items:baseline;margin:0;padding:.9rem 2.5rem;background:#1e1e1e;color:#fff;font:600 15px/1.35 system-ui,sans-serif;border-top:4px solid #e5546c}
+.bs-label span{font-weight:400;opacity:.65;font-size:13px}
+.bs-label em{flex-basis:100%;font-style:normal;font-weight:400;font-size:13px;opacity:.8}
+.bs-label a{color:#9fd3c7;margin-left:auto;font-weight:400;font-size:13px}
+.bs-dunkel{background:#232729}
+.bs-toc{padding:9rem 2.5rem 3rem;font:15px/1.6 system-ui,sans-serif}
+.bs-toc h1{font-size:28px;margin:0 0 1rem}
+.bs-toc h2{font-size:15px;margin:1.2rem 0 .3rem;color:#e5546c}
+.bs-toc ul{columns:3;padding-left:1.2rem;margin:0}
+.bs-toc a{color:#1e1e1e}
+@media(max-width:700px){.bs-toc ul{columns:1}.bs-label{padding:.8rem 1.4rem}.bs-label a{margin-left:0}}
+</style>

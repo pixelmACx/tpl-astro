@@ -1,0 +1,74 @@
+---
+/**
+ * Kopfbereich mit Logo, Hauptnavigation (Desktop) und Mobilmenü.
+ * Verhalten (Dropdown, Mobilmenü, Ausblenden beim Scrollen): src/scripts/ui/header.ts
+ */
+import Logo from "./Logo.astro";
+import { LEISTUNGEN, HAUPTMENUE, isCurrent } from "../../lib/navigation";
+
+interface Props {
+	/** dunkle Seite: helle Schrift auf schwarzem Grund */
+	dark?: boolean;
+}
+const { dark = false } = Astro.props;
+const path = Astro.url.pathname;
+const current = (href: string) => isCurrent(href, path);
+---
+<header class:list={["site-header", { black: dark }]}>
+<div class="container-nav">
+<a href="/" class:list={["tpl-logo", { "is-current": current("/") }]} aria-current={current("/") ? "page" : undefined} aria-label="the peak lab – Startseite">
+<div class:list={["tpl-logo-svg", { white: dark }]}><Logo /></div>
+</a>
+<nav class:list={["nav-menu", { dark }]} id="hauptmenue" aria-label="Hauptmenü">
+<div class="nav-wrap-desktop">
+<div class="nav-dropdown" data-hover="true">
+<div class:list={["nav-drop", "dropdown-toggle", { white: dark }]} role="button" tabindex="0" aria-haspopup="true" aria-expanded="false">
+<div class="nav-text dropdown">Leistungen</div>
+</div>
+<nav class="nav-drop-list dropdown-list" aria-label="Leistungen">
+{LEISTUNGEN.map(({ href, label }) => (
+<a href={href} class:list={["dropdown-navlink", "dropdown-link", { "is-current": current(href) }]} aria-current={current(href) ? "page" : undefined}>{label}</a>
+))}
+</nav>
+</div>
+{HAUPTMENUE.map(({ href, label }, i) => (
+<>
+{i === HAUPTMENUE.length - 1 && (
+<div class="divider-wrapper">
+<div class:list={["divider", { dark }]}></div>
+</div>
+)}
+<a href={href} class:list={["nav-link-block", { white: dark, "is-current": current(href) }]} aria-current={current(href) ? "page" : undefined}>
+<div class="nav-text">{label}</div>
+<div class="simple-line"></div>
+</a>
+</>
+))}
+</div>
+<div class="nav-wrap-mobile">
+<div class="nav-block-wrapper">
+<div class="menu-head-wrapper">
+<div class="menu-head">Menu</div>
+</div>
+<div class="dropdown-mobile nav-dropdown" data-hover="false">
+<div class:list={["dropdown-toggle-mobile", "dropdown-toggle", { white: dark }]} role="button" tabindex="0" aria-haspopup="true" aria-expanded="false">
+<div class="dropdown-toggle-label">Leistungen</div>
+<div class="arrow-icon"><img alt="" loading="lazy" src={dark ? "/images/dropArrow-white.svg" : "/images/dropArrow.svg"} /></div>
+</div>
+<nav class="mobile-dropdown-list dropdown-list" aria-label="Leistungen">
+{LEISTUNGEN.map(({ href, label }) => (
+<a href={href} class:list={["dropdown-link", dark ? "dropdown-link-white" : "dropdown-link-black", { "is-current": current(href) }]} aria-current={current(href) ? "page" : undefined}>{label}</a>
+))}
+</nav>
+</div>
+{HAUPTMENUE.map(({ href, label }) => (
+<a href={href} class:list={["nav-link-mobile", { white: dark, "is-current": current(href) }]} aria-current={current(href) ? "page" : undefined}>{label}</a>
+))}
+</div>
+</div>
+</nav>
+<div class="menu-button" role="button" tabindex="0" aria-label="Menü" aria-controls="hauptmenue" aria-expanded="false">
+<div class="menu-icon" data-lottie={dark ? "/animations/menu-icon-white.json" : "/animations/menu-icon.json"} data-lottie-play="menu"></div>
+</div>
+</div>
+</header>

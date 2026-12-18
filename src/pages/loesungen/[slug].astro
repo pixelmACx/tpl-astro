@@ -1,53 +1,9 @@
 ---
-import WebflowScripts from "../../components/webflow/Scripts.astro";
-// Lösungs-Seiten: Inhalte aus EmDash (Collection "loesungen_seiten"), Bausteine in src/lib/blocks.mjs.
-// Erzeugt von scripts/build-cms-pages.py
-import WebflowLayout from "../../layouts/WebflowLayout.astro";
-import Nav from "../../components/webflow/Nav.astro";
-import Footer from "../../components/webflow/Footer.astro";
-import CmsList from "../../components/CmsList.astro";
-import { loadCmsPage } from "../../lib/cms-page";
+// Lösungen: /loesungen/{slug} (Collection „loesungen_seiten“)
+import CmsSeite from "../../components/CmsSeite.astro";
+import { loadPage } from "../../lib/page";
 
-const page = await loadCmsPage(Astro, "loesungen_seiten");
+const page = await loadPage(Astro, "loesungen_seiten", Astro.params.slug);
 if (!page) return Astro.rewrite("/404");
-const cms = [
-  {
-    "collection": "next_nav",
-    "query": {
-      "orderBy": {
-        "reihenfolge": "asc"
-      }
-    },
-    "outerOpen": "<div class=\"w-dyn-list\" data-next-nav=\"true\">",
-    "outerClose": "</div>",
-    "itemsOpen": "<div class=\"w-dyn-items\" role=\"list\">",
-    "itemsClose": "</div>",
-    "item": "<div class=\"next-nav-item w-dyn-item\" role=\"listitem\">\n<a class=\"btn-underline w-inline-block\" href=\"{{href:url}}\">\n<div class=\"btn-underline-big\">\n<div class=\"btn-text-big\">{{button_text}}</div>\n<div class=\"btn-text-big-arrow\">↗</div>\n</div>\n<div class=\"w-embed\">\n<style>\n.btn-underline {\nbackground-size: 100% 0.1875rem;\nbackground-repeat: no-repeat;\nbackground-position: bottom left;\ntransition: background-size 300ms ease;\n}\n.btn-underline:hover {\nbackground-size: 100% 50%;\n}\n</style>\n</div>\n</a>\n</div>",
-    "empty": "<div class=\"w-dyn-empty\">\n<div>No items found.</div>\n</div>"
-  }
-];
 ---
-<WebflowLayout seo={page.seo} wfPage={page.wfPage}>
-<div class="page-wrapper">
-<Nav />
-<div class={page.mainClass} {...page.edit}>
-<Fragment set:html={page.css} />
-<Fragment set:html={page.html} />
-<section class="section" data-wf--next-side-nav--variant="base">
-<div class="padding-side">
-<div class="main-container">
-<div class="padding-top-bottom _11rem">
-<div class="content-wrapper">
-<div class="wrapper">
-<CmsList {...cms[0]} />
-</div>
-</div>
-<div class="big-link-line"></div>
-</div>
-</div>
-</div>
-</section>
-<Footer />
-</div>
-</div><WebflowScripts />
-</WebflowLayout>
+<CmsSeite page={page} />

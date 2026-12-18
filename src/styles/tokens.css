@@ -1,0 +1,34 @@
+/* Design-Tokens: Farben, Abstände, Referenzfarben */
+
+:root {
+	--color-black: #282a2c;
+	--color-coral: #ff5c6c;
+	--color-light-coral: #f8d8d7;
+	--color-light-blue: #f4fafc;
+	--color-white: white;
+	--color-slate-grey: #888e94;
+	--color-purple: #5767f4;
+	--color-green: #90ffd1;
+	--color-blue: #8cccfa;
+	--color-footer-bg: #191a1c;
+	--color-line: #cacbcc;
+	--color-dark-grey: #9b9b9b;
+	--color-azure: #dff0f6;
+	--color-dodger-blue: #1378d1;
+	--color-ppc: #edfaff;
+	--color-polar: #2f4961;
+	--space-2xl: 15rem;
+	--space-xs: 1rem;
+	--space-s: 1.5rem;
+	--space-m: 3rem;
+	--space-l: 6rem;
+	--space-xl: 10rem;
+	--space-sm: 2rem;
+	--ref-box-1-bg: #f2f7f8;
+	--ref-box-1-bg-end: #f2f7f8;
+	--ref-box-1-text: #282a2c;
+	--ref-box-2-bg: #f2f7f8;
+	--ref-box-2-bg-end: #f2f7f8;
+	--ref-box-2-text: #282a2c;
+	--main-margin: 2rem;
+}

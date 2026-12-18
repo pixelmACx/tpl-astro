@@ -1,0 +1,9 @@
+---
+// Leistungen: /leistungen/{slug} (Collection „leistungen“)
+import CmsSeite from "../../components/CmsSeite.astro";
+import { loadPage } from "../../lib/page";
+
+const page = await loadPage(Astro, "leistungen", Astro.params.slug);
+if (!page) return Astro.rewrite("/404");
+---
+<CmsSeite page={page} />

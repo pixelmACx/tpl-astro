@@ -1,0 +1,166 @@
+/* „Hi!“-Bubble mit Kontaktkarte */
+
+.hi-stage {
+	z-index: 1010;
+	width: 6rem;
+	position: fixed;
+	inset: auto 3rem 3rem auto;
+}
+
+.hi-bubble-wrapper {
+	cursor: pointer;
+	width: 6rem;
+	min-width: 6rem;
+	max-width: 6rem;
+	height: 6rem;
+	min-height: 6rem;
+	max-height: 6rem;
+}
+
+.hi-bubble-bg {
+	background-color: var(--color-green);
+	border-top-left-radius: 50%;
+	border-top-right-radius: 50%;
+	border-bottom-right-radius: 50%;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	height: 100%;
+	display: flex;
+}
+
+.hi-bubble-text {
+	text-align: center;
+	margin-left: -.2rem;
+	font-family: PangeaVariable, sans-serif;
+	font-size: 2rem;
+	font-style: italic;
+	font-weight: 700;
+}
+
+.hi-card {
+	background-color: var(--color-green);
+	width: 27rem;
+	height: 38rem;
+	display: none;
+	position: absolute;
+	inset: auto 0% 0% auto;
+}
+
+.hi-card-wrapper {
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: flex-start;
+	width: 100%;
+	height: 100%;
+	padding: 3rem 2.5rem;
+	display: flex;
+	position: relative;
+}
+
+.hi-heading {
+	margin-top: 0;
+	margin-bottom: 0;
+	padding-bottom: 3.5rem;
+	font-family: PangeaVariable, sans-serif;
+	font-size: 4rem;
+	font-style: italic;
+	font-weight: 700;
+	line-height: 1.1;
+}
+
+.hi-para {
+	letter-spacing: .5px;
+	margin-bottom: 0;
+	padding-right: 2.2rem;
+	font-family: PangeaVariable, sans-serif;
+	font-size: 2.2rem;
+	font-weight: 300;
+	line-height: 1.2;
+}
+
+.hi-x-btn {
+	cursor: pointer;
+	justify-content: center;
+	align-items: center;
+	width: 1.625rem;
+	max-width: 1.625rem;
+	height: 1.625rem;
+	max-height: 1.625rem;
+	padding: 2.5rem;
+	display: flex;
+	position: absolute;
+	inset: 0% 0% auto auto;
+}
+
+.hi-close-icon {
+	min-width: 1.625rem;
+	min-height: 1.625rem;
+}
+
+@media screen and (max-width: 991px) {
+
+	.hi-stage {
+		bottom: 2.5rem;
+		right: 2.5rem;
+	}
+
+	.hi-card {
+		width: 25rem;
+		height: 33rem;
+	}
+}
+
+@media screen and (max-width: 767px) {
+
+	.hi-stage {
+		width: 4rem;
+		bottom: 1.5rem;
+		right: 1.5rem;
+	}
+
+	.hi-bubble-wrapper {
+		width: 4rem;
+		min-width: 4rem;
+		max-width: 4rem;
+		height: 4rem;
+		min-height: 4rem;
+		max-height: 4rem;
+	}
+
+	.hi-bubble-text {
+		font-size: 1.3rem;
+	}
+
+	.hi-card {
+		width: 20rem;
+		height: 31rem;
+	}
+
+	.hi-card-wrapper {
+		padding-left: 1.5rem;
+		padding-right: 1.5rem;
+	}
+
+	.hi-para {
+		padding-right: 0;
+		font-size: 2rem;
+	}
+}
+
+@media screen and (max-width: 479px) {
+
+	.hi-card {
+		height: 29rem;
+	}
+}
+
+/* rückt nach oben, sobald der Footer sichtbar ist (src/scripts/ui/chat-bubble.ts) */
+.hi-stage {
+	transition: transform 0.3s ease-out;
+}
+
+.hi-stage.is-raised {
+	transform: translateY(-7rem);
+	transition-duration: 0.5s;
+}

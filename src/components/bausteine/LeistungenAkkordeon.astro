@@ -1,0 +1,48 @@
+---
+// Leistungen als Akkordeon: links Text und Bildbühne, rechts aufklappbare Punkte mit Bild und Text (Startseite)
+import { t, has, img } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+const eintraege: any[] = Array.isArray(b.eintraege) ? b.eintraege : [];
+const nr = (i: number) => String(i + 1).padStart(2, "0");
+---
+<section class="section-services color-padding">
+<div class="padding-side-color is-6-5rem">
+<div class="main-container">
+<div class="padding-top-bottom is-12rem">
+<div class="content-wrapper">
+<div class="sticky-center">
+<div class="content-margin-btm is-8rem">
+<div class="wrapper is-60">
+{has(b.kicker) && <p class="p2-base-light coral" set:html={t(b.kicker)}></p>}
+<h2 class="heading-h2" set:html={t(b.titel)}></h2>
+</div>
+</div>
+<div class="svc" data-svc>
+<div class="svc-aside">
+<div class="content-margin-btm is-2 is-2-5rem">
+<p class="p2-base-light" set:html={t(b.text)}></p>
+</div>
+<div class="svc-stage" data-svc-stage></div>
+</div>
+<div class="svc-list">
+{eintraege.map((e, i) => (
+<div class="svc-item" data-svc-item>
+<h3 class="svc-heading"><button class="svc-trigger" type="button"><span class="svc-label"><span class="p2-base-light lightgrey">{nr(i)}</span><span class="p2-base-light" set:html={t(e.titel)}></span></span><span aria-hidden="true" class="svc-icon"><span class="svc-icon-line"></span><span class="svc-icon-line is-v"></span></span></button></h3>
+<div class="svc-panel">
+<div class="svc-panel-inner"><img class="svc-panel-img" loading="lazy" {...img(e.bild, Astro.locals as any, "(max-width: 479px) 85vw, (max-width: 767px) 78vw, 100vw")}/>
+<p class="p1-small-light svc-panel-text" set:html={t(e.text)}></p>
+</div>
+</div>
+</div>
+))}
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<script>
+import "../../scripts/ui/services-accordion.js";
+</script>

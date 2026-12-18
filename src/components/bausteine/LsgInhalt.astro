@@ -1,0 +1,18 @@
+---
+// Lösung: Überschrift links, Text und Punkte rechts (Variante „blue“: hellblauer Hintergrund)
+import { t, paras } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+const punkte: any[] = b.punkte || [];
+---
+<section class:list={["section-stage", "blue", { "is-blue": b.variante === "blue" }]}><div class="padding-side"><div class="main-container is-80rem">
+<div class="padding-top-bottom is-7-5rem"><div class="content-wrapper flex-vertical-center"><div class="solution-grid">
+<div class="grid-left span-2-cols"><h3 class="heading-h5 semibold" set:html={t(b.titel)}></h3></div>
+<div class="grid-right span-3-cols"><div class="solution-p1-text"><Fragment set:html={paras(b.text, "p1-small-light")} /><div class="solution-spacer-5rem"></div></div>
+<div class="slot-2rem">
+{punkte.map((p, i) => (
+<div class="solution-bullet-wrapper"><div class="solution-bullet"><div class="bullet-wrapper"><img alt="" class="tpl-bullet" loading="lazy" src="/images/tpl-bullet.svg" /></div>
+<div class="bullet-text-wrapper"><h4 class="heading-h6" set:html={t(p.titel)}></h4><p class="p1-small-light" set:html={t(p.text)}></p></div></div>{i < punkte.length - 1 && <div class="spacer-3rem"></div>}</div>
+))}
+</div></div>
+</div></div></div>
+</div></div></section>

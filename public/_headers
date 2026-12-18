@@ -1,23 +1,19 @@
 # Cache-Regeln für statische Dateien (Cloudflare Workers Static Assets)
 # HTML-Seiten werden im Worker gecacht (src/lib/page-cache.ts), nicht hier.
 
-# Versionierte Dateien: Name oder ?v=… ändert sich bei jeder Änderung → dauerhaft cachen
-/vendor/*
-  Cache-Control: public, max-age=31536000, immutable
-/fonts/*
-  Cache-Control: public, max-age=31536000, immutable
-  Access-Control-Allow-Origin: *
-/css/*
-  Cache-Control: public, max-age=31536000, immutable
-/js/*
-  Cache-Control: public, max-age=31536000, immutable
+# Gebündelte CSS/JS-Dateien tragen einen Hash im Namen → dauerhaft cachen
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
-# Bilder und Lottie-Animationen: 30 Tage frisch, danach im Hintergrund erneuern
+# Schriften ändern sich praktisch nie (bei Änderung neuen Dateinamen vergeben)
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+# Bilder und Lottie-Animationen: frisch halten, im Hintergrund erneuern
 /images/*
   Cache-Control: public, max-age=2592000, stale-while-revalidate=31536000
-/documents/*
+/animations/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=2592000
 
 # Sicherheit für alle statischen Dateien

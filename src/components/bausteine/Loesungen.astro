@@ -1,0 +1,41 @@
+---
+// Lösungsgruppe: Überschrift mit Text, darunter Lösungen mit Bild, Text und Link
+import { t, has, img } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+const eintraege: any[] = Array.isArray(b.eintraege) ? b.eintraege : [];
+---
+<section class="section">
+<div class="padding-side">
+<div class="main-container is-80rem">
+<div class="padding-top-bottom is-0-15rem-solutions">
+<div class="content-wrapper flex-vertical-center">
+<div class="solution-list-head flex-0-5rem-v">
+<h2 class="heading-h2-small" set:html={t(b.titel)}></h2>
+{has(b.text) && <p class="p2-base-light" set:html={t(b.text)}></p>}
+</div>
+{eintraege.map((e, i) => (
+<>
+{i > 0 && <div class="solution-spacer-8rem"></div>}
+<div class="solutions-list-grid">
+<div class="solutions-list-img-wrapper"><img class="solutions-list-img" loading="lazy" {...img(e.bild, Astro.locals as any, "100vw")}/></div>
+<div class="solutions-list-text-wrapper">
+<div class="solution-list-text">
+{has(e.kicker) && <div class="solution-eyebrow" set:html={t(e.kicker)}></div>}
+<h3 class="solution-h3" set:html={t(e.titel)}></h3>
+<p class="p1-small-light" set:html={t(e.text)}></p>
+</div>
+{has(e.button_text) && (
+<a class="btn-small-underline is-green" href={e.link || "#"}>
+<div class="btn-small-text" set:html={t(e.button_text)}></div>
+<div class="btn-arrow-small"><img alt="" class="arrow-up" loading="lazy" src="/images/btn-arrow.svg"/></div>
+</a>
+)}
+</div>
+</div>
+</>
+))}
+</div>
+</div>
+</div>
+</div>
+</section>

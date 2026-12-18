@@ -1,0 +1,16 @@
+---
+// Lösung: Bild mit verlinkter Aussage; Variante bestimmt die Position der Aussage
+import Abschnitt from "./Abschnitt.astro";
+import { t, img } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+const aussen = { "left-center": "is-left-center", "right-bottum": "is-right-bottom" }[b.variante as string] ?? "";
+const innen = b.variante === "left-center" ? "is-left-center" : "";
+---
+<Abschnitt class="section-stage blue">
+<div class="padding-top-bottom is-7-5rem"><div class="content-wrapper flex-vertical-center"><div class:list={["solutions-img-statement", aussen]}>
+<img class="statement-img" loading="lazy" {...img(b.bild, Astro.locals as any)} />
+<a class:list={["solution-kontakt", innen]} href={b.button_link || "/kontakt"}><div class:list={["statement-title", innen]}><h2 class:list={["heading-h3-pangea", "white", innen]} set:html={t(b.titel)}></h2></div>
+<div class="btn-flex"><div class="btn-wrapper-main"><div class="medium"><div class="btn-content-wrapper-white"><div class="job-btn-medium-text white">{b.button_text}</div>
+<div class="btn-arrow white"><img alt="" class="pfeil-svg" loading="lazy" src="/images/btn-arrow_white.svg" /></div></div><div class="btn-line-color white"></div></div></div></div></a>
+</div></div></div>
+</Abschnitt>

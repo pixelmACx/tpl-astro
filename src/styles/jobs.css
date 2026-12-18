@@ -1,0 +1,251 @@
+/* Karriere: Stellen, Benefits, Scroll-Schritte */
+
+.scroll-container {
+	flex-direction: row;
+	display: flex;
+}
+
+.scroll-container.is-7-5rem {
+	padding-bottom: 7.5rem;
+}
+
+.fixed-box {
+	width: 40%;
+}
+
+.scroll-box {
+	width: 60%;
+}
+
+.scroll-img {
+	max-width: 18rem;
+}
+
+.scroll-wrapper {
+	align-items: center;
+	height: 100%;
+	display: flex;
+}
+
+.job-stage-img {
+	position: relative;
+}
+
+.job-stage-text-wrapper {
+	background-color: var(--color-coral);
+	flex-direction: column;
+	justify-content: space-between;
+	width: 34rem;
+	height: 37rem;
+	padding: 3.5rem;
+	display: flex;
+	position: absolute;
+	inset: 6.5rem auto auto 8.5rem;
+}
+
+.job-stage-text-wrapper.ai {
+	left: auto;
+	right: 8.5rem;
+}
+
+.benefit-list {
+	grid-column-gap: 8rem;
+	grid-row-gap: 4rem;
+	grid-template-rows: auto;
+	grid-template-columns: 1fr 1fr;
+	grid-auto-columns: 1fr;
+	display: grid;
+}
+
+.benefit-wrapper {
+	display: flex;
+}
+
+.benefit-icon-wrapper {
+	width: 3rem;
+	min-width: 3rem;
+	max-width: 3rem;
+	height: 3rem;
+	min-height: 3rem;
+	max-height: 3rem;
+	margin-right: 1.5rem;
+}
+
+.stick-text_detail {
+	transform-origin: 50% 0;
+	margin-bottom: 1rem;
+	padding-right: 5rem;
+	overflow: hidden;
+}
+
+.stick-text_detail.steps1 {
+	color: var(--color-black);
+	padding-right: 5rem;
+	overflow: visible;
+}
+
+.job-list {
+	grid-column-gap: 6rem;
+	grid-row-gap: 6rem;
+	grid-template-rows: auto auto;
+	grid-template-columns: 1fr 1fr;
+	grid-auto-columns: 1fr;
+	display: grid;
+}
+
+.job-bg {
+	flex-direction: column;
+	justify-content: space-between;
+	width: 100%;
+	height: 24rem;
+	padding: 2.5rem 2.75rem;
+	display: flex;
+}
+
+.job-action {
+	justify-content: flex-end;
+	display: flex;
+}
+
+.job-btn-medium-text {
+	font-family: HelveticaNeue, sans-serif;
+	font-size: 1.55rem;
+	font-weight: 300;
+	text-decoration: none;
+}
+
+.job-btn-medium-text.white {
+	color: var(--color-white);
+}
+
+@media screen and (max-width: 991px) {
+
+	.scroll-container,
+	.scroll-container.is-7-5rem {
+		grid-column-gap: 2rem;
+	}
+
+	.fixed-box {
+		width: 30%;
+	}
+
+	.job-stage-text-wrapper {
+		width: 24rem;
+		height: 24rem;
+		padding: 2rem;
+		top: 3rem;
+		left: 3rem;
+	}
+
+	.benefit-list {
+		grid-column-gap: 2rem;
+	}
+
+	.stick-text_detail,
+	.stick-text_detail.steps1 {
+		padding-right: 0;
+	}
+
+	.job-list {
+		grid-column-gap: 4rem;
+		grid-row-gap: 4rem;
+	}
+
+	.job-bg {
+		height: 18rem;
+	}
+
+	.job-btn-medium-text {
+		font-size: 1.5rem;
+	}
+
+	.job-btn-medium-text.white {
+		font-size: 1.8rem;
+	}
+}
+
+@media screen and (max-width: 767px) {
+
+	.scroll-container {
+		grid-row-gap: 2rem;
+		flex-direction: column;
+	}
+
+	.scroll-container.is-7-5rem {
+		grid-row-gap: 2rem;
+		flex-direction: column;
+		padding-bottom: 5rem;
+	}
+
+	.fixed-box {
+		justify-content: flex-start;
+		width: 100%;
+		display: flex;
+	}
+
+	.scroll-box {
+		width: 100%;
+	}
+
+	.scroll-text-box {
+		margin-bottom: 3rem;
+	}
+
+	.job-stage-img {
+		flex-direction: column;
+		display: flex;
+	}
+
+	.job-stage-text-wrapper {
+		width: 100%;
+		height: auto;
+		padding-top: 2rem;
+		padding-bottom: 2rem;
+		position: relative;
+		top: auto;
+		left: auto;
+	}
+
+	.benefit-list {
+		grid-row-gap: 2rem;
+		grid-template-columns: 1fr;
+	}
+
+	.job-stage-quote {
+		margin-bottom: 2rem;
+	}
+
+	.job-list {
+		grid-column-gap: 2.5rem;
+		grid-row-gap: 2.5rem;
+		grid-template-columns: 1fr;
+	}
+
+	.job-bg {
+		height: 15rem;
+		padding: 1.8rem 1.85rem;
+	}
+
+	.job-btn-medium-text {
+		font-size: 1.6rem;
+	}
+
+	.job-btn-medium-text.white {
+		font-size: 1.3rem;
+	}
+}
+
+@media screen and (max-width: 479px) {
+
+	.scroll-box.is-5rem {
+		margin-bottom: 5rem;
+	}
+
+	.scroll-img {
+		max-width: 16rem;
+	}
+
+	.benefit-icon {
+		width: 3rem;
+	}
+}

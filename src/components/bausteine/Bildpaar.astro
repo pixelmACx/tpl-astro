@@ -1,0 +1,24 @@
+---
+// Bildpaar: kleines Bild vorne, großes Bild versetzt dahinter
+import { img } from "./lib";
+const { value: b } = Astro.props as { value: Record<string, any> };
+---
+<div class="section margin-20rem">
+<div class="padding-side">
+<div class="main-container">
+<div class="padding-top-bottom is-6-5">
+<div class="content-wrapper">
+<div class="wrapper">
+<div class="padding-side is-6-5rem-mobile">
+<div class="flex-leistung">
+<div class="image-wrapper-design-konzept"><img class="img-cover" loading="lazy" {...img(b.bild_klein, Astro.locals as any, "(max-width: 535px) 100vw, 535px")}/></div>
+<div class="image-wrapper is-44rem-width under"><img loading="lazy" {...img(b.bild_gross, Astro.locals as any, "(max-width: 1280px) 100vw, 1280px")}/></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="black-bg-btm lightblue top is-15"></div>
+</div>

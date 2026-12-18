@@ -3,15 +3,15 @@
  * erzeugt von scripts/perf/build-image-sizes.mjs).
  *
  * Damit kennt der Browser das Seitenverhältnis schon vor dem Laden (kein Layout-Sprung).
- * Ergänzte Bilder bekommen data-dims; die CSS-Regel im Layout
+ * Ergänzte Bilder bekommen data-dims; die CSS-Regel in src/styles/base.css
  *   :where(img[data-dims]) { width: auto; height: auto }
- * sorgt dafür, dass die Darstellung exakt wie vorher bleibt (Webflow-Klassen gewinnen immer).
+ * sorgt dafür, dass die Darstellung unverändert bleibt (jede Klassenregel hat Vorrang).
  * Bilder mit width und height bleiben unverändert; hat ein Bild nur width, wird die passende Höhe ergänzt
  * (data-dims-h, CSS: height:auto).
  */
 import sizes from "../data/image-sizes.json";
 
-const SIZES = sizes as Record<string, [number, number]>;
+const SIZES = sizes as unknown as Record<string, [number, number]>;
 const IMG = /<img\b[^>]*>/gi;
 const SRC = /\ssrc=(["'])([^"']+)\1/i;
 const HAS_W = /\swidth=["']?([\d.]+)/i;
@@ -38,7 +38,7 @@ export function addImageDimensions(html: string): string {
 		const end = tag.endsWith("/>") ? tag.length - 2 : tag.length - 1;
 		const head = tag.slice(0, end).trimEnd(), tail = tag.slice(end);
 		if (!hasW && !hasH) return `${head} width="${dim[0]}" height="${dim[1]}" data-dims${tail}`;
-		// Nur width vorhanden (Webflow): passende Höhe ergänzen, Breite bleibt wie gesetzt
+		// Nur width vorhanden: passende Höhe ergänzen, Breite bleibt wie gesetzt
 		if (hasW) {
 			const w = parseFloat(HAS_W.exec(tag)![1]);
 			return w ? `${head} height="${Math.round((w * dim[1]) / dim[0])}" data-dims-h${tail}` : tag;

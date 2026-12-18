@@ -1,0 +1,10 @@
+---
+// Bausteinseiten: /{slug} (Collection „Seiten“)
+import CmsSeite from "../components/CmsSeite.astro";
+import { loadPage } from "../lib/page";
+
+if (Astro.params.slug === "startseite") return Astro.redirect("/", 301);
+const page = await loadPage(Astro, "pages", Astro.params.slug);
+if (!page) return Astro.rewrite("/404");
+---
+<CmsSeite page={page} />

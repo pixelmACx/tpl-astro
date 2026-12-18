@@ -4,16 +4,12 @@ import { isCacheable, readPageCache, writePageCache } from "./lib/page-cache";
 import { addImageDimensions } from "./lib/image-dimensions";
 import { contentSecurityPolicy } from "./lib/csp";
 
-declare const __ASSET_VERSION__: string;
-const ASSET_VERSION = typeof __ASSET_VERSION__ === "string" ? __ASSET_VERSION__ : "dev";
-/** /css/… und /js/… bekommen ?v=<Hash>, damit sie dauerhaft gecacht werden dürfen (siehe public/_headers). */
-const ASSET_LINK = /((?:href|src)=["'])(\/(?:css|js)\/[^"'?#]+\.(?:css|js))(["'])/g;
 
 /** Optionaler Passwortschutz der Testumgebung: Secret STAGING_PASSWORD setzen (Benutzername beliebig). */
 async function stagingPassword(): Promise<string | undefined> {
 	try {
 		const { env } = await import("cloudflare:workers");
-		return (env as Record<string, string | undefined>).STAGING_PASSWORD || undefined;
+		return (env as unknown as Record<string, string | undefined>).STAGING_PASSWORD || undefined;
 	} catch {
 		return undefined;
 	}
@@ -31,10 +27,10 @@ function hasPassword(request: Request, password: string): boolean {
 }
 
 /**
- * URL-Kompatibilität zur Webflow-Seite:
+ * Saubere URLs:
  *  - /seite.html und /seite/index.html  -> 301 auf /seite
  *  - /seite/ (Slash am Ende)            -> 301 auf /seite
- *  - Weitere feste Weiterleitungen in REDIRECTS (z.B. aus Webflow übernehmen)
+ *  - Weitere feste Weiterleitungen in REDIRECTS
  *
  * Testumgebung (jeder Host außer www.thepeaklab.com):
  *  - X-Robots-Tag: noindex auf jeder Antwort (zusätzlich Meta-Tag + robots.txt "Disallow: /")
@@ -48,8 +44,8 @@ const REDIRECTS: Record<string, string> = {
 export const onRequest = defineMiddleware(async (ctx, next) => {
 	const { pathname, search, hostname } = ctx.url;
 	const staging = !isProductionHost(hostname);
-	// Testseiten (/neu/…) auch auf der echten Domain nie indexieren
-	const noindex = staging || pathname === "/neu" || pathname.startsWith("/neu/");
+	// Bausteinübersicht auch auf der echten Domain nie indexieren
+	const noindex = staging || pathname === "/bausteine";
 
 	if (staging && !pathname.startsWith("/_emdash")) {
 		const password = await stagingPassword();
@@ -77,11 +73,10 @@ export const onRequest = defineMiddleware(async (ctx, next) => {
 	return finalize(response, noindex);
 });
 
-/** HTML nachbearbeiten: Versionsstempel an CSS/JS, Sicherheits-Header. */
+/** HTML nachbearbeiten: Bildmaße ergänzen, Sicherheits-Header setzen. */
 async function optimizeHtml(response: Response, production: boolean): Promise<Response> {
 	if (!(response.headers.get("content-type") ?? "").includes("text/html") || !response.body) return response;
-	let html = (await response.text()).replace(ASSET_LINK, `$1$2?v=${ASSET_VERSION}$3`);
-	html = addImageDimensions(html);
+	const html = addImageDimensions(await response.text());
 	const out = new Response(html, response);
 	const h = out.headers;
 	if (!h.has("X-Frame-Options")) h.set("X-Frame-Options", "SAMEORIGIN");

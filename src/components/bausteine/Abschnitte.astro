@@ -1,0 +1,104 @@
+---
+/**
+ * Rendert die Abschnitte einer Seite. Jeder Bausteintyp (seed: blockTypes) hat
+ * hier seine Komponente. Neue Bausteine: Komponente anlegen und unten eintragen.
+ */
+import { Blocks, defineBlockComponents } from "emdash/ui";
+import Buehne from "./Buehne.astro";
+import Seitenkopf from "./Seitenkopf.astro";
+import Bild from "./Bild.astro";
+import Bildpaar from "./Bildpaar.astro";
+import Leistungsliste from "./Leistungsliste.astro";
+import Prozess from "./Prozess.astro";
+import Technologien from "./Technologien.astro";
+import Projekte from "./Projekte.astro";
+import Statement from "./Statement.astro";
+import Kundenlogos from "./Kundenlogos.astro";
+import Kontakt from "./Kontakt.astro";
+import LeistungTeaser from "./LeistungTeaser.astro";
+import UxRinge from "./UxRinge.astro";
+import SchritteAnimiert from "./SchritteAnimiert.astro";
+import KiBuehne from "./KiBuehne.astro";
+import DatenSchritte from "./DatenSchritte.astro";
+import LogoKacheln from "./LogoKacheln.astro";
+import Loesungen from "./Loesungen.astro";
+import TeamBuehne from "./TeamBuehne.astro";
+import Zahlen from "./Zahlen.astro";
+import Abschnittskopf from "./Abschnittskopf.astro";
+import TextBild from "./TextBild.astro";
+import BilderVersetzt from "./BilderVersetzt.astro";
+import TextZweispaltig from "./TextZweispaltig.astro";
+import SchritteScroll from "./SchritteScroll.astro";
+import ZitatBild from "./ZitatBild.astro";
+import Benefits from "./Benefits.astro";
+import Stellen from "./Stellen.astro";
+import PunkteRaster from "./PunkteRaster.astro";
+import StartBuehne from "./StartBuehne.astro";
+import Showreel from "./Showreel.astro";
+import Einleitung from "./Einleitung.astro";
+import KiTeaser from "./KiTeaser.astro";
+import LeistungenAkkordeon from "./LeistungenAkkordeon.astro";
+import UeberUns from "./UeberUns.astro";
+import RefBuehne from "./RefBuehne.astro";
+import RefBild from "./RefBild.astro";
+import RefUeberblick from "./RefUeberblick.astro";
+import RefTextBild from "./RefTextBild.astro";
+import RefFeatures from "./RefFeatures.astro";
+import RefCta from "./RefCta.astro";
+import LsgBuehne from "./LsgBuehne.astro";
+import LsgInhalt from "./LsgInhalt.astro";
+import LsgStatement from "./LsgStatement.astro";
+import HtmlAbschnitt from "./HtmlAbschnitt.astro";
+
+const components = defineBlockComponents<any>({
+	b_buehne: Buehne,
+	b_seitenkopf: Seitenkopf,
+	b_bild: Bild,
+	b_bildpaar: Bildpaar,
+	b_leistungsliste: Leistungsliste,
+	b_prozess: Prozess,
+	b_logos: Technologien,
+	b_projekte: Projekte,
+	b_statement: Statement,
+	b_kundenlogos: Kundenlogos,
+	b_kontakt: Kontakt,
+	b_leistung_teaser: LeistungTeaser,
+	b_ux_ringe: UxRinge,
+	b_schritte_animiert: SchritteAnimiert,
+	b_ki_buehne: KiBuehne,
+	b_daten_schritte: DatenSchritte,
+	b_logo_kacheln: LogoKacheln,
+	b_loesungen: Loesungen,
+	b_team_buehne: TeamBuehne,
+	b_zahlen: Zahlen,
+	b_abschnittskopf: Abschnittskopf,
+	b_text_bild: TextBild,
+	b_bilder_versetzt: BilderVersetzt,
+	b_text_zweispaltig: TextZweispaltig,
+	b_schritte_scroll: SchritteScroll,
+	b_zitat_bild: ZitatBild,
+	b_benefits: Benefits,
+	b_stellen: Stellen,
+	b_punkte_raster: PunkteRaster,
+	b_start_buehne: StartBuehne,
+	b_showreel: Showreel,
+	b_einleitung: Einleitung,
+	b_ki_teaser: KiTeaser,
+	b_leistungen_akkordeon: LeistungenAkkordeon,
+	b_ueber_uns: UeberUns,
+	// Referenzen und Reviews
+	ref_buehne: RefBuehne,
+	ref_bild: RefBild,
+	ref_ueberblick: RefUeberblick,
+	ref_text_bild: RefTextBild,
+	ref_features: RefFeatures,
+	ref_cta: RefCta,
+	// Lösungen
+	lsg_buehne: LsgBuehne,
+	lsg_inhalt: LsgInhalt,
+	lsg_statement: LsgStatement,
+	// Sonderabschnitt (HTML)
+	html: HtmlAbschnitt,
+});
+---
+<Blocks value={Astro.props.value ?? []} components={components} />
