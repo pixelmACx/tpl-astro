@@ -19,7 +19,9 @@ import { withGsap } from "../lib/gsap.js";
  * GSAP wird bei Bedarf geladen (src/scripts/lib/gsap.js).
  */
 (function () {
-  function boot(gsap) {
+  var gsap; // wird beim Start geladen
+  function boot(g) {
+    gsap = g;
     var roots = document.querySelectorAll('[data-di-anim]');
     for (var i = 0; i < roots.length; i++) setup(roots[i]);
   }

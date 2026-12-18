@@ -65,6 +65,9 @@ function initPopups() {
 		const background = group.querySelector<LazyVideo>("video");
 		const frames = group.querySelectorAll<HTMLIFrameElement>("iframe[data-src]");
 		if (!wrapper) return;
+		const closers = group.querySelectorAll(".popup-close, .popup-background");
+		// Popup an <body> hängen: Eltern mit eigenem z-index (z. B. .content-wrapper) würden es sonst unter den fixierten Header legen
+		document.body.appendChild(wrapper);
 
 		const open = () => {
 			document.body.classList.add("overflow-hidden");
@@ -100,7 +103,7 @@ function initPopups() {
 				open();
 			}),
 		);
-		group.querySelectorAll(".popup-close, .popup-background").forEach((el) => el.addEventListener("click", close));
+		closers.forEach((el) => el.addEventListener("click", close));
 		document.addEventListener("keydown", (e) => {
 			if (e.key === "Escape" && wrapper.style.display === "block") close();
 		});
