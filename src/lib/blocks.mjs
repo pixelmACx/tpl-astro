@@ -144,7 +144,7 @@ const REF = {
 			"space-section",
 			`<div class="ref_media">` +
 				(b.video_url
-					? `<video autoplay="true" class="ref_video" loop="" muted="" playsinline="true" src="${esc(b.video_url)}"></video>`
+					? `<video class="ref_video" data-lazy-video="" data-src="${esc(b.video_url)}" loop="" muted="" playsinline="true" preload="none"></video>`
 					: img(b.bild, { cls: "ref_image", sizes: "100vw", ctx }) + ki(b.ki_hinweis)) +
 				`</div>`,
 		),

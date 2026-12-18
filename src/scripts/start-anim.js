@@ -188,7 +188,7 @@
       if (!w || !h || (w === width && h === height)) return;
       var oldW = width, oldH = height;
       width = w; height = h;
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      dpr = Math.min(window.devicePixelRatio || 1, w < 768 ? 1.5 : 2); // Handy: weniger Pixel, gleiche Optik
       canvas.width = Math.round(w * dpr);
       canvas.height = Math.round(h * dpr);
       canvas.style.width = w + 'px';
@@ -390,10 +390,8 @@
     s.onload = boot;
     document.head.appendChild(s);
   }
-  // Start nach dem DOM-Aufbau: Webflows GSAP-Script am Body-Ende ist dann geladen, Bilder müssen nicht abgewartet werden
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
-  } else {
-    init();
-  }
+  // Start, sobald die Seite geladen ist und der Browser Luft hat: erster Seitenaufbau bleibt frei (LCP/TBT)
+  function later() { (window.requestIdleCallback || function (f) { setTimeout(f, 1); })(init, { timeout: 1200 }); }
+  if (document.readyState === 'complete') later();
+  else window.addEventListener('load', later);
 })();

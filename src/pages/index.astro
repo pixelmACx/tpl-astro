@@ -313,7 +313,7 @@ const t = await pageTexts(Astro, "startseite", seo);
       if (!w || !h || (w === width && h === height)) return;
       var oldW = width, oldH = height;
       width = w; height = h;
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      dpr = Math.min(window.devicePixelRatio || 1, w < 768 ? 1.5 : 2); // Handy: weniger Pixel, gleiche Optik
       canvas.width = Math.round(w * dpr);
       canvas.height = Math.round(h * dpr);
       canvas.style.width = w + 'px';
@@ -515,12 +515,10 @@ const t = await pageTexts(Astro, "startseite", seo);
     s.onload = boot;
     document.head.appendChild(s);
   }
-  // Start nach dem DOM-Aufbau: Webflows GSAP-Script am Body-Ende ist dann geladen, Bilder müssen nicht abgewartet werden
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
-  } else {
-    init();
-  }
+  // Start, sobald die Seite geladen ist und der Browser Luft hat: erster Seitenaufbau bleibt frei (LCP/TBT)
+  function later() { (window.requestIdleCallback || function (f) { setTimeout(f, 1); })(init, { timeout: 1200 }); }
+  if (document.readyState === 'complete') later();
+  else window.addEventListener('load', later);
 })();
 </script>
 </div>
@@ -541,8 +539,8 @@ const t = await pageTexts(Astro, "startseite", seo);
 <div class="bg-video">
 <div class="w-embed">
 <div class="bg-video w-embed">
-<video autoplay="" class="cover-video" loop="" muted="" playsinline="" poster="">
-<source src="https://drszhlvtq0f4l.cloudfront.net/tpl/data-loop.mp4" type="video/mp4"/>
+<video class="cover-video" data-lazy-video="" loop="" muted="" playsinline="" preload="none">
+<source data-src="https://drszhlvtq0f4l.cloudfront.net/tpl/data-loop.mp4" type="video/mp4"/>
 </video>
 <style is:inline>
     .cover-video {
@@ -564,8 +562,7 @@ const t = await pageTexts(Astro, "startseite", seo);
 </div>
 <div class="popup-content-wrapper video">
 <div class="popup-content has-video">
-<div class="popup-video w-embed w-iframe w-script"><iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" frameborder="0" src="https://player.vimeo.com/video/847237021?h=2590fc31bf&amp;badge=0&amp;autopause=1&amp;player_id=0&amp;app_id=58479" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="tpl_showreel"></iframe>
-<script is:inline src="https://player.vimeo.com/api/player.js"></script>
+<div class="popup-video w-embed w-iframe w-script"><iframe allow="autoplay; fullscreen; picture-in-picture" frameborder="0" data-src="https://player.vimeo.com/video/847237021?h=2590fc31bf&amp;badge=0&amp;autopause=1&amp;player_id=0&amp;app_id=58479" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="tpl_showreel"></iframe>
 </div>
 </div>
 </div>
@@ -786,7 +783,7 @@ const t = await pageTexts(Astro, "startseite", seo);
       var w = Math.round(rect.width), h = Math.round(rect.height);
       if (!w || !h || (w === width && h === height)) return;
       width = w; height = h;
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      dpr = Math.min(window.devicePixelRatio || 1, w < 768 ? 1.5 : 2); // Handy: weniger Pixel, gleiche Optik
       canvas.width = Math.round(w * dpr);
       canvas.height = Math.round(h * dpr);
       canvas.style.width = w + 'px';
@@ -1041,7 +1038,7 @@ const t = await pageTexts(Astro, "startseite", seo);
 <div class="div-block-76">
 <div>
 <h3 class="p2-base-light coral" {...t.edit} set:html={t.h("startseite-7")}></h3>
-<h1 class="heading-h2 white" {...t.edit} set:html={t.h("startseite-8")}></h1>
+<h2 class="heading-h2 white" {...t.edit} set:html={t.h("startseite-8")}></h2>
 </div>
 <a class="btn-medium mobile-off w-inline-block" data-w-id="24b3f022-6374-f499-adef-61614c424471" href="/leistungen/data-intelligence-ki">
 <div class="btn-content-wrapper">
@@ -1469,38 +1466,5 @@ $(document).ready(function() {
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
 })();
-</script><script is:inline>
-document.addEventListener("DOMContentLoaded", function() {
-    const video = document.querySelector('#hero-background-video video');
-    // Attach click event listeners to popup-toggle elements
-    document.querySelectorAll(".popup-toggle").forEach((element) => {
-        element.addEventListener("click", () => {
-            document.body.classList.add("overflow-hidden");
-            // Pause the background video
-            video.pause();
-            // Enable autoplay for popup-video-group iframes
-            document.querySelectorAll(".popup-video-group iframe").forEach((iframe) => {
-                const src = new URL(iframe.src);
-                src.searchParams.set("autoplay", "1");
-                iframe.src = src.href;
-            });
-        });
-    });
-    // Attach click event listeners to popup-close and popup-background elements
-    document.querySelectorAll(".popup-close, .popup-background").forEach((element) => {
-        element.addEventListener("click", () => {
-            // Disable autoplay and reset start time for popup-video-group iframes
-            document.querySelectorAll(".popup-video-group iframe").forEach((iframe) => {
-                const src = new URL(iframe.src);
-                src.searchParams.set("autoplay", "0");
-                src.searchParams.set("start", "0");
-                iframe.src = src.href;
-            });
-            document.body.classList.remove("overflow-hidden");
-            // Play the background video
-            video.play();
-        });
-    });
-});
 </script>
 </WebflowLayout>

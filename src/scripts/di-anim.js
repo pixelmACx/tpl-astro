@@ -151,7 +151,7 @@
       var w = Math.round(rect.width), h = Math.round(rect.height);
       if (!w || !h || (w === width && h === height)) return;
       width = w; height = h;
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      dpr = Math.min(window.devicePixelRatio || 1, w < 768 ? 1.5 : 2); // Handy: weniger Pixel, gleiche Optik
       canvas.width = Math.round(w * dpr);
       canvas.height = Math.round(h * dpr);
       canvas.style.width = w + 'px';

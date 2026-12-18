@@ -1,5 +1,11 @@
 import { defineMiddleware } from "astro:middleware";
 import { NOINDEX, isProductionHost } from "./lib/staging";
+import { isCacheable, readPageCache, writePageCache } from "./lib/page-cache";
+
+declare const __ASSET_VERSION__: string;
+const ASSET_VERSION = typeof __ASSET_VERSION__ === "string" ? __ASSET_VERSION__ : "dev";
+/** /css/… und /js/… bekommen ?v=<Hash>, damit sie dauerhaft gecacht werden dürfen (siehe public/_headers). */
+const ASSET_LINK = /((?:href|src)=["'])(\/(?:css|js)\/[^"'?#]+\.(?:css|js))(["'])/g;
 
 /** Optionaler Passwortschutz der Testumgebung: Secret STAGING_PASSWORD setzen (Benutzername beliebig). */
 async function stagingPassword(): Promise<string | undefined> {
@@ -51,7 +57,38 @@ export const onRequest = defineMiddleware(async (ctx, next) => {
 		}
 	}
 
-	const response = await route(ctx, next, pathname, search);
+	// Edge-Cache: öffentliche Seiten direkt aus dem Rechenzentrum ausliefern
+	const cacheable = isCacheable(ctx.request, ctx.url);
+	if (cacheable) {
+		const hit = await readPageCache(ctx.url);
+		if (hit) return finalize(hit, staging);
+	}
+
+	let response = await route(ctx, next, pathname, search);
+	if (!pathname.startsWith("/_emdash")) response = await optimizeHtml(response, !staging);
+	if (cacheable) {
+		const cf = (ctx.locals as { cfContext?: { waitUntil(p: Promise<unknown>): void } }).cfContext;
+		response = writePageCache(ctx.url, response, cf ? (p) => cf.waitUntil(p) : undefined);
+	}
+	return finalize(response, staging);
+});
+
+/** HTML nachbearbeiten: Versionsstempel an CSS/JS, Sicherheits-Header. */
+async function optimizeHtml(response: Response, production: boolean): Promise<Response> {
+	if (!(response.headers.get("content-type") ?? "").includes("text/html") || !response.body) return response;
+	const html = (await response.text()).replace(ASSET_LINK, `$1$2?v=${ASSET_VERSION}$3`);
+	const out = new Response(html, response);
+	const h = out.headers;
+	if (!h.has("X-Frame-Options")) h.set("X-Frame-Options", "SAMEORIGIN");
+	if (!h.has("X-Content-Type-Options")) h.set("X-Content-Type-Options", "nosniff");
+	if (!h.has("Referrer-Policy")) h.set("Referrer-Policy", "strict-origin-when-cross-origin");
+	if (!h.has("Cross-Origin-Opener-Policy")) h.set("Cross-Origin-Opener-Policy", "same-origin-allow-popups");
+	if (production && !h.has("Strict-Transport-Security")) h.set("Strict-Transport-Security", "max-age=31536000");
+	h.delete("content-length");
+	return out;
+}
+
+function finalize(response: Response, staging: boolean): Response {
 	if (staging) {
 		try {
 			response.headers.set("X-Robots-Tag", NOINDEX);
@@ -63,7 +100,7 @@ export const onRequest = defineMiddleware(async (ctx, next) => {
 		}
 	}
 	return response;
-});
+}
 
 async function route(ctx: Parameters<Parameters<typeof defineMiddleware>[0]>[0], next: () => Promise<Response>, pathname: string, search: string) {
 	if (pathname.startsWith("/_emdash") || pathname.startsWith("/_astro")) return next();
