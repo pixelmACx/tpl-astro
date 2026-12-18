@@ -54,6 +54,489 @@ export interface KundenLogo {
   terms?: Record<string, TaxonomyTerm[]>;
 }
 
+export interface LeistungenAbschnitteBBuehneV1Block {
+  _type: "b_buehne";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: PortableTextBlock[] | null;
+  "abstand"?: "standard" | "kompakt" | "mit Abstand unten" | null;
+  "textbreite"?: "normal" | "schmal" | null;
+  "button_text"?: string | null;
+  "button_link"?: string | null;
+}
+
+export type LeistungenAbschnitteBBuehneBlock = LeistungenAbschnitteBBuehneV1Block;
+
+export interface LeistungenAbschnitteBSeitenkopfV1Block {
+  _type: "b_seitenkopf";
+  _version: 1;
+  _key: string;
+  "titel"?: string | null;
+  "text"?: PortableTextBlock[] | null;
+  "darstellung"?: "einleitung" | "fließtext" | null;
+  "button_text"?: string | null;
+  "button_link"?: string | null;
+}
+
+export type LeistungenAbschnitteBSeitenkopfBlock = LeistungenAbschnitteBSeitenkopfV1Block;
+
+export interface LeistungenAbschnitteBBildV1Block {
+  _type: "b_bild";
+  _version: 1;
+  _key: string;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "format"?: "breit" | "zentriert" | "schmal" | "rechts" | "groß" | null;
+  "abstand"?: "normal" | "keiner" | "klein" | "mittel" | "groß" | "rundum klein" | "rundum sehr klein" | "oben klein, unten groß" | null;
+  "uebergang"?: "keiner" | "nach unten" | "nach unten (kurz)" | "nach oben" | null;
+}
+
+export type LeistungenAbschnitteBBildBlock = LeistungenAbschnitteBBildV1Block;
+
+export interface LeistungenAbschnitteBBildpaarV1Block {
+  _type: "b_bildpaar";
+  _version: 1;
+  _key: string;
+  "bild_klein"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "bild_gross"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+}
+
+export type LeistungenAbschnitteBBildpaarBlock = LeistungenAbschnitteBBildpaarV1Block;
+
+export interface LeistungenAbschnitteBLeistungslisteV1Block {
+  _type: "b_leistungsliste";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: PortableTextBlock[] | null;
+  "textbreite"?: "schmal" | "mittel" | "breit" | null;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "punkte"?: { "titel"?: string | null; "text"?: string | null }[] | null;
+}
+
+export type LeistungenAbschnitteBLeistungslisteBlock = LeistungenAbschnitteBLeistungslisteV1Block;
+
+export interface LeistungenAbschnitteBProzessV1Block {
+  _type: "b_prozess";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: PortableTextBlock[] | null;
+  "textbreite"?: "schmal" | "mittel" | "breit" | null;
+  "schritte"?: { "titel"?: string | null; "text"?: string | null }[] | null;
+  "wf_ids"?: string | null;
+}
+
+export type LeistungenAbschnitteBProzessBlock = LeistungenAbschnitteBProzessV1Block;
+
+export interface LeistungenAbschnitteBLogosV1Block {
+  _type: "b_logos";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "logos"?: { "gruppe"?: string | null; "logo"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null; "gross"?: boolean | null }[] | null;
+}
+
+export type LeistungenAbschnitteBLogosBlock = LeistungenAbschnitteBLogosV1Block;
+
+export interface LeistungenAbschnitteBProjekteV1Block {
+  _type: "b_projekte";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: PortableTextBlock[] | null;
+  "darstellung"?: "abschnitt" | "seitenanfang" | "startseite" | null;
+  "abstand"?: "groß" | "normal" | null;
+  "auswahl"?: "alle" | "startseite" | "beratung-strategie" | "ux-engineering" | "softwareentwicklung-cloud" | "data-intelligence-ki" | null;
+  "button_text"?: string | null;
+  "button_link"?: string | null;
+}
+
+export type LeistungenAbschnitteBProjekteBlock = LeistungenAbschnitteBProjekteV1Block;
+
+export interface LeistungenAbschnitteBStatementV1Block {
+  _type: "b_statement";
+  _version: 1;
+  _key: string;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "titel"?: string | null;
+  "button_text"?: string | null;
+  "button_link"?: string | null;
+  "position"?: "rechts" | "links" | null;
+  "person1_name"?: string | null;
+  "person1_rolle"?: string | null;
+  "person2_name"?: string | null;
+  "person2_rolle"?: string | null;
+  "wf_ids"?: string | null;
+}
+
+export type LeistungenAbschnitteBStatementBlock = LeistungenAbschnitteBStatementV1Block;
+
+export interface LeistungenAbschnitteBLeistungTeaserV1Block {
+  _type: "b_leistung_teaser";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: PortableTextBlock[] | null;
+  "schlagworte"?: string | null;
+  "button_text"?: string | null;
+  "button_link"?: string | null;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "bildseite"?: "rechts" | "links" | null;
+  "bildlage"?: "normal" | "nach oben versetzt" | "nach unten versetzt" | null;
+  "hintergrund"?: boolean | null;
+  "karte_titel"?: string | null;
+  "karte_button"?: string | null;
+  "karte_link"?: string | null;
+}
+
+export type LeistungenAbschnitteBLeistungTeaserBlock = LeistungenAbschnitteBLeistungTeaserV1Block;
+
+export interface LeistungenAbschnitteBUxRingeV1Block {
+  _type: "b_ux_ringe";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: PortableTextBlock[] | null;
+  "mitte"?: string | null;
+  "ring1_titel"?: string | null;
+  "ring1_text"?: string | null;
+  "ring2_titel"?: string | null;
+  "ring2_text"?: string | null;
+  "liste1_titel"?: string | null;
+  "liste1"?: string | null;
+  "liste2_titel"?: string | null;
+  "liste2"?: string | null;
+}
+
+export type LeistungenAbschnitteBUxRingeBlock = LeistungenAbschnitteBUxRingeV1Block;
+
+export interface LeistungenAbschnitteBSchritteAnimiertV1Block {
+  _type: "b_schritte_animiert";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "schritte"?: { "titel"?: string | null; "text"?: string | null; "animation"?: "Analyse" | "Konzept" | "Umsetzung" | "Betrieb" | null }[] | null;
+  "wf_ids"?: string | null;
+}
+
+export type LeistungenAbschnitteBSchritteAnimiertBlock = LeistungenAbschnitteBSchritteAnimiertV1Block;
+
+export interface LeistungenAbschnitteBKiBuehneV1Block {
+  _type: "b_ki_buehne";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "button_text"?: string | null;
+  "button_link"?: string | null;
+}
+
+export type LeistungenAbschnitteBKiBuehneBlock = LeistungenAbschnitteBKiBuehneV1Block;
+
+export interface LeistungenAbschnitteBDatenSchritteV1Block {
+  _type: "b_daten_schritte";
+  _version: 1;
+  _key: string;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "schritte"?: { "titel"?: string | null; "text"?: string | null }[] | null;
+  "wf_ids"?: string | null;
+}
+
+export type LeistungenAbschnitteBDatenSchritteBlock = LeistungenAbschnitteBDatenSchritteV1Block;
+
+export interface LeistungenAbschnitteBLogoKachelnV1Block {
+  _type: "b_logo_kacheln";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "logos"?: { "gruppe"?: string | null; "logo"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null; "groesse"?: "normal" | "mittel" | "groß" | null }[] | null;
+  "abstand"?: "normal" | "groß" | null;
+}
+
+export type LeistungenAbschnitteBLogoKachelnBlock = LeistungenAbschnitteBLogoKachelnV1Block;
+
+export interface LeistungenAbschnitteBLoesungenV1Block {
+  _type: "b_loesungen";
+  _version: 1;
+  _key: string;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "eintraege"?: { "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null; "kicker"?: string | null; "titel"?: string | null; "text"?: string | null; "button_text"?: string | null; "link"?: string | null }[] | null;
+}
+
+export type LeistungenAbschnitteBLoesungenBlock = LeistungenAbschnitteBLoesungenV1Block;
+
+export interface LeistungenAbschnitteBTeamBuehneV1Block {
+  _type: "b_team_buehne";
+  _version: 1;
+  _key: string;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "button_text"?: string | null;
+  "button_link"?: string | null;
+}
+
+export type LeistungenAbschnitteBTeamBuehneBlock = LeistungenAbschnitteBTeamBuehneV1Block;
+
+export interface LeistungenAbschnitteBZahlenV1Block {
+  _type: "b_zahlen";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "zahlen"?: { "zahl"?: string | null; "zusatz"?: string | null; "text"?: string | null }[] | null;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+}
+
+export type LeistungenAbschnitteBZahlenBlock = LeistungenAbschnitteBZahlenV1Block;
+
+export interface LeistungenAbschnitteBAbschnittskopfV1Block {
+  _type: "b_abschnittskopf";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: string | null;
+}
+
+export type LeistungenAbschnitteBAbschnittskopfBlock = LeistungenAbschnitteBAbschnittskopfV1Block;
+
+export interface LeistungenAbschnitteBTextBildV1Block {
+  _type: "b_text_bild";
+  _version: 1;
+  _key: string;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "bildseite"?: "rechts" | "links" | "links außen" | "rechts außen" | null;
+  "bildformat"?: "quer" | "quer breit" | null;
+  "abstand"?: "keiner" | "normal" | "klein" | "klein (Team)" | "klein, unten groß" | "unten groß" | null;
+  "einzug"?: "schmal" | "breit" | "keiner" | null;
+  "hintergrund"?: "keine" | "voll" | "90 %" | null;
+}
+
+export type LeistungenAbschnitteBTextBildBlock = LeistungenAbschnitteBTextBildV1Block;
+
+export interface LeistungenAbschnitteBBilderVersetztV1Block {
+  _type: "b_bilder_versetzt";
+  _version: 1;
+  _key: string;
+  "bild_links"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "bild_rechts"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "hintergrund"?: boolean | null;
+}
+
+export type LeistungenAbschnitteBBilderVersetztBlock = LeistungenAbschnitteBBilderVersetztV1Block;
+
+export interface LeistungenAbschnitteBTextZweispaltigV1Block {
+  _type: "b_text_zweispaltig";
+  _version: 1;
+  _key: string;
+  "titel"?: string | null;
+  "text_links"?: string | null;
+  "text_rechts"?: string | null;
+  "farbe"?: "koralle" | "hellblau" | null;
+}
+
+export type LeistungenAbschnitteBTextZweispaltigBlock = LeistungenAbschnitteBTextZweispaltigV1Block;
+
+export interface LeistungenAbschnitteBSchritteScrollV1Block {
+  _type: "b_schritte_scroll";
+  _version: 1;
+  _key: string;
+  "titel"?: string | null;
+  "schritte"?: { "titel"?: string | null; "text"?: string | null }[] | null;
+  "wf_ids"?: string | null;
+}
+
+export type LeistungenAbschnitteBSchritteScrollBlock = LeistungenAbschnitteBSchritteScrollV1Block;
+
+export interface LeistungenAbschnitteBZitatBildV1Block {
+  _type: "b_zitat_bild";
+  _version: 1;
+  _key: string;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "zitat"?: string | null;
+  "name"?: string | null;
+  "rolle"?: string | null;
+}
+
+export type LeistungenAbschnitteBZitatBildBlock = LeistungenAbschnitteBZitatBildV1Block;
+
+export interface LeistungenAbschnitteBBenefitsV1Block {
+  _type: "b_benefits";
+  _version: 1;
+  _key: string;
+  "titel"?: string | null;
+}
+
+export type LeistungenAbschnitteBBenefitsBlock = LeistungenAbschnitteBBenefitsV1Block;
+
+export interface LeistungenAbschnitteBStellenV1Block {
+  _type: "b_stellen";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: string | null;
+}
+
+export type LeistungenAbschnitteBStellenBlock = LeistungenAbschnitteBStellenV1Block;
+
+export interface LeistungenAbschnitteBPunkteRasterV1Block {
+  _type: "b_punkte_raster";
+  _version: 1;
+  _key: string;
+  "titel"?: string | null;
+  "punkte"?: { "text"?: string | null }[] | null;
+}
+
+export type LeistungenAbschnitteBPunkteRasterBlock = LeistungenAbschnitteBPunkteRasterV1Block;
+
+export interface LeistungenAbschnitteBStartBuehneV1Block {
+  _type: "b_start_buehne";
+  _version: 1;
+  _key: string;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "cursor_text"?: string | null;
+}
+
+export type LeistungenAbschnitteBStartBuehneBlock = LeistungenAbschnitteBStartBuehneV1Block;
+
+export interface LeistungenAbschnitteBShowreelV1Block {
+  _type: "b_showreel";
+  _version: 1;
+  _key: string;
+  "video"?: string | null;
+  "vimeo"?: string | null;
+}
+
+export type LeistungenAbschnitteBShowreelBlock = LeistungenAbschnitteBShowreelV1Block;
+
+export interface LeistungenAbschnitteBEinleitungV1Block {
+  _type: "b_einleitung";
+  _version: 1;
+  _key: string;
+  "text"?: string | null;
+  "button_text"?: string | null;
+  "button_link"?: string | null;
+}
+
+export type LeistungenAbschnitteBEinleitungBlock = LeistungenAbschnitteBEinleitungV1Block;
+
+export interface LeistungenAbschnitteBKiTeaserV1Block {
+  _type: "b_ki_teaser";
+  _version: 1;
+  _key: string;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "button_text"?: string | null;
+  "button_link"?: string | null;
+  "button_text_mobil"?: string | null;
+}
+
+export type LeistungenAbschnitteBKiTeaserBlock = LeistungenAbschnitteBKiTeaserV1Block;
+
+export interface LeistungenAbschnitteBLeistungenAkkordeonV1Block {
+  _type: "b_leistungen_akkordeon";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "eintraege"?: { "titel"?: string | null; "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null; "text"?: string | null }[] | null;
+}
+
+export type LeistungenAbschnitteBLeistungenAkkordeonBlock = LeistungenAbschnitteBLeistungenAkkordeonV1Block;
+
+export interface LeistungenAbschnitteBUeberUnsV1Block {
+  _type: "b_ueber_uns";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "zahlen"?: { "zahl"?: string | null; "zusatz"?: string | null; "text"?: string | null }[] | null;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "bild_links"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "bild_rechts"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "karte1_titel"?: string | null;
+  "karte1_text"?: string | null;
+  "karte1_button"?: string | null;
+  "karte1_link"?: string | null;
+  "bild_breit"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "karte2_titel"?: string | null;
+  "karte2_button"?: string | null;
+  "karte2_link"?: string | null;
+}
+
+export type LeistungenAbschnitteBUeberUnsBlock = LeistungenAbschnitteBUeberUnsV1Block;
+
+export interface LeistungenAbschnitteBKundenlogosV1Block {
+  _type: "b_kundenlogos";
+  _version: 1;
+  _key: string;
+  "hinweis"?: string | null;
+}
+
+export type LeistungenAbschnitteBKundenlogosBlock = LeistungenAbschnitteBKundenlogosV1Block;
+
+export interface LeistungenAbschnitteBKontaktV1Block {
+  _type: "b_kontakt";
+  _version: 1;
+  _key: string;
+  "text"?: PortableTextBlock[] | null;
+  "email"?: string | null;
+  "telefon"?: string | null;
+  "karte_titel"?: string | null;
+  "karte_text"?: string | null;
+  "karte_link"?: string | null;
+}
+
+export type LeistungenAbschnitteBKontaktBlock = LeistungenAbschnitteBKontaktV1Block;
+
+export type LeistungenAbschnitteBlock = LeistungenAbschnitteBBuehneBlock | LeistungenAbschnitteBSeitenkopfBlock | LeistungenAbschnitteBBildBlock | LeistungenAbschnitteBBildpaarBlock | LeistungenAbschnitteBLeistungslisteBlock | LeistungenAbschnitteBProzessBlock | LeistungenAbschnitteBLogosBlock | LeistungenAbschnitteBProjekteBlock | LeistungenAbschnitteBStatementBlock | LeistungenAbschnitteBLeistungTeaserBlock | LeistungenAbschnitteBUxRingeBlock | LeistungenAbschnitteBSchritteAnimiertBlock | LeistungenAbschnitteBKiBuehneBlock | LeistungenAbschnitteBDatenSchritteBlock | LeistungenAbschnitteBLogoKachelnBlock | LeistungenAbschnitteBLoesungenBlock | LeistungenAbschnitteBTeamBuehneBlock | LeistungenAbschnitteBZahlenBlock | LeistungenAbschnitteBAbschnittskopfBlock | LeistungenAbschnitteBTextBildBlock | LeistungenAbschnitteBBilderVersetztBlock | LeistungenAbschnitteBTextZweispaltigBlock | LeistungenAbschnitteBSchritteScrollBlock | LeistungenAbschnitteBZitatBildBlock | LeistungenAbschnitteBBenefitsBlock | LeistungenAbschnitteBStellenBlock | LeistungenAbschnitteBPunkteRasterBlock | LeistungenAbschnitteBStartBuehneBlock | LeistungenAbschnitteBShowreelBlock | LeistungenAbschnitteBEinleitungBlock | LeistungenAbschnitteBKiTeaserBlock | LeistungenAbschnitteBLeistungenAkkordeonBlock | LeistungenAbschnitteBUeberUnsBlock | LeistungenAbschnitteBKundenlogosBlock | LeistungenAbschnitteBKontaktBlock;
+
+export interface Leistungen {
+  id: string;
+  slug: string | null;
+  status: string;
+  title: string;
+  abschnitte?: LeistungenAbschnitteBlock[];
+  seo_titel?: string;
+  seo_beschreibung?: string;
+  og_bild?: string;
+  dunkel?: boolean;
+  weiter_navigation?: boolean;
+  trennlinie?: boolean;
+  wf_page?: string;
+  seo_extra?: unknown;
+  createdAt: Date;
+  updatedAt: Date;
+  publishedAt: Date | null;
+  byline?: BylineSummary | null;
+  bylines?: ContentBylineCredit[];
+  terms?: Record<string, TaxonomyTerm[]>;
+}
+
 export interface LoesungenSeitenAbschnitteLsgBuehneV1Block {
   _type: "lsg_buehne";
   _version: 1;
@@ -132,6 +615,489 @@ export interface NextNav {
   button_text?: string;
   url?: string;
   reihenfolge?: number;
+  createdAt: Date;
+  updatedAt: Date;
+  publishedAt: Date | null;
+  byline?: BylineSummary | null;
+  bylines?: ContentBylineCredit[];
+  terms?: Record<string, TaxonomyTerm[]>;
+}
+
+export interface PageAbschnitteBBuehneV1Block {
+  _type: "b_buehne";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: PortableTextBlock[] | null;
+  "abstand"?: "standard" | "kompakt" | "mit Abstand unten" | null;
+  "textbreite"?: "normal" | "schmal" | null;
+  "button_text"?: string | null;
+  "button_link"?: string | null;
+}
+
+export type PageAbschnitteBBuehneBlock = PageAbschnitteBBuehneV1Block;
+
+export interface PageAbschnitteBSeitenkopfV1Block {
+  _type: "b_seitenkopf";
+  _version: 1;
+  _key: string;
+  "titel"?: string | null;
+  "text"?: PortableTextBlock[] | null;
+  "darstellung"?: "einleitung" | "fließtext" | null;
+  "button_text"?: string | null;
+  "button_link"?: string | null;
+}
+
+export type PageAbschnitteBSeitenkopfBlock = PageAbschnitteBSeitenkopfV1Block;
+
+export interface PageAbschnitteBBildV1Block {
+  _type: "b_bild";
+  _version: 1;
+  _key: string;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "format"?: "breit" | "zentriert" | "schmal" | "rechts" | "groß" | null;
+  "abstand"?: "normal" | "keiner" | "klein" | "mittel" | "groß" | "rundum klein" | "rundum sehr klein" | "oben klein, unten groß" | null;
+  "uebergang"?: "keiner" | "nach unten" | "nach unten (kurz)" | "nach oben" | null;
+}
+
+export type PageAbschnitteBBildBlock = PageAbschnitteBBildV1Block;
+
+export interface PageAbschnitteBBildpaarV1Block {
+  _type: "b_bildpaar";
+  _version: 1;
+  _key: string;
+  "bild_klein"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "bild_gross"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+}
+
+export type PageAbschnitteBBildpaarBlock = PageAbschnitteBBildpaarV1Block;
+
+export interface PageAbschnitteBLeistungslisteV1Block {
+  _type: "b_leistungsliste";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: PortableTextBlock[] | null;
+  "textbreite"?: "schmal" | "mittel" | "breit" | null;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "punkte"?: { "titel"?: string | null; "text"?: string | null }[] | null;
+}
+
+export type PageAbschnitteBLeistungslisteBlock = PageAbschnitteBLeistungslisteV1Block;
+
+export interface PageAbschnitteBProzessV1Block {
+  _type: "b_prozess";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: PortableTextBlock[] | null;
+  "textbreite"?: "schmal" | "mittel" | "breit" | null;
+  "schritte"?: { "titel"?: string | null; "text"?: string | null }[] | null;
+  "wf_ids"?: string | null;
+}
+
+export type PageAbschnitteBProzessBlock = PageAbschnitteBProzessV1Block;
+
+export interface PageAbschnitteBLogosV1Block {
+  _type: "b_logos";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "logos"?: { "gruppe"?: string | null; "logo"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null; "gross"?: boolean | null }[] | null;
+}
+
+export type PageAbschnitteBLogosBlock = PageAbschnitteBLogosV1Block;
+
+export interface PageAbschnitteBProjekteV1Block {
+  _type: "b_projekte";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: PortableTextBlock[] | null;
+  "darstellung"?: "abschnitt" | "seitenanfang" | "startseite" | null;
+  "abstand"?: "groß" | "normal" | null;
+  "auswahl"?: "alle" | "startseite" | "beratung-strategie" | "ux-engineering" | "softwareentwicklung-cloud" | "data-intelligence-ki" | null;
+  "button_text"?: string | null;
+  "button_link"?: string | null;
+}
+
+export type PageAbschnitteBProjekteBlock = PageAbschnitteBProjekteV1Block;
+
+export interface PageAbschnitteBStatementV1Block {
+  _type: "b_statement";
+  _version: 1;
+  _key: string;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "titel"?: string | null;
+  "button_text"?: string | null;
+  "button_link"?: string | null;
+  "position"?: "rechts" | "links" | null;
+  "person1_name"?: string | null;
+  "person1_rolle"?: string | null;
+  "person2_name"?: string | null;
+  "person2_rolle"?: string | null;
+  "wf_ids"?: string | null;
+}
+
+export type PageAbschnitteBStatementBlock = PageAbschnitteBStatementV1Block;
+
+export interface PageAbschnitteBLeistungTeaserV1Block {
+  _type: "b_leistung_teaser";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: PortableTextBlock[] | null;
+  "schlagworte"?: string | null;
+  "button_text"?: string | null;
+  "button_link"?: string | null;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "bildseite"?: "rechts" | "links" | null;
+  "bildlage"?: "normal" | "nach oben versetzt" | "nach unten versetzt" | null;
+  "hintergrund"?: boolean | null;
+  "karte_titel"?: string | null;
+  "karte_button"?: string | null;
+  "karte_link"?: string | null;
+}
+
+export type PageAbschnitteBLeistungTeaserBlock = PageAbschnitteBLeistungTeaserV1Block;
+
+export interface PageAbschnitteBUxRingeV1Block {
+  _type: "b_ux_ringe";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: PortableTextBlock[] | null;
+  "mitte"?: string | null;
+  "ring1_titel"?: string | null;
+  "ring1_text"?: string | null;
+  "ring2_titel"?: string | null;
+  "ring2_text"?: string | null;
+  "liste1_titel"?: string | null;
+  "liste1"?: string | null;
+  "liste2_titel"?: string | null;
+  "liste2"?: string | null;
+}
+
+export type PageAbschnitteBUxRingeBlock = PageAbschnitteBUxRingeV1Block;
+
+export interface PageAbschnitteBSchritteAnimiertV1Block {
+  _type: "b_schritte_animiert";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "schritte"?: { "titel"?: string | null; "text"?: string | null; "animation"?: "Analyse" | "Konzept" | "Umsetzung" | "Betrieb" | null }[] | null;
+  "wf_ids"?: string | null;
+}
+
+export type PageAbschnitteBSchritteAnimiertBlock = PageAbschnitteBSchritteAnimiertV1Block;
+
+export interface PageAbschnitteBKiBuehneV1Block {
+  _type: "b_ki_buehne";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "button_text"?: string | null;
+  "button_link"?: string | null;
+}
+
+export type PageAbschnitteBKiBuehneBlock = PageAbschnitteBKiBuehneV1Block;
+
+export interface PageAbschnitteBDatenSchritteV1Block {
+  _type: "b_daten_schritte";
+  _version: 1;
+  _key: string;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "schritte"?: { "titel"?: string | null; "text"?: string | null }[] | null;
+  "wf_ids"?: string | null;
+}
+
+export type PageAbschnitteBDatenSchritteBlock = PageAbschnitteBDatenSchritteV1Block;
+
+export interface PageAbschnitteBLogoKachelnV1Block {
+  _type: "b_logo_kacheln";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "logos"?: { "gruppe"?: string | null; "logo"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null; "groesse"?: "normal" | "mittel" | "groß" | null }[] | null;
+  "abstand"?: "normal" | "groß" | null;
+}
+
+export type PageAbschnitteBLogoKachelnBlock = PageAbschnitteBLogoKachelnV1Block;
+
+export interface PageAbschnitteBLoesungenV1Block {
+  _type: "b_loesungen";
+  _version: 1;
+  _key: string;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "eintraege"?: { "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null; "kicker"?: string | null; "titel"?: string | null; "text"?: string | null; "button_text"?: string | null; "link"?: string | null }[] | null;
+}
+
+export type PageAbschnitteBLoesungenBlock = PageAbschnitteBLoesungenV1Block;
+
+export interface PageAbschnitteBTeamBuehneV1Block {
+  _type: "b_team_buehne";
+  _version: 1;
+  _key: string;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "button_text"?: string | null;
+  "button_link"?: string | null;
+}
+
+export type PageAbschnitteBTeamBuehneBlock = PageAbschnitteBTeamBuehneV1Block;
+
+export interface PageAbschnitteBZahlenV1Block {
+  _type: "b_zahlen";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "zahlen"?: { "zahl"?: string | null; "zusatz"?: string | null; "text"?: string | null }[] | null;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+}
+
+export type PageAbschnitteBZahlenBlock = PageAbschnitteBZahlenV1Block;
+
+export interface PageAbschnitteBAbschnittskopfV1Block {
+  _type: "b_abschnittskopf";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: string | null;
+}
+
+export type PageAbschnitteBAbschnittskopfBlock = PageAbschnitteBAbschnittskopfV1Block;
+
+export interface PageAbschnitteBTextBildV1Block {
+  _type: "b_text_bild";
+  _version: 1;
+  _key: string;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "bildseite"?: "rechts" | "links" | "links außen" | "rechts außen" | null;
+  "bildformat"?: "quer" | "quer breit" | null;
+  "abstand"?: "keiner" | "normal" | "klein" | "klein (Team)" | "klein, unten groß" | "unten groß" | null;
+  "einzug"?: "schmal" | "breit" | "keiner" | null;
+  "hintergrund"?: "keine" | "voll" | "90 %" | null;
+}
+
+export type PageAbschnitteBTextBildBlock = PageAbschnitteBTextBildV1Block;
+
+export interface PageAbschnitteBBilderVersetztV1Block {
+  _type: "b_bilder_versetzt";
+  _version: 1;
+  _key: string;
+  "bild_links"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "bild_rechts"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "hintergrund"?: boolean | null;
+}
+
+export type PageAbschnitteBBilderVersetztBlock = PageAbschnitteBBilderVersetztV1Block;
+
+export interface PageAbschnitteBTextZweispaltigV1Block {
+  _type: "b_text_zweispaltig";
+  _version: 1;
+  _key: string;
+  "titel"?: string | null;
+  "text_links"?: string | null;
+  "text_rechts"?: string | null;
+  "farbe"?: "koralle" | "hellblau" | null;
+}
+
+export type PageAbschnitteBTextZweispaltigBlock = PageAbschnitteBTextZweispaltigV1Block;
+
+export interface PageAbschnitteBSchritteScrollV1Block {
+  _type: "b_schritte_scroll";
+  _version: 1;
+  _key: string;
+  "titel"?: string | null;
+  "schritte"?: { "titel"?: string | null; "text"?: string | null }[] | null;
+  "wf_ids"?: string | null;
+}
+
+export type PageAbschnitteBSchritteScrollBlock = PageAbschnitteBSchritteScrollV1Block;
+
+export interface PageAbschnitteBZitatBildV1Block {
+  _type: "b_zitat_bild";
+  _version: 1;
+  _key: string;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "zitat"?: string | null;
+  "name"?: string | null;
+  "rolle"?: string | null;
+}
+
+export type PageAbschnitteBZitatBildBlock = PageAbschnitteBZitatBildV1Block;
+
+export interface PageAbschnitteBBenefitsV1Block {
+  _type: "b_benefits";
+  _version: 1;
+  _key: string;
+  "titel"?: string | null;
+}
+
+export type PageAbschnitteBBenefitsBlock = PageAbschnitteBBenefitsV1Block;
+
+export interface PageAbschnitteBStellenV1Block {
+  _type: "b_stellen";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: string | null;
+}
+
+export type PageAbschnitteBStellenBlock = PageAbschnitteBStellenV1Block;
+
+export interface PageAbschnitteBPunkteRasterV1Block {
+  _type: "b_punkte_raster";
+  _version: 1;
+  _key: string;
+  "titel"?: string | null;
+  "punkte"?: { "text"?: string | null }[] | null;
+}
+
+export type PageAbschnitteBPunkteRasterBlock = PageAbschnitteBPunkteRasterV1Block;
+
+export interface PageAbschnitteBStartBuehneV1Block {
+  _type: "b_start_buehne";
+  _version: 1;
+  _key: string;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "cursor_text"?: string | null;
+}
+
+export type PageAbschnitteBStartBuehneBlock = PageAbschnitteBStartBuehneV1Block;
+
+export interface PageAbschnitteBShowreelV1Block {
+  _type: "b_showreel";
+  _version: 1;
+  _key: string;
+  "video"?: string | null;
+  "vimeo"?: string | null;
+}
+
+export type PageAbschnitteBShowreelBlock = PageAbschnitteBShowreelV1Block;
+
+export interface PageAbschnitteBEinleitungV1Block {
+  _type: "b_einleitung";
+  _version: 1;
+  _key: string;
+  "text"?: string | null;
+  "button_text"?: string | null;
+  "button_link"?: string | null;
+}
+
+export type PageAbschnitteBEinleitungBlock = PageAbschnitteBEinleitungV1Block;
+
+export interface PageAbschnitteBKiTeaserV1Block {
+  _type: "b_ki_teaser";
+  _version: 1;
+  _key: string;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "button_text"?: string | null;
+  "button_link"?: string | null;
+  "button_text_mobil"?: string | null;
+}
+
+export type PageAbschnitteBKiTeaserBlock = PageAbschnitteBKiTeaserV1Block;
+
+export interface PageAbschnitteBLeistungenAkkordeonV1Block {
+  _type: "b_leistungen_akkordeon";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "eintraege"?: { "titel"?: string | null; "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null; "text"?: string | null }[] | null;
+}
+
+export type PageAbschnitteBLeistungenAkkordeonBlock = PageAbschnitteBLeistungenAkkordeonV1Block;
+
+export interface PageAbschnitteBUeberUnsV1Block {
+  _type: "b_ueber_uns";
+  _version: 1;
+  _key: string;
+  "kicker"?: string | null;
+  "titel"?: string | null;
+  "text"?: string | null;
+  "zahlen"?: { "zahl"?: string | null; "zusatz"?: string | null; "text"?: string | null }[] | null;
+  "bild"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "bild_links"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "bild_rechts"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "karte1_titel"?: string | null;
+  "karte1_text"?: string | null;
+  "karte1_button"?: string | null;
+  "karte1_link"?: string | null;
+  "bild_breit"?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } } | null;
+  "karte2_titel"?: string | null;
+  "karte2_button"?: string | null;
+  "karte2_link"?: string | null;
+}
+
+export type PageAbschnitteBUeberUnsBlock = PageAbschnitteBUeberUnsV1Block;
+
+export interface PageAbschnitteBKundenlogosV1Block {
+  _type: "b_kundenlogos";
+  _version: 1;
+  _key: string;
+  "hinweis"?: string | null;
+}
+
+export type PageAbschnitteBKundenlogosBlock = PageAbschnitteBKundenlogosV1Block;
+
+export interface PageAbschnitteBKontaktV1Block {
+  _type: "b_kontakt";
+  _version: 1;
+  _key: string;
+  "text"?: PortableTextBlock[] | null;
+  "email"?: string | null;
+  "telefon"?: string | null;
+  "karte_titel"?: string | null;
+  "karte_text"?: string | null;
+  "karte_link"?: string | null;
+}
+
+export type PageAbschnitteBKontaktBlock = PageAbschnitteBKontaktV1Block;
+
+export type PageAbschnitteBlock = PageAbschnitteBBuehneBlock | PageAbschnitteBSeitenkopfBlock | PageAbschnitteBBildBlock | PageAbschnitteBBildpaarBlock | PageAbschnitteBLeistungslisteBlock | PageAbschnitteBProzessBlock | PageAbschnitteBLogosBlock | PageAbschnitteBProjekteBlock | PageAbschnitteBStatementBlock | PageAbschnitteBLeistungTeaserBlock | PageAbschnitteBUxRingeBlock | PageAbschnitteBSchritteAnimiertBlock | PageAbschnitteBKiBuehneBlock | PageAbschnitteBDatenSchritteBlock | PageAbschnitteBLogoKachelnBlock | PageAbschnitteBLoesungenBlock | PageAbschnitteBTeamBuehneBlock | PageAbschnitteBZahlenBlock | PageAbschnitteBAbschnittskopfBlock | PageAbschnitteBTextBildBlock | PageAbschnitteBBilderVersetztBlock | PageAbschnitteBTextZweispaltigBlock | PageAbschnitteBSchritteScrollBlock | PageAbschnitteBZitatBildBlock | PageAbschnitteBBenefitsBlock | PageAbschnitteBStellenBlock | PageAbschnitteBPunkteRasterBlock | PageAbschnitteBStartBuehneBlock | PageAbschnitteBShowreelBlock | PageAbschnitteBEinleitungBlock | PageAbschnitteBKiTeaserBlock | PageAbschnitteBLeistungenAkkordeonBlock | PageAbschnitteBUeberUnsBlock | PageAbschnitteBKundenlogosBlock | PageAbschnitteBKontaktBlock;
+
+export interface Page {
+  id: string;
+  slug: string | null;
+  status: string;
+  title: string;
+  abschnitte?: PageAbschnitteBlock[];
+  seo_titel?: string;
+  seo_beschreibung?: string;
+  og_bild?: string;
+  dunkel?: boolean;
+  weiter_navigation?: boolean;
+  trennlinie?: boolean;
+  wf_page?: string;
+  seo_extra?: unknown;
   createdAt: Date;
   updatedAt: Date;
   publishedAt: Date | null;
@@ -459,8 +1425,10 @@ declare module "emdash" {
     benefits: Benefit;
     jobs: Job;
     kunden_logos: KundenLogo;
+    leistungen: Leistungen;
     loesungen_seiten: LoesungenSeiten;
     next_nav: NextNav;
+    pages: Page;
     referenz_seiten: ReferenzSeiten;
     referenzen: Referenzen;
     review_seiten: ReviewSeiten;
